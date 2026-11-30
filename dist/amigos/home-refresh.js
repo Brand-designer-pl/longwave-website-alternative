@@ -89,7 +89,22 @@
   let visible = false, paused = false, active = true;
   const motionOK = () => !paused && !reduced.matches && !navigator.connection?.saveData;
   const canPlay = video => motionOK() && visible && visibleVideos.has(video) && active && !document.hidden && !menu?.open;
+  const track=social.querySelector('.social-filmstrip');
+  let frame=0,last=0,position=0,interaction=false;
+  const step=now=>{
+    frame=0;
+    if(!motionOK()||!visible||!active||document.hidden||menu?.open||interaction)return;
+    if(last){position+=(now-last)*.025; const end=track.scrollWidth-track.clientWidth; if(position>=end)position=0;track.scrollLeft=position;}
+    last=now;frame=requestAnimationFrame(step);
+  };
+  const run=()=>{cancelAnimationFrame(frame);last=0;position=track.scrollLeft;if(motionOK()&&visible&&active&&!document.hidden&&!menu?.open&&!interaction)frame=requestAnimationFrame(step);};
+  track.addEventListener('pointerenter',()=>{interaction=true;run();});
+  track.addEventListener('pointerleave',()=>{interaction=false;run();});
+  track.addEventListener('focusin',()=>{interaction=true;run();});
+  track.addEventListener('focusout',()=>{interaction=false;run();});
+  track.addEventListener('touchstart',()=>{paused=true;update();},{passive:true});
   const update = () => {
+    run();
     const play = motionOK() && visible && active && !document.hidden && !menu?.open;
     social.classList.toggle('social-active',play);
     social.classList.toggle('social-paused',!play);

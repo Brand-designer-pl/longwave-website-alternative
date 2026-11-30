@@ -28,3 +28,13 @@
     gallery.querySelectorAll('button').forEach(button => button.addEventListener('click', () => track.scrollBy({left: track.clientWidth * .8 * (button.hasAttribute('data-gallery-prev') ? -1 : 1), behavior: reduce.matches ? 'auto' : 'smooth'})));
   });
 })();
+// Only fetch a reel close to view; never download an entire strip during first paint.
+(() => {
+ const videos=[...document.querySelectorAll('[data-reel-src]')];
+ const observer=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{
+  if(isIntersecting&&!target.src){target.src=target.dataset.reelSrc;target.preload='metadata';}
+  if(!isIntersecting) target.pause();
+ }),{rootMargin:'100px',threshold:0});
+ videos.forEach(v=>{observer.observe(v);v.addEventListener('play',()=>videos.forEach(other=>{if(other!==v)other.pause();}));});
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)videos.forEach(v=>v.pause());});
+})();

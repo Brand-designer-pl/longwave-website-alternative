@@ -51,7 +51,7 @@ def copy(blocks):
  for b in blocks:
   if b['type']=='li' and not inlist:out+='<ul>';inlist=True
   if b['type']!='li' and inlist:out+='</ul>';inlist=False
-  tag=b['type'];text=E(b['text']).replace('\n','<br>')
+  tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
   out+=f'<{tag}>{text}</{tag}>'
  return out+('</ul>' if inlist else '')
 def button(route,label,target,extra=''):return f'<a class="pill" href="{E(href(route,target))}" {extra}>{E(label)}{ARROW}</a>'
@@ -60,6 +60,7 @@ def gallery(route,keys,label='#longwavefamilyvibes',ident='galeria'):
 def section(route,s,i):
  ident=s.get('id','sekcja-'+str(i));kind=s['kind'];content=copy(s['blocks'])
  heading=f'<h2>{E(s["title"])}</h2>'
+ if not s["blocks"] and not s.get("image"):return f'<section class="brief-statement wrap" id="{ident}">{heading}</section>'
  if kind=='accordion':return f'<section class="wrap brief-accordion" id="{ident}"><details><summary>{E(s["title"])}</summary><div class="brief-details-body">{content}</div></details></section>'
  if kind=='steps':
   steps=[];current=None
@@ -73,9 +74,39 @@ def section(route,s,i):
  if kind=='day':content='<div class="brief-day">'+content+'</div>'
  pic=f'<figure class="brief-section-photo">{image(route,s["image"])}</figure>' if s.get('image') else ''
  if kind=='note':heading='<span class="brief-tape">OFFLINE IS THE NEW LUXURY</span>'+heading
- return f'<section class="brief-section brief-section--{kind}'+(' brief-reverse' if i%2 else '')+f'" id="{ident}"><div class="wrap brief-section-grid'+(' brief-section-grid--text' if not pic else '')+f'"><div class="brief-copy">{heading}{content}</div>{pic}</div></section>'
+ return f'<section class="brief-section brief-section--{kind}'+(' brief-reverse' if s.get('photoSide')=='left' or (i%2 and not s.get('photoSide')) else '')+f'" id="{ident}"><div class="wrap brief-section-grid'+(' brief-section-grid--text' if not pic else '')+f'"><div class="brief-copy">{heading}{content}</div>{pic}</div></section>'
 def contact(route):
- return '<section class="brief-contact" id="kontakt-strony"><div class="wrap"><p class="kicker">Porozmawiajmy o Twoim wyjeździe</p><h2>Masz pytanie? Jesteśmy.</h2><p>Opowiedz nam, co planujesz. Pomożemy dobrać wyjazd, termin lub program dla Twojej grupy.</p><div class="brief-actions">'+button(route,'Napisz do nas','mailto:info@longwaveboards.com')+button(route,'+48 882 334 889','tel:+48882334889')+'</div></div></section>'
+ return '<section class="brief-contact" id="kontakt-strony"><div class="wrap"><h2>Masz pytanie?</h2><div class="brief-actions">'+button(route,'+48 882 334 889','tel:+48882334889')+button(route,'info@longwaveboards.com','mailto:info@longwaveboards.com')+'</div></div></section>'
+def values_markup(route,values):
+ cards=''.join(values).replace('src="../assets/','src="'+prefix(route)+'../assets/').replace('srcset="../assets/','srcset="'+prefix(route)+'../assets/').replace(', ../assets/',', '+prefix(route)+'../assets/')
+ return '<section class="brief-values wrap" id="wartosci"><p class="kicker">Nasze wartości</p><h2>Dlaczego LONGWAVE?</h2><div class="brief-value-track" tabindex="0" role="region" aria-label="Osiem wartości LONGWAVE">'+cards+'</div></section>'
+def reels_markup(route,p):
+ manifest=ROOT/'sources/destination-reels.json'
+ items=json.loads(manifest.read_text()).get(p.get('reelsKey'),[]) if manifest.exists() else []
+ if not items:return ''
+ title='LONGWAVE CAMP '+{'lazy':'ŁAZY','jastarnia':'JASTARNIA','dabki':'DĄBKI','rodos':'GRECJA','festiwal':''}.get(p.get('reelsKey'),'')+' VIBES'
+ base=prefix(route)+'../assets/'
+ return '<section class="brief-reels wrap"><h2>'+title+'</h2><div class="brief-reel-track" tabindex="0" role="region" aria-label="Filmy z wyjazdu">'+''.join('<video controls playsinline preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(x['label'])+'"></video>' for x in items)+'</div></section>'
+def packing_markup(route):
+ items=['Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','Legitymacja szkolna','Kieszonkowe — około 100 zł','Mały plecak','Krem z filtrem UV','Strój kąpielowy na przebranie','Kurtka przeciwdeszczowa','Dwa ręczniki: pod prysznic i na plażę','Dres i wygodne ubrania do aktywności']
+ return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'packing.webp','blocks':[{'type':'li','text':x} for x in items]},0)
+def booking_markup(route,p,terms):
+ from home_offers import link
+ groups={}
+ for t in terms:groups.setdefault(t['title'],[]).append(t)
+ markup=''
+ for title,items in groups.items():
+  markup+='<div class="brief-term-group"><h3>'+E(title)+'</h3>'
+  for t in items:
+   action='<span class="term-pending">Zapisy wkrótce</span>' if t.get('draft') else '<a class="pill" href="'+link(t)+'">Zarezerwuj'+ARROW+'</a>'
+   markup+='<div class="brief-term-row"><strong>'+E(t['dates'])+'</strong>'+action+'</div>'
+  markup+='</div>'
+ if p.get('location')=='jastarnia' and not any('2.0' in t['title'] for t in terms):markup+='<div class="brief-term-group"><h3>LONGWAVE Home Spot 2.0</h3><p>Terminy drugiej bazy nie są jeszcze opublikowane w aplikacji.</p></div>'
+ if not markup:
+  planned=p.get('plannedDates',[])
+  prices=next((s.get('priceOptions',[]) for s in p.get('sections',[]) if s.get('id')=='ceny'),[]) if p.get('sailingLayout') else []
+  markup=''.join('<div class="brief-term-row"><div><strong>'+E(x)+'</strong>'+''.join('<p>'+E(o['label'])+' · cena regularna '+E(o['regular'])+' zł / osoba; cena promocyjna '+E(o['promo'])+' zł / osoba.</p>' for o in prices if o['date']==x)+'</div><span class="term-pending">Zapowiedź wyjazdu</span></div>' for x in planned)+'<p>Zapisy na ten wyjazd nie są jeszcze otwarte w aplikacji. Sprawdź aktualną dostępność lub skontaktuj się z nami.</p>'
+ return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main"><p class="kicker">Twój kolejny wyjazd</p><h2>Terminy i rezerwacja</h2><div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app"><img src="'+prefix(route)+'../assets/app-phone.webp" alt="Podgląd aplikacji LONGWAVE do zapisów na wyjazdy" width="640" height="1200" loading="lazy"><p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji','https://app.longwaveboards.com/#oferty')+'</aside></section>'
 def faq_markup(groups):
  return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join('<details><summary>'+E(q['title'])+'</summary><div class="brief-details-body">'+copy(q['blocks'])+'</div></details>' for q in g['questions'])+'</section>' for g in groups)
 def build():
@@ -89,60 +120,63 @@ def build():
  for p in pages:
   r=p['route'];loc=p.get('location');booking=bool(loc or p.get('offerId') or p.get('inquiry'))
   cta=('#dostepnosc' if loc or p.get('offerId') else '#ceny' if '/rejsy-chorwacja/' in r else '#kontakt-strony' if p.get('contact') or p.get('inquiry') else '#opis')
-  label='Sprawdź terminy' if loc or p.get('offerId') else 'Terminy i ceny' if '#ceny'==cta else 'Porozmawiajmy' if cta=='#kontakt-strony' else 'Poznaj nas'
-  herocta=f'<a class="pill" href="{cta}"'+(' data-location-cta="hero" aria-label="Sprawdź terminy: '+E(p['title'])+'"' if loc else '')+'>'+label+ARROW+'</a>'
+  label='Zarezerwuj wyjazd' if loc or p.get('offerId') else 'Terminy i ceny' if '#ceny'==cta else 'Porozmawiajmy' if cta=='#kontakt-strony' else 'Poznaj nas'
+  terms=[t for t in catalog if t['location']==loc and t['category'].casefold()=='camp'] if loc else [t for t in live if (p.get('offerId') and t['offerId']==p['offerId']) or (p.get('sailingLayout') and 'rejs' in t['title'].casefold() and ('maj' in t['title'].casefold())==r.endswith('majowka'))]
+  from home_offers import link
+  active=next((t for t in terms if not t.get('draft')),None)
+  hero_target=link(active) if active else 'https://app.longwaveboards.com/#oferty'
+  if p.get('destinationLayout') or p.get('sailingLayout'):label='Zarezerwuj wyjazd';cta='#dostepnosc'
+  herocta='<a class="pill" href="'+(hero_target if p.get('destinationLayout') or p.get('sailingLayout') else cta)+'">'+label+ARROW+'</a>'
   body=f'<section class="brief-hero'+(' brief-hero--short' if p.get('faq') else '')+'">'+image(r,p['hero'],True)+'<div class="brief-hero-veil"></div><div class="wrap brief-hero-copy"><p class="kicker">'+E(p['kicker'])+'</p><h1>'+E(p['title'])+'</h1>'+herocta+'</div></section>'
   if p.get('heroVideo'):
    video=p['heroVideo'];base=prefix(r)+'../assets/signed-43679/'+video
    player=f'<video class="hero-film" data-desktop-src="{base}-desktop.mp4" data-mobile-src="{base}-mobile.mp4" data-start="{4 if video=="prasonisi" else 0}" poster="{base}-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video>'
+   if video=='prasonisi':
+    player=player.replace('-desktop.mp4','-hq-desktop.mp4').replace('-mobile.mp4','-hq-mobile.mp4').replace('data-start="4"','data-start="0"')
+    player=player.replace(' muted ',f' data-desktop-webm="{base}-hq-desktop.webm" data-mobile-webm="{base}-hq-mobile.webm" muted ')
    body=body.replace('<div class="brief-hero-veil">',player+'<div class="brief-hero-veil">')
    body=body.replace('</section>','<button type="button" class="film-control" hidden aria-pressed="true">Wyłącz film w tle</button></section>',1)
   jumps=[('#opis','Opis campu' if p.get('camp') or loc=='rodos' else 'Poznaj szczegóły')]
   if any(s.get('id')=='zakwaterowanie' for s in p['sections']):jumps.append(('#zakwaterowanie','Zakwaterowanie'))
   if booking:jumps.append((cta,'Terminy i ceny' if cta=='#ceny' else 'Terminy' if cta=='#dostepnosc' else 'Zapytaj o wyjazd'))
-  jumps.append(('#faq','FAQ') if p.get('camp') or p.get('faq') else ('#kontakt-strony','Kontakt'))
+  jumps.append(('#faq','FAQ') if p.get('destinationFaq') or p.get('faq') else ('#kontakt-strony','Kontakt'))
+  if p.get('destinationLayout'):jumps=[('#opis','Opis wyjazdu'),('#zakwaterowanie','Zakwaterowanie'),('#atrakcje','Atrakcje'),('#faq','FAQ')]
   body+='<nav class="brief-jump" aria-label="Na tej stronie"><div class="wrap">'+''.join(f'<a href="{u}">{E(l)}</a>' for u,l in jumps)+'</div></nav>'
   body+='<section class="wrap brief-intro"'+(' id="opis"' if p.get('faq') else '')+'>'+copy(p['intro'])+'</section>'
   if p['features']:body+='<section class="wrap brief-features" aria-label="Co nas wyróżnia">'+''.join(f'<article>{feature_icon(f["title"],i)}<h2>{E(f["title"])}</h2><p>{E(f["text"])}</p></article>' for i,f in enumerate(p['features']))+'</section>'
   if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
   for i,s in enumerate(p['sections']):
+   if p.get('sailingLayout') and s.get('id')=='ceny':
+    body+=booking_markup(r,p,terms);continue
    body+=section(r,s,i)
-   if i==1 and p.get('gallery'):body+=gallery(r,p['gallery'],p.get('galleryLabel','#longwavefamilyvibes'))
+   if s.get('id')==p.get('valuesAfter'):body+=values_markup(r,values)
+   if s.get('id')==p.get('reelsAfter'):
+    body+=reels_markup(r,p)
+    if p.get('packing'):body+=packing_markup(r)
+   if (s.get('id')==p.get('galleryAfter') if p.get('galleryAfter') else i==1) and p.get('gallery'):body+=gallery(r,p['gallery'],p.get('galleryLabel','#longwavefamilyvibes'))
    if s['kind']=='packages':body+='<div class="wrap brief-packages">'+''.join('<article><h3>'+E(x['label'])+'</h3><strong>'+E(x['price'])+'</strong><span>za osobę</span></article>' for x in p.get('packages',[]))+'</div>'
    if s.get('id')=='zakwaterowanie' and p.get('rooms'):body+=gallery(r,p['rooms'],'Zajrzyj do środka.','baza-galeria')
-  if r in ('wyjazdy/rodos','wyjazdy/rodos-dla-kazdego'):
-   body+='<section class="wrap brief-video"><div><p class="kicker">Zobacz Prasonisi</p><h2>Wiatr, woda i nasza ekipa.</h2><p>Zajrzyj na spot, na którym spędzamy dni pełne windsurfingu.</p></div><video controls playsinline preload="none" poster="'+prefix(r)+'../assets/places/hero-rodos-mobile.webp" src="'+href(r,'wyjazdy/rodos/hero-mobile.mp4')+'" aria-label="Film z Prasonisi na Rodos"></video></section>'
   if p.get('map'):
    query=quote(p['map'])
-   body+='<section class="wrap brief-map"><h2>Tutaj się spotykamy.</h2><p>'+E(p['map'])+'</p><iframe title="Mapa: '+E(p['map'])+'" src="https://maps.google.com/maps?q='+query+'&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><a href="https://www.google.com/maps/search/?api=1&amp;query='+query+'">Otwórz trasę w Mapach Google '+ARROW+'</a></section>'
-  if p.get('camp'):
-   body+='<section class="brief-values"><div class="wrap"><p class="kicker">Nasze wartości</p><h2>Dlaczego LONGWAVE?</h2><div class="brief-values-grid">'
-   for v in values:
-    h=re.search(r'<h3>(.*?)</h3>',v,re.S);text=re.findall(r'<p>(.*?)</p>',v,re.S)
-    if h:body+='<details><summary>'+h[1]+'</summary><div class="brief-details-body">'+''.join('<p>'+t+'</p>' for t in text)+'</div></details>'
-   body+='</div></div></section>'
-   from datetime import date
-   if date.today()<=date(2027,3,31):body+='<aside class="brief-promo">Do końca marca możesz skorzystać ze zniżki na wybrany wyjazd. Sprawdź cenę i warunki w ofercie.</aside>'
-  if loc or p.get('offerId'):
-   terms=[t for t in catalog if t['location']==loc and t['category'].casefold()=='camp'] if loc else [t for t in live if t['offerId']==p['offerId']]
-   spec=importlib.util.spec_from_file_location('offer_sync',ROOT/'tools/sync-offers.py');offers=importlib.util.module_from_spec(spec);spec.loader.exec_module(offers)
-   markup=''.join(offers.card(t,prefix(r)+'../') for t in terms) or '<p>Zapytaj nas o najbliższy termin i dostępność miejsc.</p>'+button(r,'Zapytaj o wyjazd','mailto:info@longwaveboards.com')
-   marker='LOCATION_OFFERS' if loc else 'BRIEF_OFFERS'
-   body+='<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-intro"><p class="kicker">Twój kolejny wyjazd</p><h2>Wybierz termin.</h2><p>Zapisy odbywają się w aplikacji LONGWAVE. Przy aktywnym terminie przejdziesz bezpośrednio do oferty.</p><p>Przy zapowiedziach zapisy nie są jeszcze otwarte.</p></div><div class="brief-terms"><!-- '+marker+'_START -->'+markup+'<!-- '+marker+'_END --></div><aside class="brief-booking-app"><img src="'+prefix(r)+'../assets/app-phone.webp" alt="Podgląd aplikacji LONGWAVE do zapisów na wyjazdy" width="640" height="1200" loading="lazy"><p>Wybierz swój termin i dokończ zapis w aplikacji.</p>'+button(r,'Otwórz aplikację','https://app.longwaveboards.com/')+'</aside></section>'
-   if loc:
-    link,text,aria,kicker=offers.destination_cta(terms,p['title'])
-    body+='<aside class="brief-dock"><div><span data-location-offer-label>'+E(kicker)+'</span><strong>'+E(p['title'])+'</strong></div><a class="pill" data-location-cta="dock" href="'+E(link)+'" aria-label="'+E(aria)+'">'+E(text)+ARROW+'</a></aside>'
-  if p.get('camp'):
-   items=['Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','Legitymacja szkolna','Kieszonkowe — około 100 zł','Mały plecak','Krem z filtrem UV','Strój kąpielowy na przebranie','Kurtka przeciwdeszczowa','Dwa ręczniki: pod prysznic i na plażę','Dres i wygodne ubrania do aktywności']
-   body+='<section class="wrap brief-packing"><h2>Nie zapomnij!</h2><ul>'+''.join('<li>'+E(x)+'</li>' for x in items)+'</ul><p>Chcesz połączyć sąsiednie turnusy? Ustalimy możliwość dłuższego pobytu indywidualnie.</p></section><section class="brief-camp-faq" id="faq"><div class="wrap"><p class="kicker">Przed przyjazdem</p><h2>Dobrze wiedzieć.</h2><p>Masz inne pytanie? Zadzwoń: <a href="tel:+48882334889">+48 882 334 889</a>.</p></div>'+faq_markup([faq[0]])+'</section>'
+   if p.get('distance'):body+='<section class="wrap brief-distance"><svg viewBox="0 0 320 100" aria-hidden="true"><path d="M12 75h60V40L42 15 12 40Zm100 0c30-45 60 45 90 0s60 45 90 0M100 40h180m-12-10 12 10-12 10"/></svg><h2>'+E(p['distance'])+'</h2></section>'
+   body+='<section class="brief-map"><div class="wrap"><h2>Tutaj się spotykamy.</h2><p>'+E(p['map'])+'</p></div><iframe title="Mapa: '+E(p['map'])+'" src="https://maps.google.com/maps?q='+query+'&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query='+query+'">Otwórz trasę w Mapach Google '+ARROW+'</a></div></section>'
+  from datetime import date
+  if p.get('promo') and date.today()<=date(2027,3,31):
+   message='DO KOŃCA MARCA ZNIŻKA NA WYJAZDY. SPRAWDŹ I ZAPISZ SIĘ W APLIKACJI LONGWAVE'
+   body+='<aside class="brief-promo"><a href="https://app.longwaveboards.com/#oferty"><span>'+message+'</span><span aria-hidden="true">'+message+'</span></a></aside>'
+  if p.get('destinationLayout'):body+=booking_markup(r,p,terms)
+  if p.get('destinationFaq'):
+   questions=p.get('sailingFaq') or (faq[0]['questions'] if p.get('camp') else [q for g in faq for q in g['questions'] if any(x in q['title'].casefold() for x in ['zapisa','rezerw','ubezpie','płatno'])][:4])
+   body+='<section class="brief-camp-faq" id="faq">'+faq_markup([{'title':'FAQ — WARTO WIEDZIEĆ','questions':questions}])+'<div class="wrap">'+button(r,'Dowiedz się więcej','faq/')+'</div></section>'
   body+=contact(r)
+  if p.get('joinWeeks'):body+='<section class="wrap brief-join"><h2>Połącz turnusy i jedź na więcej niż jeden tydzień</h2>'+button(r,'Przejdź do aplikacji','https://app.longwaveboards.com/#oferty')+'</section>'
   related=[('Łazy','wyjazdy/lazy/','lazy-grupa'),('Jastarnia','wyjazdy/jastarnia/','jastarnia-ekipa'),('Dąbki','wyjazdy/dabki/','dabki-windsurf'),('Grecja','wyjazdy/rodos/','rodos-windsurf')] if loc else [('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/','festiwal-ekipa'),('Rodos dla każdego','wyjazdy/rodos-dla-kazdego/','rodos-windsurf'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/','sailing-maj-zatoka')]
   if r.startswith('o-longwave') or r=='faq':
    related=[('Nasza historia','o-longwave/','historia-pasja'),('Community','o-longwave/club/','community-ekipa'),('Program liderski','o-longwave/program-liderski/','jastarnia-ekipa'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/','lazy-grupa')]
   elif r.startswith('eventy/'):
    related=[('Oferty dla grup','eventy/dla-firm/','festiwal-ekipa'),('Zielone szkoły','eventy/zielone-szkoly/','jastarnia-ekipa'),('Home Spot Jastarnia','noclegi/home-spot-jastarnia/','jastarnia-domek')]
   related=[x for x in related if x[1].rstrip('/')!=r][:3]
-  body+='<section class="wrap brief-related"><h2>Widzimy się też tutaj.</h2><div>'+''.join('<a href="'+href(r,u)+'">'+image(r,img)+'<h3>'+E(t)+ARROW+'</h3></a>' for t,u,img in related if u.rstrip('/')!=r)+'</div></section>'
+  body+='<section class="wrap brief-related"><h2>Odkrywaj z LONGWAVE pozostałe kierunki</h2><div>'+''.join('<a href="'+href(r,u)+'">'+image(r,img)+'<h3>'+E(t)+ARROW+'</h3></a>' for t,u,img in related if u.rstrip('/')!=r)+'</div></section>'
   desc=' '.join(p['intro'][0]['text'].split())+' '+p['kicker']
   mod.shell(r,p['title'],desc[:165],body)
   file=SITE/r/'index.html';htmltext=file.read_text().replace('class="content-page ', 'class="brief-page content-page ')
@@ -153,8 +187,8 @@ def build():
   file.write_text(htmltext)
  # Sailing overview links the two distinct offers rather than mixing dates and prices.
  r='wyjazdy/rejsy-chorwacja'
- body='<section class="wrap brief-intro" id="opis"><p class="kicker">Wyjazdy dla każdego</p><h1>Chorwacja pod żaglami.</h1><p>Wybierz majówkę na katamaranie albo wrześniowy rejs. Poznaj bazę, plan i warunki każdego wyjazdu.</p></section><section class="wrap brief-sailing-grid">'
- for route,title,date,img in [('majowka','Majówka na katamaranie','1–8 maja 2027','sailing-maj-zatoka'),('wrzesien','Wrzesień pod żaglami','11–18 lub 18–25 września 2027','sailing-wrzesien-jacht')]:
+ body='<section class="wrap brief-intro" id="opis"><p class="kicker">Wyjazdy dla każdego</p><h1>Chorwacja pod żaglami.</h1><p>Wybierz majówkę na katamaranie albo wrześniowy rejs.</p><p>Poznaj bazę, plan i warunki każdego wyjazdu.</p></section><section class="wrap brief-sailing-grid">'
+ for route,title,date,img in [('majowka','Majówka na katamaranie','1–8 maja 2027','sailing-maj-zatoka'),('wrzesien','Wrześniowe rejsy','11–18 lub 18–25 września 2027','sailing-wrzesien-jacht')]:
   body+='<a href="'+route+'/">'+image(r,img)+'<div><p class="kicker">'+date+'</p><h2>'+title+'</h2><span>Poznaj rejs '+ARROW+'</span></div></a>'
  body+='</section>'+contact(r)
  mod.shell(r,'Rejsy Chorwacja','Rejsy LONGWAVE w Chorwacji: majówka na katamaranie i wrześniowe wyjazdy pod żaglami w 2027 roku.',body)

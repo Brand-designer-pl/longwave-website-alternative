@@ -41,7 +41,7 @@ def rewrite(text,route):
    elif key in MAP: target=MAP[key]
    else: raise ValueError('Unmapped old URL: '+href)
    return 'href="'+E(rel(route,target))+'"'
-  if host=='longwavehomespot.com': return 'href="https://booking.hotres.pl/v4_step1?lang=pl&amp;oid=5121"'
+  if host=='longwavehomespot.com': return 'href="https://longwavehomespot.com/"'
   return m[0]
  return re.sub(r'href="([^"]+)"',fix,text)
 def header(route):
@@ -70,8 +70,11 @@ def decoration(route,kind='wave'):
  prefix='../'*len([x for x in route.split('/') if x])
  return f'<div class="surf-mark content-decoration" data-content-mark="{kind}" aria-hidden="true"><img src="{prefix}art/{kind}.svg" alt="" width="100" height="100" loading="lazy"><span class="surf-mark-player"></span></div>'
 def footer(route):
- links=[('wyjazdy','Wyjazdy'),('noclegi','Noclegi'),('kontakt','Kontakt'),('faq','FAQ'),('polityka-prywatnosci','Polityka prywatności'),('regulamin-serwisu','Regulamin serwisu')]
- return '<footer class="footer"><div class="wrap footer-row"><a class="wordmark" href="'+rel(route,'')+'" aria-label="LONGWAVE, strona główna"><img src="'+asset(route,'logo.webp')+'" width="1920" height="1357" alt="" decoding="async"></a><nav aria-label="Stopka">'+''.join('<a href="'+rel(route,url)+'">'+label+'</a>' for url,label in links)+'</nav><div class="footer-meta"><span>LONGWAVE Zuzanna Przybylska · NIP 5842812617</span><a href="mailto:info@longwaveboards.com">info@longwaveboards.com</a><a href="tel:+48882334889">+48 882 334 889</a></div></div></footer>'
+ text=re.search(r'<footer class="footer home-footer">.*?</footer>',HEADER_SOURCE.read_text(),re.S).group()
+ def shift(m):
+  url=m[2]
+  return m[0] if url.startswith(('https:','mailto:','tel:')) else m[1]+'="'+'../'*len(route.split('/'))+url+'"'
+ return re.sub(r'(href|src)="([^"]+)"',shift,text)
 def support_sections(route,page):
  out=''
  for i,s in enumerate(page.get('sections',[])):

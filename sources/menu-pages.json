@@ -21,7 +21,7 @@
         },
         {
           "type": "p",
-          "text": "Szykują się wypasione wakacje - po naszemu!"
+          "text": "Szykują się wypasione wakacje!"
         }
       ],
       "hero": "lazy-grupa",
@@ -105,7 +105,9 @@
             }
           ],
           "image": "signed-08c381ad5fb2",
-          "kind": "split"
+          "kind": "split",
+          "photoSide": "left",
+          "id": "zapewniamy"
         },
         {
           "title": "KADRA I BEZPIECZEŃSTWO",
@@ -140,7 +142,8 @@
             }
           ],
           "image": "signed-e0b0ce07cc20",
-          "kind": "split"
+          "kind": "split",
+          "id": "wyzywienie"
         },
         {
           "title": "Przykładowy dzień obozu",
@@ -159,26 +162,87 @@
           ]
         },
         {
-          "title": "Atrakcje: ruch, przygoda i dobra zabawa",
+          "title": "ATRAKCJE",
           "blocks": [
             {
               "type": "p",
-              "text": "Nie zabraknie tego, co nasi obozowicze już dobrze znają i lubią: warsztatów na deskach LONGWAVE, skimboardu, trickboardu, slackline’u, zajęć z pierwszej pomocy, kreatywnych warsztatów DIY, porannego rozruchu i jogi. Do tego festiwal kolorów, wieczory filmowe pod chmurką i mnóstwo wspólnych aktywności."
+              "text": "Nie zabraknie tego, co nasi obozowicze już dobrze znają i lubią:"
+            },
+            {
+              "type": "li",
+              "text": "warsztatów na deskach LONGWAVE"
+            },
+            {
+              "type": "li",
+              "text": "skimboardu"
+            },
+            {
+              "type": "li",
+              "text": "trickboardu"
+            },
+            {
+              "type": "li",
+              "text": "slackline’u"
+            },
+            {
+              "type": "li",
+              "text": "zajęć z pierwszej pomocy"
+            },
+            {
+              "type": "li",
+              "text": "kreatywnych warsztatów DIY"
+            },
+            {
+              "type": "li",
+              "text": "porannego rozruchu i jogi"
+            },
+            {
+              "type": "li",
+              "text": "wieczorów filmowych pod chmurką i nie tylko"
+            },
+            {
+              "type": "li",
+              "text": "mnóstwa wspólnych aktywności i niespodzianek"
             },
             {
               "type": "p",
-              "text": "A kiedy przyjdzie czas na chwilę relaksu? Czekają na nas baseny z podgrzewaną wodą, aquapark, animacje, minigolf, tenis stołowy i gokarty."
+              "text": "A kiedy przyjdzie czas na chwilę relaksu? Czekają na nas:"
+            },
+            {
+              "type": "li",
+              "text": "baseny z podgrzewaną wodą"
+            },
+            {
+              "type": "li",
+              "text": "aquapark"
+            },
+            {
+              "type": "li",
+              "text": "animacje"
+            },
+            {
+              "type": "li",
+              "text": "minigolf"
+            },
+            {
+              "type": "li",
+              "text": "tenis stołowy"
+            },
+            {
+              "type": "li",
+              "text": "gokarty"
             },
             {
               "type": "p",
-              "text": "Dużo ruchu, nowych doświadczeń i dobrej zabawy. Wszystko w klimacie LONGWAVE!"
+              "text": "Wszystko w klimacie LONGWAVE!"
             }
           ],
           "image": "lazy-zjezdzalnia",
-          "kind": "split"
+          "kind": "split",
+          "id": "atrakcje"
         },
         {
-          "title": "Mniej telefonu, więcej prawdziwych przygód",
+          "title": "Mniej telefonu, więcej bycia tu i teraz",
           "blocks": [
             {
               "type": "p",
@@ -194,10 +258,27 @@
             }
           ],
           "image": "lazy-gry",
-          "kind": "note"
+          "kind": "note",
+          "id": "telefony"
         },
         {
-          "title": "Cena zawiera",
+          "title": "HOLIDAY GOLDEN RESORT",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Podczas obozu mieszkamy w domkach letniskowych z własnymi łazienkami. Wszystkie domki zlokalizowane są blisko siebie, żeby nasza ekipa mogła być razem, a uczestnicy czuli się swobodnie i bezpiecznie."
+            },
+            {
+              "type": "p",
+              "text": "Holiday Golden Resort to nie jest typowy ośrodek kolonijny (nasze biuro podróży jako jedyne oferuje tutaj obozy dla dzieci), ale wakacyjny kompleks z bogatą infrastrukturą, z której korzystamy podczas obozu. Dzięki temu możemy połączyć nasz autorski program z atrakcjami dostępnymi na miejscu."
+            }
+          ],
+          "image": "lazy-domki",
+          "kind": "split",
+          "id": "zakwaterowanie"
+        },
+        {
+          "title": "Cena obejmuje",
           "blocks": [
             {
               "type": "li",
@@ -241,10 +322,11 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
+          "kind": "accordion",
+          "id": "cena"
         },
         {
-          "title": "Cena nie zawiera",
+          "title": "Cena nie obejmuje",
           "blocks": [
             {
               "type": "li",
@@ -256,23 +338,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
-        },
-        {
-          "title": "Nasza baza — Holiday Golden Resort",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Podczas obozu mieszkamy w domkach letniskowych z własnymi łazienkami. Wszystkie domki zlokalizowane są blisko siebie, żeby nasza ekipa mogła być razem, a uczestnicy czuli się swobodnie i bezpiecznie."
-            },
-            {
-              "type": "p",
-              "text": "Holiday Golden Resort to nie jest typowy ośrodek kolonijny (nasze biuro podróży jako jedyne oferuje tutaj obozy dla dzieci), ale wakacyjny kompleks z bogatą infrastrukturą, z której korzystamy podczas obozu. Dzięki temu możemy połączyć nasz autorski program z atrakcjami dostępnymi na miejscu."
-            }
-          ],
-          "image": "lazy-domki",
-          "kind": "split",
-          "id": "zakwaterowanie"
+          "kind": "accordion",
+          "id": "cena-nie"
         }
       ],
       "location": "lazy",
@@ -297,7 +364,17 @@
       ],
       "map": "Holiday Golden Resort Łazy",
       "camp": true,
-      "galleryLabel": "#longwavefamilyvibes"
+      "galleryLabel": "#longwavefamilyvibes",
+      "destinationLayout": true,
+      "joinWeeks": true,
+      "galleryAfter": "zapewniamy",
+      "valuesAfter": "atrakcje",
+      "reelsAfter": "telefony",
+      "reelsKey": "lazy",
+      "distance": "Tuż przy samej plaży",
+      "packing": true,
+      "promo": true,
+      "destinationFaq": true
     },
     {
       "route": "wyjazdy/jastarnia",
@@ -306,7 +383,7 @@
       "intro": [
         {
           "type": "p",
-          "text": "Jastarnia - FEELS LIKE HOME!"
+          "text": "FEELS LIKE HOME"
         },
         {
           "type": "p",
@@ -346,7 +423,7 @@
       ],
       "sections": [
         {
-          "title": "SURF, PROGRES & GOOD VIBES",
+          "title": "SURF, PROGRES, GOOD VIBES",
           "blocks": [
             {
               "type": "p",
@@ -418,7 +495,9 @@
             }
           ],
           "image": "signed-e43d3b896f32",
-          "kind": "split"
+          "kind": "split",
+          "photoSide": "left",
+          "id": "zapewniamy"
         },
         {
           "title": "KADRA I BEZPIECZEŃSTWO",
@@ -437,7 +516,8 @@
             }
           ],
           "image": "signed-8d90b569c3fc",
-          "kind": "split"
+          "kind": "split",
+          "id": "kadra"
         },
         {
           "title": "WYŻYWIENIE",
@@ -460,7 +540,8 @@
             }
           ],
           "image": "signed-f856a0091ded",
-          "kind": "split"
+          "kind": "split",
+          "id": "wyzywienie"
         },
         {
           "title": "Przykładowy dzień obozu",
@@ -539,11 +620,11 @@
           "id": "dzien"
         },
         {
-          "title": "NIE TYLKO WINDSURFING",
+          "title": "ATRAKCJE. NIE TYLKO WINDSURFING",
           "blocks": [
             {
               "type": "p",
-              "text": "Na wodzie, na lądzie i zawsze aktywnie! Program dopasowujemy do pogody, warunków na zatoce i możliwości grupy."
+              "text": "Program dopasowujemy do pogody, warunków na zatoce i możliwości grupy."
             },
             {
               "type": "h3",
@@ -599,10 +680,11 @@
             }
           ],
           "image": "jastarnia-tenis",
-          "kind": "split"
+          "kind": "split",
+          "id": "atrakcje"
         },
         {
-          "title": "Mniej telefonu, więcej prawdziwych przygód",
+          "title": "Mniej telefonu, więcej bycia tu i teraz",
           "blocks": [
             {
               "type": "p",
@@ -618,7 +700,40 @@
             }
           ],
           "image": "jastarnia-relaks",
-          "kind": "note"
+          "kind": "note",
+          "id": "telefony"
+        },
+        {
+          "title": "Nasza baza. LONGWAVE Home Spot",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Naszą bazą jest LONGWAVE HOME SPOT oraz LONGWAVE HOME SPOT 2.0 położony na terenie kempingu Molo Surf w Jastarni."
+            },
+            {
+              "type": "p",
+              "text": "Mieszkamy w domkach urządzonych w surferskim stylu, z wygodnymi łóżkami i miejscem na rzeczy osobiste."
+            },
+            {
+              "type": "p",
+              "text": "Jesteśmy blisko szkółki, zatoki i wszystkich najważniejszych atrakcji Półwyspu."
+            },
+            {
+              "type": "p",
+              "text": "Na miejscu mamy przestrzeń do wspólnego spędzania czasu, odpoczynku i integracji."
+            },
+            {
+              "type": "p",
+              "text": "To nie jest typowy ośrodek kolonijny. To nasza surferska baza, w której każdy szybko staje się częścią ekipy."
+            },
+            {
+              "type": "p",
+              "text": "Lokalizacja: ul. Rybacka 33, Jastarnia."
+            }
+          ],
+          "image": "signed-b988c46d302e",
+          "kind": "split",
+          "id": "zakwaterowanie"
         },
         {
           "title": "Cena obejmuje",
@@ -665,7 +780,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
+          "kind": "accordion",
+          "id": "cena"
         },
         {
           "title": "Cena nie obejmuje",
@@ -684,39 +800,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
-        },
-        {
-          "title": "Nasza baza — LONGWAVE Home Spot",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Naszą bazą jest LONGWAVE HOME SPOT oraz LONGWAVE HOME SPOT 2.0 położony na terenie kempingu Molo Surf w Jastarni."
-            },
-            {
-              "type": "p",
-              "text": "Mieszkamy w domkach urządzonych w surferskim stylu, z wygodnymi łóżkami i miejscem na rzeczy osobiste."
-            },
-            {
-              "type": "p",
-              "text": "Jesteśmy blisko szkółki, zatoki i wszystkich najważniejszych atrakcji Półwyspu."
-            },
-            {
-              "type": "p",
-              "text": "Na miejscu mamy przestrzeń do wspólnego spędzania czasu, odpoczynku i integracji."
-            },
-            {
-              "type": "p",
-              "text": "To nie jest typowy ośrodek kolonijny. To nasza surferska baza, w której każdy szybko staje się częścią ekipy."
-            },
-            {
-              "type": "p",
-              "text": "Lokalizacja: ul. Rybacka 33, Jastarnia."
-            }
-          ],
-          "image": "signed-b988c46d302e",
-          "kind": "split",
-          "id": "zakwaterowanie"
+          "kind": "accordion",
+          "id": "cena-nie"
         }
       ],
       "location": "jastarnia",
@@ -748,7 +833,17 @@
       ],
       "map": "Molo Surf Rybacka 33 Jastarnia",
       "camp": true,
-      "galleryLabel": "#longwavefamilyvibes"
+      "galleryLabel": "#longwavefamilyvibes",
+      "destinationLayout": true,
+      "joinWeeks": true,
+      "galleryAfter": "zapewniamy",
+      "valuesAfter": "atrakcje",
+      "reelsAfter": "telefony",
+      "reelsKey": "jastarnia",
+      "distance": "Tuż przy zatoce",
+      "packing": true,
+      "promo": true,
+      "destinationFaq": true
     },
     {
       "route": "wyjazdy/dabki",
@@ -797,7 +892,7 @@
       ],
       "sections": [
         {
-          "title": "O CAMPIE - SURFING PO HISZPAŃSKU",
+          "title": "MUCHO SURF MUCHO AMIGOS",
           "blocks": [
             {
               "type": "p",
@@ -889,7 +984,9 @@
             }
           ],
           "image": "signed-432ec79c6784",
-          "kind": "split"
+          "kind": "split",
+          "photoSide": "left",
+          "id": "zapewniamy"
         },
         {
           "title": "KADRA I BEZPIECZEŃSTWO",
@@ -908,7 +1005,8 @@
             }
           ],
           "image": "signed-8d90b569c3fc",
-          "kind": "split"
+          "kind": "split",
+          "id": "kadra"
         },
         {
           "title": "WYŻYWIENIE",
@@ -919,7 +1017,7 @@
             },
             {
               "type": "p",
-              "text": "Zapewniamy trzy posiłki dziennie. śniadanie, obiad, kolację oraz podwieczorek."
+              "text": "Zapewniamy trzy posiłki dziennie. śniadanie, obiad, kolację oraz podwieczorekk."
             },
             {
               "type": "p",
@@ -931,7 +1029,8 @@
             }
           ],
           "image": "signed-3c408deb2e36",
-          "kind": "split"
+          "kind": "split",
+          "id": "wyzywienie"
         },
         {
           "title": "Przykładowy dzień obozu",
@@ -1018,7 +1117,7 @@
           "id": "dzien"
         },
         {
-          "title": "Atrakcje — każdy dzień jest inny",
+          "title": "ATRAKCJE. KAŻDY DZIEŃ JEST INNY",
           "blocks": [
             {
               "type": "h3",
@@ -1126,10 +1225,11 @@
             }
           ],
           "image": "signed-73183ac8246f",
-          "kind": "split"
+          "kind": "split",
+          "id": "atrakcje"
         },
         {
-          "title": "Mniej telefonu, więcej prawdziwych przygód",
+          "title": "Mniej telefonu, więcej bycia tu i teraz",
           "blocks": [
             {
               "type": "p",
@@ -1145,7 +1245,32 @@
             }
           ],
           "image": "dabki-ognisko",
-          "kind": "note"
+          "kind": "note",
+          "id": "telefony"
+        },
+        {
+          "title": "WIND4YOU",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Ośrodek wypoczynkowy WIND4YOU, położony bezpośrednio nad Jeziorem Bukowo, w otoczeniu natury."
+            },
+            {
+              "type": "p",
+              "text": "Na miejscu mamy bazę sportów wodnych, dużo przestrzeni do wspólnego spędzania czasu oraz boiska do piłki nożnej, koszykówki i siatkówki plażowej."
+            },
+            {
+              "type": "p",
+              "text": "Codzienne szkolenia odbywają się nad jeziorem, a bliskość Bałtyku daje nam dodatkowe możliwości aktywnego wypoczynku."
+            },
+            {
+              "type": "p",
+              "text": "Lokalizacja: Gleźnowo 57, 76-156 Dąbki."
+            }
+          ],
+          "image": "dabki-domki",
+          "kind": "split",
+          "id": "zakwaterowanie"
         },
         {
           "title": "Cena obejmuje",
@@ -1156,7 +1281,7 @@
             },
             {
               "type": "li",
-              "text": "Trzy posiłki dziennie i podwieczore"
+              "text": "Trzy posiłki dziennie i podwieczorek"
             },
             {
               "type": "li",
@@ -1196,7 +1321,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
+          "kind": "accordion",
+          "id": "cena"
         },
         {
           "title": "Cena nie obejmuje",
@@ -1208,38 +1334,11 @@
             {
               "type": "li",
               "text": "Opcjonalnej diety wegetariańskiej"
-            },
-            {
-              "type": "p",
-              "text": "Dojazd i odbiór uczestników odbywają się we własnym zakresie, w wyznaczonych godzinach."
             }
           ],
           "image": null,
-          "kind": "accordion"
-        },
-        {
-          "title": "Nasza baza — WIND4YOU",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Ośrodek wypoczynkowy WIND4YOU, położony bezpośrednio nad Jeziorem Bukowo, w otoczeniu natury."
-            },
-            {
-              "type": "p",
-              "text": "Na miejscu mamy bazę sportów wodnych, dużo przestrzeni do wspólnego spędzania czasu oraz boiska do piłki nożnej, koszykówki i siatkówki plażowej."
-            },
-            {
-              "type": "p",
-              "text": "Codzienne szkolenia odbywają się nad jeziorem, a bliskość Bałtyku daje nam dodatkowe możliwości aktywnego wypoczynku."
-            },
-            {
-              "type": "p",
-              "text": "Lokalizacja: Gleźnowo 57, 76-156 Dąbki."
-            }
-          ],
-          "image": "dabki-domki",
-          "kind": "split",
-          "id": "zakwaterowanie"
+          "kind": "accordion",
+          "id": "cena-nie"
         }
       ],
       "location": "dabki",
@@ -1264,7 +1363,17 @@
       ],
       "map": "WIND4YOU Gleźnowo 57 Dąbki",
       "camp": true,
-      "galleryLabel": "#longwavefamilyvibes"
+      "galleryLabel": "#longwavefamilyvibes",
+      "destinationLayout": true,
+      "joinWeeks": true,
+      "galleryAfter": "zapewniamy",
+      "valuesAfter": "atrakcje",
+      "reelsAfter": "telefony",
+      "reelsKey": "dabki",
+      "distance": "Tuż przy jeziorze. 3 km od morza",
+      "packing": true,
+      "promo": true,
+      "destinationFaq": true
     },
     {
       "route": "wyjazdy/rodos",
@@ -1273,7 +1382,7 @@
       "intro": [
         {
           "type": "p",
-          "text": "PROGRES z LONGWAVE na Prasonisi!"
+          "text": "PROGRES Z LONGWAVE"
         },
         {
           "type": "p",
@@ -1313,7 +1422,7 @@
       ],
       "sections": [
         {
-          "title": "Windsurfing na Prasonisi",
+          "title": "WINDSURFING. WINGFOIL. GRECJA.",
           "blocks": [
             {
               "type": "p",
@@ -1354,11 +1463,104 @@
             {
               "type": "p",
               "text": "A po intensywnym dniu? Basen, greckie jedzenie, warsztaty, wspólne wieczory i zasłużony odpoczynek."
+            },
+            {
+              "type": "h3",
+              "text": "Dla kogo?"
+            },
+            {
+              "type": "p",
+              "text": "Dla młodzieży 14+, dorosłych i rodzin, które lubią aktywnie spędzać czas."
+            },
+            {
+              "type": "p",
+              "text": "Nie musisz umieć pływać na windsurfingu ani wing foilu, żeby pojechać z nami do Grecji!"
+            },
+            {
+              "type": "p",
+              "text": "Zapraszamy zarówno osoby początkujące, które chcą rozpocząć swoją przygodę, jak i tych, którzy mają już doświadczenie i marzą o kolejnym poziomie."
+            },
+            {
+              "type": "p",
+              "text": "Grupy dobieramy według umiejętności, dzięki czemu każdy może pracować nad własnymi celami."
+            },
+            {
+              "type": "p",
+              "text": "Pierwszy ślizg? Start z wody? Pewniejsze starty? A może po prostu więcej swobody na wodzie?"
+            },
+            {
+              "type": "p",
+              "text": "Każdy progres się liczy!"
             }
           ],
-          "image": "rodos-windsurf",
+          "image": "signed-a5f9df9efdc4",
           "kind": "split",
           "id": "opis"
+        },
+        {
+          "title": "CO ZAPEWNIAMY?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Chcemy, żebyście mogli skupić się na tym, po co tutaj przyjeżdżacie - wodzie, progresie i wspólnej przygodzie."
+            },
+            {
+              "type": "li",
+              "text": "Kameralne grupy szkoleniowe maksymalnie 5 osób."
+            },
+            {
+              "type": "li",
+              "text": "Polskich instruktorów Wind4Fun  profesjonalne podejście i wsparcie na wodzie."
+            },
+            {
+              "type": "li",
+              "text": "Treningi dopasowane do poziomu  dla początkujących i zaawansowanych."
+            },
+            {
+              "type": "li",
+              "text": "Asekurację na wodzie  podczas zaplanowanych szkoleń."
+            },
+            {
+              "type": "li",
+              "text": "Sprawdzone zakwaterowanie  apartamenty w klimatycznym Gennadi."
+            },
+            {
+              "type": "li",
+              "text": "Transport na miejscu  transfer z lotniska, przejazdy na spot, wycieczki po wyspie."
+            },
+            {
+              "type": "li",
+              "text": "Program LONGWAVE  aktywności, integracje i wspólny czas poza wodą."
+            },
+            {
+              "type": "li",
+              "text": "Fotorelację i materiały wideo  pamiątkę z naszych treningów i wspólnej przygody."
+            },
+            {
+              "type": "li",
+              "text": "Pakiet LONGWAVE przygotowany dla uczestników wyjazdu."
+            }
+          ],
+          "image": "signed-aaf3af7715d5",
+          "kind": "split",
+          "photoSide": "left",
+          "id": "zapewniamy"
+        },
+        {
+          "title": "KADRA I BEZPIECZEŃSTWO",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Za LONGWAVE odpowiadają ludzie, którzy na co dzień pracują ze sportem, dziećmi i młodzieżą."
+            },
+            {
+              "type": "p",
+              "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
+            }
+          ],
+          "image": "signed-0a9257b3d3a9",
+          "kind": "split",
+          "id": "kadra"
         },
         {
           "title": "SURF BAZA - WIND4FUN",
@@ -1381,39 +1583,104 @@
             }
           ],
           "image": "signed-9913a09c28f1",
-          "kind": "split"
+          "kind": "split",
+          "id": "surf-baza"
         },
         {
-          "title": "ZAKWATEROWANIE - GRECKI KLIMAT GENNADI",
+          "title": "Wyżywienie",
           "blocks": [
             {
               "type": "p",
-              "text": "Po aktywnym dniu wracamy do Gennadi, klimatycznej miejscowości."
+              "text": "Greckie jedzenie to zdecydowanie jedna z przyjemniejszych części tego wyjazdu! ;P"
             },
             {
               "type": "p",
-              "text": "Mieszkamy w apartamentach 2-, 4- i 6-osobowych, wyposażonych w łazienkę, klimatyzację, aneks kuchenny, Wi-Fi, taras i sejf."
+              "text": "W Gennadi i na Prasonisi znajdziecie lokalne restauracje, tawerny i bary, w których można spróbować tradycyjnej greckiej kuchni (w bardzo dużych porsjach)."
             },
             {
               "type": "p",
-              "text": "Na terenie obiektu znajdują się baseny, restauracja oraz przestrzeń do odpoczynku."
+              "text": "Posiłki organizujemy we własnym zakresie, ale chętnie spotykamy się na wspólnych kolacjach i odkrywamy lokalne smaki."
             },
             {
               "type": "p",
-              "text": "W pobliżu mamy lokalne tawerny, sklepy (nawet warzywniaczek ze swiezymi sokami, smoothie - prosto z okienka) i wszystko, czego potrzeba podczas pobytu."
+              "text": "Orientacyjny budżet na wyżywienie dla młodzieży: około 35 € dziennie."
             },
             {
               "type": "p",
-              "text": "Wieczorami spotykamy się na wspólnych kolacjach, próbujemy greckich przysmaków i odpoczywamy po intensywnych treningach."
-            },
-            {
-              "type": "p",
-              "text": "Trochę sportowego (czyli najlepszego) zmęczenia, trochę wakacyjnego luzu i dużo greckiego jedzenia!"
+              "text": "Wyżywienie nie jest wliczone w cenę wyjazdu."
             }
           ],
-          "image": "rodos-basen",
+          "image": "signed-daa23b554825",
           "kind": "split",
-          "id": "zakwaterowanie"
+          "id": "wyzywienie"
+        },
+        {
+          "title": "PRZYKŁADOWY DZIEŃ  PROGRES NA PRASONISI",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "08:00 Kalimera, Rodos!"
+            },
+            {
+              "type": "p",
+              "text": "Śniadanie, poranna kawa i przygotowanie do dnia."
+            },
+            {
+              "type": "h3",
+              "text": "09:00  Jedziemy na spot!"
+            },
+            {
+              "type": "p",
+              "text": "Przejazd na Prasonisi, przygotowanie sprzętu i omówienie warunków."
+            },
+            {
+              "type": "h3",
+              "text": "10:00  Pierwsza sesja na wodzie"
+            },
+            {
+              "type": "p",
+              "text": "2,5 godziny treningu windsurfingu lub wing foila z instruktorami."
+            },
+            {
+              "type": "h3",
+              "text": "12:30 Przerwa i chill"
+            },
+            {
+              "type": "p",
+              "text": "Lunch, odpoczynek w bazie Wind4Fun i wymiana wrażeń."
+            },
+            {
+              "type": "h3",
+              "text": "15:00  Druga sesja treningowa"
+            },
+            {
+              "type": "p",
+              "text": "Kolejne 2,5 godziny na wodzie, nowe wskazówki i dalszy progres."
+            },
+            {
+              "type": "h3",
+              "text": "18:00  Powrót do Gennadi"
+            },
+            {
+              "type": "p",
+              "text": "Basen, relaks i czas dla siebie."
+            },
+            {
+              "type": "h3",
+              "text": "20:00  Grecki wieczór"
+            },
+            {
+              "type": "p",
+              "text": "Wspólna kolacja w tawernie, lokalne przysmaki, wymiana wrażeniami po calym dniu na wodzie."
+            },
+            {
+              "type": "p",
+              "text": "To przykładowy harmonogram. Godziny oraz liczba i długość sesji zależą od potwierdzonego programu turnusu i warunków na wodzie. Posiłki nie są wliczone w cenę."
+            }
+          ],
+          "image": "signed-6ac00581d1de",
+          "kind": "day",
+          "id": "dzien"
         },
         {
           "title": "ATRAKCJE - NIE TYLKO WINDSURFING",
@@ -1496,131 +1763,71 @@
             }
           ],
           "image": "signed-6a21421cdec1",
-          "kind": "split"
-        },
-        {
-          "title": "DLA KOGO?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Dla młodzieży 14+, dorosłych i rodzin, które lubią aktywnie spędzać czas."
-            },
-            {
-              "type": "p",
-              "text": "Nie musisz umieć pływać na windsurfingu ani wing foilu, żeby pojechać z nami do Grecji!"
-            },
-            {
-              "type": "p",
-              "text": "Zapraszamy zarówno osoby początkujące, które chcą rozpocząć swoją przygodę, jak i tych, którzy mają już doświadczenie i marzą o kolejnym poziomie."
-            },
-            {
-              "type": "p",
-              "text": "Grupy dobieramy według umiejętności, dzięki czemu każdy może pracować nad własnymi celami."
-            },
-            {
-              "type": "p",
-              "text": "Pierwszy ślizg? Start z wody? Pewniejsze starty? A może po prostu więcej swobody na wodzie?"
-            },
-            {
-              "type": "p",
-              "text": "Każdy progres się liczy!"
-            }
-          ],
-          "image": "signed-a5f9df9efdc4",
-          "kind": "split"
-        },
-        {
-          "title": "CO ZAPEWNIAMY?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Chcemy, żebyście mogli skupić się na tym, po co tutaj przyjeżdżacie - wodzie, progresie i wspólnej przygodzie."
-            },
-            {
-              "type": "li",
-              "text": "Kameralne grupy szkoleniowe maksymalnie 5 osób."
-            },
-            {
-              "type": "li",
-              "text": "Polskich instruktorów Wind4Fun  profesjonalne podejście i wsparcie na wodzie."
-            },
-            {
-              "type": "li",
-              "text": "Treningi dopasowane do poziomu  dla początkujących i zaawansowanych."
-            },
-            {
-              "type": "li",
-              "text": "Asekurację na wodzie  podczas zaplanowanych szkoleń."
-            },
-            {
-              "type": "li",
-              "text": "Sprawdzone zakwaterowanie  apartamenty w klimatycznym Gennadi."
-            },
-            {
-              "type": "li",
-              "text": "Transport na miejscu  transfer z lotniska, przejazdy na spot, wycieczki po wyspie."
-            },
-            {
-              "type": "li",
-              "text": "Program LONGWAVE  aktywności, integracje i wspólny czas poza wodą."
-            },
-            {
-              "type": "li",
-              "text": "Fotorelację i materiały wideo  pamiątkę z naszych treningów i wspólnej przygody."
-            },
-            {
-              "type": "li",
-              "text": "Pakiet LONGWAVE przygotowany dla uczestników wyjazdu."
-            }
-          ],
-          "image": "signed-aaf3af7715d5",
-          "kind": "split"
-        },
-        {
-          "title": "KADRA I BEZPIECZEŃSTWO",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Za LONGWAVE odpowiadają ludzie, którzy na co dzień pracują ze sportem, dziećmi i młodzieżą."
-            },
-            {
-              "type": "p",
-              "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
-            }
-          ],
-          "image": "signed-0a9257b3d3a9",
           "kind": "split",
-          "id": "kadra"
+          "id": "atrakcje"
         },
         {
-          "title": "Wyżywienie",
+          "title": "DLACZEGO WRACAMY NA PRASONISI?",
           "blocks": [
             {
               "type": "p",
-              "text": "Greckie jedzenie to zdecydowanie jedna z przyjemniejszych części tego wyjazdu! ;P"
+              "text": "To dla nas wyjątkowe miejsce. Od wielu lat przyjeżdżamy tutaj na własne wakacje, żeby pływać, odpoczywać i cieszyć się tym wszystkim, co daje nam windsurfing."
             },
             {
               "type": "p",
-              "text": "W Gennadi i na Prasonisi znajdziecie lokalne restauracje, tawerny i bary, w których można spróbować tradycyjnej greckiej kuchni (w bardzo dużych porsjach)."
+              "text": "Dzisiaj możemy zabierać tu również Was. I nie ukrywamy - daje nam to MEGA dużo satysfakcji!"
             },
             {
               "type": "p",
-              "text": "Posiłki organizujemy we własnym zakresie, ale chętnie spotykamy się na wspólnych kolacjach i odkrywamy lokalne smaki."
+              "text": "Największą radość sprawia nam obserwowanie Waszych postępów. Pierwsze ślizgi, przełamane bariery, nowe umiejętności i uśmiechy po każdym treningu."
             },
             {
               "type": "p",
-              "text": "Orientacyjny budżet na wyżywienie dla młodzieży: około 35 € dziennie."
+              "text": "A do tego wspaniali ludzie,którzy do nas przyjeżdzają,  wspólne kolacje i atmosfera, dzięki której szybko tworzymy zgraną ekipę."
             },
             {
               "type": "p",
-              "text": "Wyżywienie nie jest wliczone w cenę wyjazdu."
+              "text": "Super jest dzielić się z Wami miejscem, które tak bardzo kochamy, i razem tworzyć kolejne historie LONGWAVE!"
             }
           ],
-          "image": "signed-daa23b554825",
-          "kind": "split"
+          "image": "signed-1dabda67118c",
+          "kind": "split",
+          "id": "dlaczego-prasonisi"
         },
         {
-          "title": "CO OBEJMUJE CENA?",
+          "title": "ZAKWATEROWANIE - GRECKI KLIMAT GENNADI",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Po aktywnym dniu wracamy do Gennadi, klimatycznej miejscowości."
+            },
+            {
+              "type": "p",
+              "text": "Mieszkamy w apartamentach 2-, 4- i 6-osobowych, wyposażonych w łazienkę, klimatyzację, aneks kuchenny, Wi-Fi, taras i sejf."
+            },
+            {
+              "type": "p",
+              "text": "Na terenie obiektu znajdują się baseny, restauracja oraz przestrzeń do odpoczynku."
+            },
+            {
+              "type": "p",
+              "text": "W pobliżu mamy lokalne tawerny, sklepy (nawet warzywniaczek ze swiezymi sokami, smoothie - prosto z okienka) i wszystko, czego potrzeba podczas pobytu."
+            },
+            {
+              "type": "p",
+              "text": "Wieczorami spotykamy się na wspólnych kolacjach, próbujemy greckich przysmaków i odpoczywamy po intensywnych treningach."
+            },
+            {
+              "type": "p",
+              "text": "Trochę sportowego (czyli najlepszego) zmęczenia, trochę wakacyjnego luzu i dużo greckiego jedzenia!"
+            }
+          ],
+          "image": "rodos-basen",
+          "kind": "split",
+          "id": "zakwaterowanie"
+        },
+        {
+          "title": "Cena obejmuje",
           "blocks": [
             {
               "type": "li",
@@ -1672,7 +1879,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
+          "kind": "accordion",
+          "id": "cena"
         },
         {
           "title": "Cena nie obejmuje",
@@ -1699,102 +1907,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
-        },
-        {
-          "title": "PRZYKŁADOWY DZIEŃ  PROGRES NA PRASONISI",
-          "blocks": [
-            {
-              "type": "h3",
-              "text": "08:00 Kalimera, Rodos!"
-            },
-            {
-              "type": "p",
-              "text": "Śniadanie, poranna kawa i przygotowanie do dnia."
-            },
-            {
-              "type": "h3",
-              "text": "09:00  Jedziemy na spot!"
-            },
-            {
-              "type": "p",
-              "text": "Przejazd na Prasonisi, przygotowanie sprzętu i omówienie warunków."
-            },
-            {
-              "type": "h3",
-              "text": "10:00  Pierwsza sesja na wodzie"
-            },
-            {
-              "type": "p",
-              "text": "2,5 godziny treningu windsurfingu lub wing foila z instruktorami."
-            },
-            {
-              "type": "h3",
-              "text": "12:30 Przerwa i chill"
-            },
-            {
-              "type": "p",
-              "text": "Lunch, odpoczynek w bazie Wind4Fun i wymiana wrażeń."
-            },
-            {
-              "type": "h3",
-              "text": "15:00  Druga sesja treningowa"
-            },
-            {
-              "type": "p",
-              "text": "Kolejne 2,5 godziny na wodzie, nowe wskazówki i dalszy progres."
-            },
-            {
-              "type": "h3",
-              "text": "18:00  Powrót do Gennadi"
-            },
-            {
-              "type": "p",
-              "text": "Basen, relaks i czas dla siebie."
-            },
-            {
-              "type": "h3",
-              "text": "20:00  Grecki wieczór"
-            },
-            {
-              "type": "p",
-              "text": "Wspólna kolacja w tawernie, lokalne przysmaki, wymiana wrażeniami po calym dniu na wodzie."
-            },
-            {
-              "type": "p",
-              "text": "To przykładowy harmonogram. Godziny oraz liczba i długość sesji zależą od potwierdzonego programu turnusu i warunków na wodzie. Posiłki nie są wliczone w cenę."
-            }
-          ],
-          "image": "signed-6ac00581d1de",
-          "kind": "day",
-          "id": "dzien"
-        },
-        {
-          "title": "DLACZEGO WRACAMY NA PRASONISI?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "To dla nas wyjątkowe miejsce. Od wielu lat przyjeżdżamy tutaj na własne wakacje, żeby pływać, odpoczywać i cieszyć się tym wszystkim, co daje nam windsurfing."
-            },
-            {
-              "type": "p",
-              "text": "Dzisiaj możemy zabierać tu również Was. I nie ukrywamy - daje nam to MEGA dużo satysfakcji!"
-            },
-            {
-              "type": "p",
-              "text": "Największą radość sprawia nam obserwowanie Waszych postępów. Pierwsze ślizgi, przełamane bariery, nowe umiejętności i uśmiechy po każdym treningu."
-            },
-            {
-              "type": "p",
-              "text": "A do tego wspaniali ludzie,którzy do nas przyjeżdzają,  wspólne kolacje i atmosfera, dzięki której szybko tworzymy zgraną ekipę."
-            },
-            {
-              "type": "p",
-              "text": "Super jest dzielić się z Wami miejscem, które tak bardzo kochamy, i razem tworzyć kolejne historie LONGWAVE!"
-            }
-          ],
-          "image": "signed-1dabda67118c",
-          "kind": "split"
+          "kind": "accordion",
+          "id": "cena-nie"
         }
       ],
       "location": "rodos",
@@ -1818,7 +1932,18 @@
         "rodos-taras"
       ],
       "galleryLabel": "#progrescamp",
-      "heroVideo": "prasonisi"
+      "heroVideo": "prasonisi",
+      "destinationLayout": true,
+      "joinWeeks": true,
+      "galleryAfter": "zapewniamy",
+      "valuesAfter": "atrakcje",
+      "reelsAfter": "dlaczego-prasonisi",
+      "reelsKey": "rodos",
+      "distance": "Surf baza Wind4Fun przy plaży Prasonisi. Noclegi w Gennadi.",
+      "packing": false,
+      "promo": true,
+      "destinationFaq": true,
+      "map": "Prasonisi, Rodos, Grecja"
     },
     {
       "route": "wyjazdy/rodos-dla-kazdego",
@@ -1892,11 +2017,104 @@
             {
               "type": "p",
               "text": "Dużo pływania, dużo śmiechu i mnóstwo satysfakcji z własnych postępów."
+            },
+            {
+              "type": "h3",
+              "text": "Dla kogo?"
+            },
+            {
+              "type": "p",
+              "text": "Dla dorosłych, par, grup znajomych i rodzin, które lubią aktywnie spędzać wakacje."
+            },
+            {
+              "type": "p",
+              "text": "Nie trzeba mieć dużego doświadczenia ani świetnie pływać na windsurfingu, żeby pojechać z nami do Grecji."
+            },
+            {
+              "type": "p",
+              "text": "To miejsce zarówno dla osób, które chcą rozpocząć swoją przygodę ze sportami wodnymi, jak i tych, którzy mają już za sobą wiele godzin na desce i marzą o kolejnym poziomie."
+            },
+            {
+              "type": "p",
+              "text": "Zapraszamy:"
+            },
+            {
+              "type": "li",
+              "text": "Dorosłych  którzy chcą zrobić progres i spędzić wakacje w świetnym towarzystwie."
+            },
+            {
+              "type": "li",
+              "text": "Pary i przyjaciół  szukających aktywnego wyjazdu z czasem na relaks."
+            },
+            {
+              "type": "li",
+              "text": "Rodziny które chcą połączyć wspólne wakacje ze sportową zajawką."
+            },
+            {
+              "type": "li",
+              "text": "Młodzież od 14 lat  chcącą rozwijać umiejętności na wodzie."
+            },
+            {
+              "type": "p",
+              "text": "Grupy szkoleniowe dobieramy do poziomu umiejętności uczestników."
+            },
+            {
+              "type": "p",
+              "text": "Nie każdy musi mieć takie same cele. Ważne, żeby wspólnie dobrze spędzić ten czas!"
             }
           ],
-          "image": "rodos-windsurf",
+          "image": "rodos-ekipa",
           "kind": "split",
           "id": "opis"
+        },
+        {
+          "title": "CO ZAPEWNIAMY?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Chcemy, żebyście mogli skupić się na progresie, wypoczynku i przyjemności ze wspólnego wyjazdu."
+            },
+            {
+              "type": "li",
+              "text": "Kameralne grupy szkoleniowe  maksymalnie 5 osób."
+            },
+            {
+              "type": "li",
+              "text": "Polskich instruktorów Wind4Fun  profesjonalne szkolenia i indywidualne wskazówki."
+            },
+            {
+              "type": "li",
+              "text": "Program dopasowany do poziomu zarówno dla początkujących, jak i zaawansowanych."
+            },
+            {
+              "type": "li",
+              "text": "Asekurację na wodzie  podczas zaplanowanych treningów."
+            },
+            {
+              "type": "li",
+              "text": "Sprawdzone zakwaterowanie  komfortowe apartamenty w Gennadi."
+            },
+            {
+              "type": "li",
+              "text": "Transport na miejscu  transfery z lotniska oraz przejazdy na spot."
+            },
+            {
+              "type": "li",
+              "text": "Program LONGWAVE  wspólne aktywności i integracje poza wodą."
+            },
+            {
+              "type": "li",
+              "text": "Fotorelację i materiały wideo  pamiątkę z naszej greckiej przygody."
+            },
+            {
+              "type": "li",
+              "text": "Pakiet LONGWAVE dla uczestników wyjazdu."
+            }
+          ],
+          "image": "signed-aaf3af7715d5",
+          "kind": "split",
+          "photoSide": "left",
+          "id": "zapewniamy"
         },
         {
           "title": "SURF BAZA - WIND4FUN",
@@ -1919,39 +2137,100 @@
             }
           ],
           "image": "rodos-przygotowanie",
-          "kind": "split"
+          "kind": "split",
+          "id": "surf-baza"
         },
         {
-          "title": "ZAKWATEROWANIE - GRECKI KLIMAT GENNADI",
+          "title": "WYŻYWIENIE -GRECKIE SMAKI!",
           "blocks": [
             {
               "type": "p",
-              "text": "Po aktywnym dniu wracamy do Gennadi, klimatycznej miejscowości."
+              "text": "Nie ukrywamy, grecka kuchnia to jeden z powodów, dla których tak lubimy tu wracać!"
             },
             {
               "type": "p",
-              "text": "Mieszkamy w apartamentach 2-, 4- i 6-osobowych, wyposażonych w łazienkę, klimatyzację, aneks kuchenny, Wi-Fi, taras i sejf."
+              "text": "W Gennadi i na Prasonisi znajdziecie restauracje, tawerny i bary z lokalnymi przysmakami."
             },
             {
               "type": "p",
-              "text": "Na terenie obiektu znajdują się baseny, restauracja oraz przestrzeń do odpoczynku."
+              "text": "Posiłki nie są wliczone w cenę wyjazdu. Każdy może wybrać to, na co ma ochotę, ale chętnie spotykamy się również na wspólnych kolacjach."
             },
             {
               "type": "p",
-              "text": "W pobliżu mamy lokalne tawerny, sklepy (nawet warzywniaczek ze swiezymi sokami, smoothie - prosto z okienka) i wszystko, czego potrzeba podczas pobytu."
-            },
-            {
-              "type": "p",
-              "text": "Wieczorami spotykamy się na wspólnych kolacjach, próbujemy greckich przysmaków i odpoczywamy po intensywnych treningach."
-            },
-            {
-              "type": "p",
-              "text": "Trochę sportowego (czyli najlepszego) zmęczenia, trochę wakacyjnego luzu i dużo greckiego jedzenia!"
+              "text": "Po całym dniu na wodzie pyszne greckie jedzenie smakuje jeszcze lepiej!"
             }
           ],
-          "image": "rodos-basen",
+          "image": "rodos-kolacja",
           "kind": "split",
-          "id": "zakwaterowanie"
+          "id": "wyzywienie"
+        },
+        {
+          "title": "PRZYKŁADOWY DZIEŃ - PROGRES & HOLIDAY MODE",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "08:00  Kalimera, Rodos!"
+            },
+            {
+              "type": "p",
+              "text": "Spokojny poranek, śniadanie i kawa."
+            },
+            {
+              "type": "h3",
+              "text": "09:00  Jedziemy na Prasonisi!"
+            },
+            {
+              "type": "p",
+              "text": "Przygotowanie do treningów, omówienie warunków i planu dnia."
+            },
+            {
+              "type": "h3",
+              "text": "10:00  Pierwsza sesja na wodzie"
+            },
+            {
+              "type": "p",
+              "text": "2,5 godziny szkolenia z polskimi instruktorami."
+            },
+            {
+              "type": "h3",
+              "text": "12:30  Lunch & chill"
+            },
+            {
+              "type": "p",
+              "text": "Czas na posiłek, odpoczynek w bazie i wymianę doświadczeń."
+            },
+            {
+              "type": "h3",
+              "text": "15:00  Druga sesja treningowa"
+            },
+            {
+              "type": "p",
+              "text": "Kolejne 2,5 godziny na wodzie. Pracujemy nad techniką, nowymi manewrami i własnymi celami."
+            },
+            {
+              "type": "h3",
+              "text": "18:00 Powrót do Gennadi"
+            },
+            {
+              "type": "p",
+              "text": "Basen, relaks lub czas z rodziną."
+            },
+            {
+              "type": "h3",
+              "text": "20:00  Grecki wieczór"
+            },
+            {
+              "type": "p",
+              "text": "Wspólna kolacja w tawernie, lokalne przysmaki, rozmowy i planowanie kolejnego dnia."
+            },
+            {
+              "type": "p",
+              "text": "To przykładowy dzień treningowy. Liczbę sesji, ich długość oraz godziny szkolenia potwierdzamy w programie turnusu i dostosowujemy do warunków pogodowych."
+            }
+          ],
+          "image": "rodos-windsurf",
+          "kind": "day",
+          "id": "dzien"
         },
         {
           "title": "ATRAKCJE NIE TYLKO CZAS NA WODZIE",
@@ -2038,127 +2317,75 @@
             }
           ],
           "image": "rodos-zachod",
-          "kind": "split"
+          "kind": "split",
+          "id": "atrakcje"
         },
         {
-          "title": "DLA KOGO?",
+          "title": "DLACZEGO WŁAŚNIE PRASONISI Z LONGWAVE?",
           "blocks": [
             {
               "type": "p",
-              "text": "Dla dorosłych, par, grup znajomych i rodzin, które lubią aktywnie spędzać wakacje."
+              "text": "Bo to miejsce naprawdę dużo dla nas znaczy!"
             },
             {
               "type": "p",
-              "text": "Nie trzeba mieć dużego doświadczenia ani świetnie pływać na windsurfingu, żeby pojechać z nami do Grecji."
+              "text": "To dla nas wyjątkowe miejsce. Od wielu lat przyjeżdżamy tutaj na własne wakacje, żeby pływać, odpoczywać i cieszyć się tym wszystkim, co daje nam windsurfing."
             },
             {
               "type": "p",
-              "text": "To miejsce zarówno dla osób, które chcą rozpocząć swoją przygodę ze sportami wodnymi, jak i tych, którzy mają już za sobą wiele godzin na desce i marzą o kolejnym poziomie."
+              "text": "Dzisiaj możemy zabierać tu również Was. I nie ukrywamy - daje nam to MEGA dużo satysfakcji!"
             },
             {
               "type": "p",
-              "text": "Zapraszamy:"
-            },
-            {
-              "type": "li",
-              "text": "Dorosłych  którzy chcą zrobić progres i spędzić wakacje w świetnym towarzystwie."
-            },
-            {
-              "type": "li",
-              "text": "Pary i przyjaciół  szukających aktywnego wyjazdu z czasem na relaks."
-            },
-            {
-              "type": "li",
-              "text": "Rodziny które chcą połączyć wspólne wakacje ze sportową zajawką."
-            },
-            {
-              "type": "li",
-              "text": "Młodzież od 14 lat  chcącą rozwijać umiejętności na wodzie."
+              "text": "Największą radość sprawia nam obserwowanie Waszych postępów. Pierwsze ślizgi, przełamane bariery, nowe umiejętności i uśmiechy po każdym treningu."
             },
             {
               "type": "p",
-              "text": "Grupy szkoleniowe dobieramy do poziomu umiejętności uczestników."
+              "text": "A do tego wspaniali ludzie,którzy do nas przyjeżdzają,  wspólne kolacje i atmosfera, dzięki której szybko tworzymy zgraną ekipę."
             },
             {
               "type": "p",
-              "text": "Nie każdy musi mieć takie same cele. Ważne, żeby wspólnie dobrze spędzić ten czas!"
+              "text": "Super jest spełniać swoje marzenia i jednocześnie pomagać Wam spełniać Wasze!"
             }
           ],
-          "image": "rodos-ekipa",
-          "kind": "split"
+          "image": "rodos-zachod",
+          "kind": "split",
+          "id": "dlaczego-prasonisi"
         },
         {
-          "title": "CO ZAPEWNIAMY?",
+          "title": "ZAKWATEROWANIE - GRECKI KLIMAT GENNADI",
           "blocks": [
             {
               "type": "p",
-              "text": "Chcemy, żebyście mogli skupić się na progresie, wypoczynku i przyjemności ze wspólnego wyjazdu."
+              "text": "Po aktywnym dniu wracamy do Gennadi, klimatycznej miejscowości."
             },
             {
-              "type": "li",
-              "text": "Kameralne grupy szkoleniowe  maksymalnie 5 osób."
+              "type": "p",
+              "text": "Mieszkamy w apartamentach 2-, 4- i 6-osobowych, wyposażonych w łazienkę, klimatyzację, aneks kuchenny, Wi-Fi, taras i sejf."
             },
             {
-              "type": "li",
-              "text": "Polskich instruktorów Wind4Fun  profesjonalne szkolenia i indywidualne wskazówki."
+              "type": "p",
+              "text": "Na terenie obiektu znajdują się baseny, restauracja oraz przestrzeń do odpoczynku."
             },
             {
-              "type": "li",
-              "text": "Program dopasowany do poziomu zarówno dla początkujących, jak i zaawansowanych."
+              "type": "p",
+              "text": "W pobliżu mamy lokalne tawerny, sklepy (nawet warzywniaczek ze swiezymi sokami, smoothie - prosto z okienka) i wszystko, czego potrzeba podczas pobytu."
             },
             {
-              "type": "li",
-              "text": "Asekurację na wodzie  podczas zaplanowanych treningów."
+              "type": "p",
+              "text": "Wieczorami spotykamy się na wspólnych kolacjach, próbujemy greckich przysmaków i odpoczywamy po intensywnych treningach."
             },
             {
-              "type": "li",
-              "text": "Sprawdzone zakwaterowanie  komfortowe apartamenty w Gennadi."
-            },
-            {
-              "type": "li",
-              "text": "Transport na miejscu  transfery z lotniska oraz przejazdy na spot."
-            },
-            {
-              "type": "li",
-              "text": "Program LONGWAVE  wspólne aktywności i integracje poza wodą."
-            },
-            {
-              "type": "li",
-              "text": "Fotorelację i materiały wideo  pamiątkę z naszej greckiej przygody."
-            },
-            {
-              "type": "li",
-              "text": "Pakiet LONGWAVE dla uczestników wyjazdu."
+              "type": "p",
+              "text": "Trochę sportowego (czyli najlepszego) zmęczenia, trochę wakacyjnego luzu i dużo greckiego jedzenia!"
             }
           ],
-          "image": null,
-          "kind": "accordion"
+          "image": "rodos-basen",
+          "kind": "split",
+          "id": "zakwaterowanie"
         },
         {
-          "title": "WYŻYWIENIE -GRECKIE SMAKI!",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Nie ukrywamy, grecka kuchnia to jeden z powodów, dla których tak lubimy tu wracać!"
-            },
-            {
-              "type": "p",
-              "text": "W Gennadi i na Prasonisi znajdziecie restauracje, tawerny i bary z lokalnymi przysmakami."
-            },
-            {
-              "type": "p",
-              "text": "Posiłki nie są wliczone w cenę wyjazdu. Każdy może wybrać to, na co ma ochotę, ale chętnie spotykamy się również na wspólnych kolacjach."
-            },
-            {
-              "type": "p",
-              "text": "Po całym dniu na wodzie pyszne greckie jedzenie smakuje jeszcze lepiej!"
-            }
-          ],
-          "image": "rodos-kolacja",
-          "kind": "split"
-        },
-        {
-          "title": "CO OBEJMUJE CENA?",
+          "title": "Cena obejmuje",
           "blocks": [
             {
               "type": "li",
@@ -2206,10 +2433,11 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
+          "kind": "accordion",
+          "id": "cena"
         },
         {
-          "title": "CENA NIE OBEJMUJE",
+          "title": "Cena nie obejmuje",
           "blocks": [
             {
               "type": "li",
@@ -2229,106 +2457,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
-        },
-        {
-          "title": "PRZYKŁADOWY DZIEŃ - PROGRES & HOLIDAY MODE",
-          "blocks": [
-            {
-              "type": "h3",
-              "text": "08:00  Kalimera, Rodos!"
-            },
-            {
-              "type": "p",
-              "text": "Spokojny poranek, śniadanie i kawa."
-            },
-            {
-              "type": "h3",
-              "text": "09:00  Jedziemy na Prasonisi!"
-            },
-            {
-              "type": "p",
-              "text": "Przygotowanie do treningów, omówienie warunków i planu dnia."
-            },
-            {
-              "type": "h3",
-              "text": "10:00  Pierwsza sesja na wodzie"
-            },
-            {
-              "type": "p",
-              "text": "2,5 godziny szkolenia z polskimi instruktorami."
-            },
-            {
-              "type": "h3",
-              "text": "12:30  Lunch & chill"
-            },
-            {
-              "type": "p",
-              "text": "Czas na posiłek, odpoczynek w bazie i wymianę doświadczeń."
-            },
-            {
-              "type": "h3",
-              "text": "15:00  Druga sesja treningowa"
-            },
-            {
-              "type": "p",
-              "text": "Kolejne 2,5 godziny na wodzie. Pracujemy nad techniką, nowymi manewrami i własnymi celami."
-            },
-            {
-              "type": "h3",
-              "text": "18:00 Powrót do Gennadi"
-            },
-            {
-              "type": "p",
-              "text": "Basen, relaks lub czas z rodziną."
-            },
-            {
-              "type": "h3",
-              "text": "20:00  Grecki wieczór"
-            },
-            {
-              "type": "p",
-              "text": "Wspólna kolacja w tawernie, lokalne przysmaki, rozmowy i planowanie kolejnego dnia."
-            },
-            {
-              "type": "p",
-              "text": "To przykładowy dzień treningowy. Liczbę sesji, ich długość oraz godziny szkolenia potwierdzamy w programie turnusu i dostosowujemy do warunków pogodowych."
-            }
-          ],
-          "image": "rodos-windsurf",
-          "kind": "day",
-          "id": "dzien"
-        },
-        {
-          "title": "DLACZEGO WŁAŚNIE PRASONISI Z LONGWAVE?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Bo to miejsce naprawdę dużo dla nas znaczy!"
-            },
-            {
-              "type": "p",
-              "text": "To dla nas wyjątkowe miejsce. Od wielu lat przyjeżdżamy tutaj na własne wakacje, żeby pływać, odpoczywać i cieszyć się tym wszystkim, co daje nam windsurfing."
-            },
-            {
-              "type": "p",
-              "text": "Dzisiaj możemy zabierać tu również Was. I nie ukrywamy - daje nam to MEGA dużo satysfakcji!"
-            },
-            {
-              "type": "p",
-              "text": "Największą radość sprawia nam obserwowanie Waszych postępów. Pierwsze ślizgi, przełamane bariery, nowe umiejętności i uśmiechy po każdym treningu."
-            },
-            {
-              "type": "p",
-              "text": "A do tego wspaniali ludzie,którzy do nas przyjeżdzają,  wspólne kolacje i atmosfera, dzięki której szybko tworzymy zgraną ekipę."
-            },
-            {
-              "type": "p",
-              "text": "Super jest spełniać swoje marzenia i jednocześnie pomagać Wam spełniać Wasze!"
-            }
-          ],
-          "image": "rodos-zachod",
-          "kind": "split"
+          "kind": "accordion",
+          "id": "cena-nie"
         }
       ],
       "gallery": [
@@ -2343,7 +2473,18 @@
         "rodos-taras"
       ],
       "inquiry": true,
-      "heroVideo": "prasonisi"
+      "heroVideo": "prasonisi",
+      "destinationLayout": true,
+      "joinWeeks": false,
+      "galleryAfter": "zapewniamy",
+      "valuesAfter": "atrakcje",
+      "reelsAfter": "dlaczego-prasonisi",
+      "reelsKey": "rodos",
+      "distance": "Surf baza Wind4Fun przy plaży Prasonisi. Noclegi w Gennadi.",
+      "packing": false,
+      "promo": false,
+      "destinationFaq": true,
+      "map": "Prasonisi, Rodos, Grecja"
     },
     {
       "route": "wyjazdy/festiwal-longwave",
@@ -2352,7 +2493,7 @@
       "intro": [
         {
           "type": "p",
-          "text": "Łączymy pokolenia. I robimy to po swojemu!"
+          "text": "ŁĄCZYMY POKOLENIA. W NASZYM STYLU."
         },
         {
           "type": "p",
@@ -2381,10 +2522,6 @@
       ],
       "hero": "signed-video-festiwal",
       "features": [
-        {
-          "title": "4 IKONKI  CAŁY OŚRODEK DLA LONGWAVE",
-          "text": "Przez cztery dni WIND4YOU jest tylko dla naszej ekipy."
-        },
         {
           "title": "ŁĄCZYMY POKOLENIA",
           "text": "Dzieci, rodzice, dziadkowie, przyjaciele. Tutaj wiek nie ma znaczenia!"
@@ -2428,48 +2565,101 @@
           "id": "opis"
         },
         {
-          "title": "ZAKWATEROWANIE",
+          "title": "DLA KOGO?",
           "blocks": [
             {
               "type": "p",
-              "text": "Tylko raz w roku mamy taką okazję - cały WIND4YOU na wyłączność LONGWAVE!"
+              "text": "Od 0 do 100 lat! A nawet więcej."
             },
             {
               "type": "p",
-              "text": "Spotykamy się nad Jeziorem Bukowo, w otoczeniu zieleni i z dużą przestrzenią do wspólnego spędzania czasu."
+              "text": "Dla rodzin z dziećmi, par, paczek znajomych, rodziców, dziadków i wszystkich, którzy chcą rozpocząć sezon w dobrym towarzystwie."
             },
             {
               "type": "p",
-              "text": "Na miejscu znajduje się baza sportów wodnych, boiska, strefy rekreacyjne i przestrzeń na wieczorne spotkania."
+              "text": "Nie ma znaczenia, czy pierwszy raz stajesz na desce, czy sporty wodne to Twoja codzienność."
             },
             {
               "type": "p",
-              "text": "A nocleg? Tak, jak lubicie najbardziej:"
-            },
-            {
-              "type": "li",
-              "text": "Kamper lub przyczepa - własne miejsce na parceli z dostępem do prądu."
-            },
-            {
-              "type": "li",
-              "text": "Namiot - dla tych, którzy lubią prawdziwy campingowy klimat."
-            },
-            {
-              "type": "li",
-              "text": "Domek z łazienką - dla osób, które wolą bardziej komfortową opcję."
+              "text": "Przygotowujemy aktywności na różnym poziomie zaawansowania."
             },
             {
               "type": "p",
-              "text": "Niezależnie od tego, jak nocujecie, wszyscy jesteśmy częścią jednej ekipy."
-            },
-            {
-              "type": "p",
-              "text": "Lokalizacja: WIND4YOU, Gleźnowo 57, 76-156 Dąbki."
+              "text": "Nie musisz przyjeżdżać z rodziną. Wystarczy, że masz ochotę spędzić z miło te cztery dni, na miejscu poznasz mnóstwo życzliwych ludzi!"
             }
           ],
-          "image": "festiwal-kamper",
+          "image": "festiwal-taniec",
           "kind": "split",
-          "id": "zakwaterowanie"
+          "id": "dla-kogo"
+        },
+        {
+          "title": "CO ZAPEWNIAMY?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Stawiamy na swobodną atmosferę, różnorodny program i przestrzeń do wspólnego spędzania czasu."
+            },
+            {
+              "type": "li",
+              "text": "Cały ośrodek tylko dla nas - cztery dni w gronie społeczności LONGWAVE."
+            },
+            {
+              "type": "li",
+              "text": "Program dla każdego wieku - zajęcia dla najmłodszych, młodzieży i dorosłych."
+            },
+            {
+              "type": "li",
+              "text": "Wykwalifikowaną kadrę - doświadczeni instruktorzy i organizatorzy na miejscu."
+            },
+            {
+              "type": "li",
+              "text": "Profesjonalny sprzęt - wszystko, czego potrzeba do zaplanowanych zajęć."
+            },
+            {
+              "type": "li",
+              "text": "Aktywności dopasowane do poziomu - zarówno dla początkujących, jak i zaawansowanych."
+            },
+            {
+              "type": "li",
+              "text": "Sport, warsztaty i relaks - każdy może znaleźć coś dla siebie."
+            },
+            {
+              "type": "li",
+              "text": "Muzykę i wieczorne integracje - koncert, ogniska i wspólny czas."
+            },
+            {
+              "type": "li",
+              "text": "Pakiet uczestnika LONGWAVE - mała pamiątka z naszego festiwalu."
+            }
+          ],
+          "image": "signed-758240aaf395",
+          "kind": "split",
+          "photoSide": "left",
+          "id": "zapewniamy"
+        },
+        {
+          "title": "NAJWAŻNIEJSI LUDZIE",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Możesz przyjechać z całą rodziną, ze znajomymi albo w pojedynkę. Przywieźć kampera, rozbić namiot lub zamieszkać w domku."
+            },
+            {
+              "type": "p",
+              "text": "Rano wskoczyć na deskę, po południu wziąć udział w warsztatach, a wieczorem usiąść razem przy muzyce."
+            },
+            {
+              "type": "p",
+              "text": "Nie chodzi o to, żeby zdążyć na wszystkie atrakcje. Chodzi o te cztery dni, które możemy spędzić aktywnie, swobodnie w otoczeniu życzliwych ludzi i natury."
+            },
+            {
+              "type": "p",
+              "text": "ŁĄCZYMY POKOLENIA. JUŻ PO RAZ SIÓDMY!"
+            }
+          ],
+          "image": "signed-bd8392f46ee4",
+          "kind": "split",
+          "id": "kadra"
         },
         {
           "title": "ATRAKCJE - DLA MAŁYCH I DUŻYCH",
@@ -2572,77 +2762,8 @@
             }
           ],
           "image": "signed-d93cfc682d07",
-          "kind": "split"
-        },
-        {
-          "title": "DLA KOGO?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Od 0 do 100 lat! A nawet więcej."
-            },
-            {
-              "type": "p",
-              "text": "Dla rodzin z dziećmi, par, paczek znajomych, rodziców, dziadków i wszystkich, którzy chcą rozpocząć sezon w dobrym towarzystwie."
-            },
-            {
-              "type": "p",
-              "text": "Nie ma znaczenia, czy pierwszy raz stajesz na desce, czy sporty wodne to Twoja codzienność."
-            },
-            {
-              "type": "p",
-              "text": "Przygotowujemy aktywności na różnym poziomie zaawansowania."
-            },
-            {
-              "type": "p",
-              "text": "Nie musisz przyjeżdżać z rodziną. Wystarczy, że masz ochotę spędzić z miło te cztery dni, na miejscu poznasz mnóstwo życzliwych ludzi!"
-            }
-          ],
-          "image": "festiwal-taniec",
-          "kind": "split"
-        },
-        {
-          "title": "CO ZAPEWNIAMY?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Stawiamy na swobodną atmosferę, różnorodny program i przestrzeń do wspólnego spędzania czasu."
-            },
-            {
-              "type": "li",
-              "text": "Cały ośrodek tylko dla nas - cztery dni w gronie społeczności LONGWAVE."
-            },
-            {
-              "type": "li",
-              "text": "Program dla każdego wieku - zajęcia dla najmłodszych, młodzieży i dorosłych."
-            },
-            {
-              "type": "li",
-              "text": "Wykwalifikowaną kadrę - doświadczeni instruktorzy i organizatorzy na miejscu."
-            },
-            {
-              "type": "li",
-              "text": "Profesjonalny sprzęt - wszystko, czego potrzeba do zaplanowanych zajęć."
-            },
-            {
-              "type": "li",
-              "text": "Aktywności dopasowane do poziomu - zarówno dla początkujących, jak i zaawansowanych."
-            },
-            {
-              "type": "li",
-              "text": "Sport, warsztaty i relaks - każdy może znaleźć coś dla siebie."
-            },
-            {
-              "type": "li",
-              "text": "Muzykę i wieczorne integracje - koncert, ogniska i wspólny czas."
-            },
-            {
-              "type": "li",
-              "text": "Pakiet uczestnika LONGWAVE - mała pamiątka z naszego festiwalu."
-            }
-          ],
-          "image": "signed-758240aaf395",
-          "kind": "split"
+          "kind": "split",
+          "id": "atrakcje"
         },
         {
           "title": "WYŻYWIENIE",
@@ -2669,7 +2790,52 @@
             }
           ],
           "image": "festiwal-kamper",
-          "kind": "split"
+          "kind": "split",
+          "id": "wyzywienie"
+        },
+        {
+          "title": "ZAKWATEROWANIE",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tylko raz w roku mamy taką okazję - cały WIND4YOU na wyłączność LONGWAVE!"
+            },
+            {
+              "type": "p",
+              "text": "Spotykamy się nad Jeziorem Bukowo, w otoczeniu zieleni i z dużą przestrzenią do wspólnego spędzania czasu."
+            },
+            {
+              "type": "p",
+              "text": "Na miejscu znajduje się baza sportów wodnych, boiska, strefy rekreacyjne i przestrzeń na wieczorne spotkania."
+            },
+            {
+              "type": "p",
+              "text": "A nocleg? Tak, jak lubicie najbardziej:"
+            },
+            {
+              "type": "li",
+              "text": "Kamper lub przyczepa - własne miejsce na parceli z dostępem do prądu."
+            },
+            {
+              "type": "li",
+              "text": "Namiot - dla tych, którzy lubią prawdziwy campingowy klimat."
+            },
+            {
+              "type": "li",
+              "text": "Domek z łazienką - dla osób, które wolą bardziej komfortową opcję."
+            },
+            {
+              "type": "p",
+              "text": "Niezależnie od tego, jak nocujecie, wszyscy jesteśmy częścią jednej ekipy."
+            },
+            {
+              "type": "p",
+              "text": "Lokalizacja: WIND4YOU, Gleźnowo 57, 76-156 Dąbki."
+            }
+          ],
+          "image": "festiwal-kamper",
+          "kind": "split",
+          "id": "zakwaterowanie"
         },
         {
           "title": "Wybierz swój pakiet",
@@ -2688,7 +2854,7 @@
           "id": "pakiety"
         },
         {
-          "title": "CO OBEJMUJE CENA?",
+          "title": "Cena obejmuje",
           "blocks": [
             {
               "type": "li",
@@ -2697,10 +2863,6 @@
             {
               "type": "li",
               "text": "Pełny program LONGWAVE FESTIVAL"
-            },
-            {
-              "type": "li",
-              "text": "Nieograniczony dostęp do Prosecco, Aperola i Lemoniady przez jeden wieczór"
             },
             {
               "type": "li",
@@ -2744,7 +2906,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
+          "kind": "accordion",
+          "id": "cena"
         },
         {
           "title": "Cena nie obejmuje",
@@ -2763,7 +2926,8 @@
             }
           ],
           "image": null,
-          "kind": "accordion"
+          "kind": "accordion",
+          "id": "cena-nie"
         },
         {
           "title": "PRZYKŁADOWY DZIEŃ NA FESTIWALU",
@@ -2846,30 +3010,8 @@
             }
           ],
           "image": "signed-cd9a271778db",
-          "kind": "day"
-        },
-        {
-          "title": "NAJWAŻNIEJSZE? LUDZIE!",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Możesz przyjechać z całą rodziną, ze znajomymi albo w pojedynkę. Przywieźć kampera, rozbić namiot lub zamieszkać w domku."
-            },
-            {
-              "type": "p",
-              "text": "Rano wskoczyć na deskę, po południu wziąć udział w warsztatach, a wieczorem usiąść razem przy muzyce."
-            },
-            {
-              "type": "p",
-              "text": "Nie chodzi o to, żeby zdążyć na wszystkie atrakcje. Chodzi o te cztery dni, które możemy spędzić aktywnie, swobodnie w otoczeniu życzliwych ludzi i natury."
-            },
-            {
-              "type": "p",
-              "text": "ŁĄCZYMY POKOLENIA. JUŻ PO RAZ SIÓDMY!"
-            }
-          ],
-          "image": "signed-bd8392f46ee4",
-          "kind": "split"
+          "kind": "day",
+          "id": "dzien"
         }
       ],
       "gallery": [
@@ -2906,16 +3048,32 @@
         }
       ],
       "galleryLabel": "#longwavefamilyvibes",
-      "heroVideo": "festiwal"
+      "heroVideo": "festiwal",
+      "destinationLayout": true,
+      "joinWeeks": false,
+      "rooms": [
+        "dabki-domki",
+        "dabki-pokoj",
+        "dabki-wnetrze"
+      ],
+      "galleryAfter": "zapewniamy",
+      "valuesAfter": "dzien",
+      "reelsAfter": "dzien",
+      "reelsKey": "festiwal",
+      "distance": "Tuż przy jeziorze. 3 km od morza",
+      "packing": false,
+      "promo": false,
+      "destinationFaq": true,
+      "map": "WIND4YOU, Gleźnowo 57, Dąbki"
     },
     {
       "route": "wyjazdy/rejsy-chorwacja/wrzesien",
       "title": "Wrzesień pod żaglami",
-      "kicker": "LONGWAVE SAILING 2027 | CHORWACJA | JACHT LUB KATAMARAN",
+      "kicker": "LONGWAVE SAILING 2027 | CHORWACJA | JACHT ŻAGLOWY",
       "intro": [
         {
           "type": "p",
-          "text": "Złapmy jeszcze trochę lata na Adriatyku!"
+          "text": "PRZEDŁUŻAMY LATO"
         },
         {
           "type": "p",
@@ -2927,7 +3085,7 @@
         },
         {
           "type": "p",
-          "text": "Możecie wybrać klasyczny jacht żaglowy albo bardziej przestronny katamaran. Niezależnie od wyboru czekają nas wspólne śniadania na pokładzie, kąpiele w morzu, lokalne jedzenie i wieczory w ekstra towarzystwie."
+          "text": "Na jachcie żaglowym czekają nas wspólne śniadania na pokładzie, kąpiele w morzu, lokalne jedzenie i wieczory w ekstra towarzystwie."
         },
         {
           "type": "p",
@@ -2941,8 +3099,8 @@
           "text": "Tydzień żeglowania po chorwackim Adriatyku."
         },
         {
-          "title": "JACHT LUB KATAMARAN",
-          "text": "Dwie opcje zakwaterowania — wybierz tę, którą lubisz."
+          "title": "JACHT ŻAGLOWY",
+          "text": "Kabiny do spania, wspólna przestrzeń i pokład na Adriatyku."
         },
         {
           "title": "WYSPY I KLIMATYCZNE PORTY",
@@ -2955,7 +3113,7 @@
       ],
       "sections": [
         {
-          "title": "O REJSIE — SAILING & ISLAND VIBE",
+          "title": "LONGWAVE SAILING EDITION",
           "blocks": [
             {
               "type": "p",
@@ -2975,7 +3133,7 @@
             },
             {
               "type": "p",
-              "text": "Bez napiętego harmonogramu, za to z pięknymi widokami i ekstra ludźmi!"
+              "text": "Dużo morza, pięknych widoków i dobrej atmosfery LONGWAVE."
             }
           ],
           "image": "sailing-wrzesien-kokpit",
@@ -2983,47 +3141,15 @@
           "id": "opis"
         },
         {
-          "title": "NASZA BAZA NA WODZIE — WYBIERZ SWOJĄ OPCJĘ",
+          "title": "NASZĄ BAZĄ NA WODZIE JEST JACHT ŻAGLOWY",
           "blocks": [
             {
               "type": "p",
-              "text": "Przez cały tydzień jacht jest naszym wakacyjnym domem."
-            },
-            {
-              "type": "h3",
-              "text": "JACHT ŻAGLOWY — SAILING VIBE"
+              "text": "Dla tych, którzy chcą poczuć prawdziwy żeglarski klimat. Kabiny do spania, wspólna przestrzeń, wyposażona kuchnia i pokład, na którym spędzamy czas razem."
             },
             {
               "type": "p",
-              "text": "Klasyczny jacht żaglowy to świetna opcja dla tych, którzy chcą poczuć prawdziwy klimat żeglowania."
-            },
-            {
-              "type": "p",
-              "text": "Kabiny do spania, wspólna przestrzeń, wyposażona kuchnia i miejsce na pokładzie pozwalają połączyć żeglarską przygodę z wygodnym pobytem."
-            },
-            {
-              "type": "p",
-              "text": "W materiałach przedstawiamy jacht Jeanneau Sun Odyssey 490 jako przykładową jednostkę. Dokładny model i układ kabin na wrześniowe terminy potwierdzimy w szczegółach rezerwacji."
-            },
-            {
-              "type": "h3",
-              "text": "KATAMARAN — WIĘCEJ PRZESTRZENI"
-            },
-            {
-              "type": "p",
-              "text": "Jeśli cenisz większą przestrzeń do odpoczynku, możesz wybrać zakwaterowanie na katamaranie."
-            },
-            {
-              "type": "p",
-              "text": "Dwie oddzielne części kadłuba, przestronna strefa wspólna i dużo miejsca na pokładzie sprawiają, że to świetna opcja na wspólny wypoczynek."
-            },
-            {
-              "type": "p",
-              "text": "Dopłata do katamaranu wynosi 1000 zł od osoby."
-            },
-            {
-              "type": "p",
-              "text": "Szczegóły konkretnej jednostki i podziału kabin będą przedstawione przed rezerwacją."
+              "text": "Przykładowa jednostka: Jeanneau Sun Odyssey 490. Dokładny model i wyposażenie potwierdzimy przed rezerwacją."
             }
           ],
           "image": "sailing-wrzesien-kabina",
@@ -3031,49 +3157,8 @@
           "id": "zakwaterowanie"
         },
         {
-          "title": "DOKĄD POPŁYNIEMY? — DWIE INSPIRACJE TRAS",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Przed nami chorwacki Adriatyk, który daje mnóstwo możliwości!"
-            },
-            {
-              "type": "h3",
-              "text": "KIERUNEK DUBROWNIK — WYSPY POŁUDNIOWEJ DALMACJI"
-            },
-            {
-              "type": "li",
-              "text": "Hvar, Korčula, Mljet i Dubrownik."
-            },
-            {
-              "type": "li",
-              "text": "Piękne wyspy, kamienne miasteczka, klimatyczne porty i zatoki idealne do odpoczynku."
-            },
-            {
-              "type": "li",
-              "text": "To inspiracja dla tych, którzy lubią połączyć żeglowanie z odkrywaniem wyjątkowych miejsc."
-            },
-            {
-              "type": "h3",
-              "text": "KIERUNEK KRKA — WYSPY, PORTY I NATURA"
-            },
-            {
-              "type": "li",
-              "text": "Šolta, Primošten, Skradin, Šibenik, Zlarin i Rogoznica."
-            },
-            {
-              "type": "li",
-              "text": "Kameralne miejscowości, spokojne zatoki, lokalna kuchnia i możliwość wyprawy do Parku Narodowego Krka."
-            },
-            {
-              "type": "li",
-              "text": "To inspiracja dla miłośników przyrody, pięknych widoków i nieco spokojniejszego klimatu Dalmacji."
-            },
-            {
-              "type": "p",
-              "text": "Oba kierunki są propozycjami inspiracyjnymi, a nie gwarantowanymi trasami. Ostateczny plan rejsu będzie zależał od portu rozpoczęcia, pogody, warunków żeglarskich i decyzji skippera."
-            }
-          ],
+          "title": "DOKĄD POPŁYNIEMY?",
+          "blocks": [],
           "image": "sailing-wrzesien-zatoka",
           "kind": "split"
         },
@@ -3180,7 +3265,7 @@
             },
             {
               "type": "li",
-              "text": "7 noclegów na jachcie lub katamaranie — zgodnie z wybraną opcją."
+              "text": "7 noclegów na jachcie żaglowym."
             },
             {
               "type": "li",
@@ -3261,18 +3346,6 @@
               "text": "Cena promocyjna: 5990 zł / osoba."
             },
             {
-              "type": "p",
-              "text": "KATAMARAN — DOPŁATA 1000 ZŁ"
-            },
-            {
-              "type": "p",
-              "text": "Cena regularna: 7190 zł / osoba."
-            },
-            {
-              "type": "p",
-              "text": "Cena promocyjna: 6990 zł / osoba."
-            },
-            {
               "type": "h3",
               "text": "TERMIN II"
             },
@@ -3291,18 +3364,6 @@
             {
               "type": "p",
               "text": "Cena promocyjna: 5990 zł / osoba."
-            },
-            {
-              "type": "p",
-              "text": "KATAMARAN — DOPŁATA 1000 ZŁ"
-            },
-            {
-              "type": "p",
-              "text": "Cena regularna: 7190 zł / osoba."
-            },
-            {
-              "type": "p",
-              "text": "Cena promocyjna: 6990 zł / osoba."
             }
           ],
           "image": null,
@@ -3316,22 +3377,10 @@
               "promo": "5990"
             },
             {
-              "date": "11–18 września 2027 · 7 nocy",
-              "label": "Katamaran",
-              "regular": "7190",
-              "promo": "6990"
-            },
-            {
               "date": "18–25 września 2027 · 7 nocy",
               "label": "Jacht żaglowy",
               "regular": "6190",
               "promo": "5990"
-            },
-            {
-              "date": "18–25 września 2027 · 7 nocy",
-              "label": "Katamaran",
-              "regular": "7190",
-              "promo": "6990"
             }
           ]
         },
@@ -3344,7 +3393,7 @@
             },
             {
               "type": "li",
-              "text": "Czarter jachtu żaglowego lub katamaranu."
+              "text": "Czarter jachtu żaglowego."
             },
             {
               "type": "li",
@@ -3484,6 +3533,70 @@
         "sailing-wrzesien-koje",
         "sailing-wrzesien-salon",
         "sailing-wrzesien-kuchnia"
+      ],
+      "sailingLayout": true,
+      "destinationFaq": true,
+      "galleryLabel": "#adriaticstateofmind",
+      "galleryAfter": "zakwaterowanie",
+      "sailingFaq": [
+        {
+          "title": "Czy muszę umieć żeglować?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie! Na pokładzie jest skipper, który prowadzi jacht. Możesz pojechać z nami nawet na swój pierwszy rejs."
+            }
+          ]
+        },
+        {
+          "title": "Ile osób jedzie?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Przewidujemy maksymalnie 8 uczestników + 2 osoby z załogi."
+            }
+          ]
+        },
+        {
+          "title": "Czy wszystkie wymienione miejsca odwiedzimy?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie możemy tego zagwarantować. Dwie trasy to inspiracje, a faktyczny kierunek rejsu zależy od warunków na morzu i decyzji skippera."
+            }
+          ]
+        },
+        {
+          "title": "Czy wyżywienie jest wliczone w cenę?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie. Każdy uczestnik opłaca swoje posiłki i napoje. Wyżywienie skippera jest już w cenie."
+            }
+          ]
+        },
+        {
+          "title": "Czy muszę samodzielnie dotrzeć do Chorwacji?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tak. Dojazd do Sukošanu i powrót organizujesz we własnym zakresie. Szczegóły zaokrętowania przekażemy przed rejsem."
+            }
+          ]
+        },
+        {
+          "title": "Czy mogę pojechać samodzielnie?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Jasne! Rejs to świetna okazja do poznania nowych ludzi i wspólnego odkrywania Chorwacji."
+            }
+          ]
+        }
+      ],
+      "plannedDates": [
+        "11–18 września 2027 · 7 nocy",
+        "18–25 września 2027 · 7 nocy"
       ]
     },
     {
@@ -3529,7 +3642,7 @@
       ],
       "sections": [
         {
-          "title": "O REJSIE SAILING & GOOD VIBES",
+          "title": "LONGWAVE SAILING EDITION",
           "blocks": [
             {
               "type": "p",
@@ -3553,7 +3666,7 @@
             },
             {
               "type": "p",
-              "text": "Dużo morza, pięknych widoków i dobrej atmosfery - po naszemu!"
+              "text": "Dużo morza, pięknych widoków i dobrej atmosfery LONGWAVE."
             }
           ],
           "image": "sailing-maj-katamaran",
@@ -3954,21 +4067,8 @@
           "id": "dzien"
         },
         {
-          "title": "WSKAKUJCIE NA POKŁAD!",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Morze, natura, piękne miejsca i ludzie, z którymi chce się dzielić kolejne przygody."
-            },
-            {
-              "type": "p",
-              "text": "Tym razem zamieniamy naszą bazę na pokład katamaranu i ruszamy odkrywać Adriatyk."
-            },
-            {
-              "type": "p",
-              "text": "Super będzie stworzyć z Wami kolejną historię LONGWAVE!"
-            }
-          ],
+          "title": "LET THE SEA SET US FREE",
+          "blocks": [],
           "image": null,
           "kind": "split"
         }
@@ -3983,6 +4083,69 @@
         "sailing-maj-kabina",
         "sailing-maj-salon",
         "sailing-maj-stol"
+      ],
+      "sailingLayout": true,
+      "destinationFaq": true,
+      "galleryLabel": "#adriaticstateofmind",
+      "galleryAfter": "zakwaterowanie",
+      "sailingFaq": [
+        {
+          "title": "Czy muszę umieć żeglować?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie! Na pokładzie jest skipper, który prowadzi katamaran. Możesz pojechać z nami nawet na swój pierwszy rejs."
+            }
+          ]
+        },
+        {
+          "title": "Ile osób jedzie?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Przewidujemy maksymalnie 8 uczestników + 2 osoby z załogi."
+            }
+          ]
+        },
+        {
+          "title": "Czy wszystkie wymienione miejsca odwiedzimy?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie możemy tego zagwarantować. Dwie trasy to inspiracje, a faktyczny kierunek rejsu zależy od warunków na morzu i decyzji skippera."
+            }
+          ]
+        },
+        {
+          "title": "Czy wyżywienie jest wliczone w cenę?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie. Każdy uczestnik opłaca swoje posiłki i napoje. Wyżywienie skippera jest już w cenie."
+            }
+          ]
+        },
+        {
+          "title": "Czy muszę samodzielnie dotrzeć do Chorwacji?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tak. Dojazd do Sukošanu i powrót organizujesz we własnym zakresie. Szczegóły zaokrętowania przekażemy przed rejsem."
+            }
+          ]
+        },
+        {
+          "title": "Czy mogę pojechać samodzielnie?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Jasne! Rejs to świetna okazja do poznania nowych ludzi i wspólnego odkrywania Chorwacji."
+            }
+          ]
+        }
+      ],
+      "plannedDates": [
+        "1–8 maja 2027 · 7 nocy"
       ]
     },
     {

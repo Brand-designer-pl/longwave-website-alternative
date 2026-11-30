@@ -631,3 +631,27 @@ if (destinationDock) {
   window.addEventListener('pageshow', syncDestinationDock);
   syncDestinationDock();
 }
+
+// The existing MailerLite form owns validation and subscription. Only handle
+// its close event in the footer; never accept messages from unrelated frames.
+for (const frame of document.querySelectorAll('.newsletter-frame')) {
+  const reopen = document.createElement('button');
+  reopen.type = 'button';
+  reopen.className = 'pill newsletter-reopen';
+  reopen.textContent = 'Pokaż formularz zapisu';
+  reopen.hidden = true;
+  frame.after(reopen);
+  window.addEventListener('message', event => {
+    if (event.origin !== 'https://assets.mailerlite.com' || event.source !== frame.contentWindow) return;
+    if (event.data !== 'ml-accounts---popups-431762--hide') return;
+    frame.hidden = true;
+    reopen.hidden = false;
+    reopen.focus();
+  });
+  reopen.addEventListener('click', () => {
+    frame.src = frame.src;
+    frame.hidden = false;
+    reopen.hidden = true;
+    frame.focus();
+  });
+}
