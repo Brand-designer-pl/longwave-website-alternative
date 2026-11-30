@@ -128,6 +128,13 @@ def build():
   if p.get('destinationLayout') or p.get('sailingLayout'):label='Zarezerwuj wyjazd';cta='#dostepnosc'
   herocta='<a class="pill" href="'+(hero_target if p.get('destinationLayout') or p.get('sailingLayout') else cta)+'">'+label+ARROW+'</a>'
   body=f'<section class="brief-hero'+(' brief-hero--short' if p.get('faq') else '')+'">'+image(r,p['hero'],True)+'<div class="brief-hero-veil"></div><div class="wrap brief-hero-copy"><p class="kicker">'+E(p['kicker'])+'</p><h1>'+E(p['title'])+'</h1>'+herocta+'</div></section>'
+  if p.get('campHero'):
+   base=prefix(r)+'../assets/camp-heroes/'+p['campHero']
+   poster=f'<picture><source media="(max-width:650px)" srcset="{base}-mobile-poster.webp"><img src="{base}-desktop-poster.webp" width="1920" height="1080" alt="{E(LIB[p["hero"]]["alt"])}" decoding="async" fetchpriority="high"></picture>'
+   body=body.replace(image(r,p['hero'],True),poster,1)
+   player=f'<video class="hero-film" data-desktop-src="{base}-desktop.mp4" data-mobile-src="{base}-mobile.mp4" data-desktop-webm="{base}-desktop.webm" data-mobile-webm="{base}-mobile.webm" data-start="0" muted loop playsinline preload="none" aria-hidden="true"></video>'
+   body=body.replace('<div class="brief-hero-veil">',player+'<div class="brief-hero-veil">',1)
+   body=body.replace('</section>','<button type="button" class="film-control" hidden aria-pressed="true">Wyłącz film w tle</button></section>',1)
   if p.get('heroVideo'):
    video=p['heroVideo'];base=prefix(r)+'../assets/signed-43679/'+video
    player=f'<video class="hero-film" data-desktop-src="{base}-desktop.mp4" data-mobile-src="{base}-mobile.mp4" data-start="{4 if video=="prasonisi" else 0}" poster="{base}-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video>'

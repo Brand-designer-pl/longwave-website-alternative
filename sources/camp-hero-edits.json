@@ -1,0 +1,261 @@
+{
+  "duration": 18,
+  "fps": 30,
+  "transition": 0.4,
+  "desktop": "1920x1080: trzy pionowe kadry, bez powiększania ponad źródło",
+  "mobile": "720x1280: pełne pojedyncze kadry",
+  "locations": {
+    "lazy": {
+      "shots": [
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/copy_204AE467-B91B-482E-AB4B-C0809ADAA495.MOV",
+          "start": 10,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Spacer przez sosnowy las w złotym świetle"
+        },
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/copy_BE40F004-E897-4B2E-9074-6D37A4AB70B6.MOV",
+          "start": 8,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Przygotowanie żagli"
+        },
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/copy_AE20E1A0-E71B-4376-8B65-5B1F71D3345D.MOV",
+          "start": 6,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Krąg na słonecznej plaży"
+        },
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/2061A2ED-05FA-4CDC-9BC4-F6C75FF4E562.MOV",
+          "start": 7.8,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Skateboard"
+        },
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/copy_64A691EF-DDCE-4537-B092-4555EE3075E6.MOV",
+          "start": 9.5,
+          "duration": 6.4,
+          "color": "bt709",
+          "subject": "Aquapark"
+        },
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/copy_DB05B691-F277-4C14-A93D-54C938974A0A.MOV",
+          "start": 1,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Gra zespołowa"
+        },
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/copy_B3052296-9006-4863-88F9-2A43BBAB760B.MOV",
+          "start": 2.5,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Zachód słońca"
+        },
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/copy_6C63A368-547C-4723-8022-32B3018B4CFA.MOV",
+          "start": 0.3,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Wspólny piknik"
+        },
+        {
+          "archive": "wetransfer_lazy_2026-11-17_1319.zip",
+          "member": "łazy/copy_204AE467-B91B-482E-AB4B-C0809ADAA495.MOV",
+          "start": 0.3,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Spacer w złotym świetle"
+        }
+      ],
+      "mobile_shots": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        8
+      ]
+    },
+    "jastarnia": {
+      "shots": [
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_901A8406-2171-4FA3-AFCE-B13110843FD8.MOV",
+          "start": 0.2,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Windsurfing na zatoce"
+        },
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_63BC39C4-5ACD-41AA-B694-FCDFEE314610.MOV",
+          "start": 1,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Przygotowanie sprzętu"
+        },
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_B5C9C065-3031-418C-8E3B-CC7EA4D21F79.MOV",
+          "start": 1,
+          "duration": 6.4,
+          "color": "bt709",
+          "subject": "Nauka z żaglem"
+        },
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_043BCA64-96D6-450A-BC29-DAAE94D4E1B3.MOV",
+          "start": 0.5,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Deski na plaży"
+        },
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_14F403B6-3C1F-4940-87EC-60AD02468D56.MOV",
+          "start": 7,
+          "duration": 6.4,
+          "color": "bt709",
+          "subject": "Zabawa w wodzie"
+        },
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_1F2FA0C4-0422-43ED-AB87-C13E12CDA1D0.MOV",
+          "start": 0.8,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Atmosfera bazy"
+        },
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_266B9701-942F-4B4E-96B7-E294AF96C2B8.MOV",
+          "start": 0.1,
+          "duration": 6.4,
+          "color": "bt709",
+          "subject": "Zachód słońca"
+        },
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_DBFC8D97-2A2F-41D7-8040-F7C8AFF9D087.MOV",
+          "start": 14,
+          "duration": 6.4,
+          "color": "bt709",
+          "subject": "Uczestnicy w kamizelkach"
+        },
+        {
+          "archive": "wetransfer_jastarnia_2026-11-17_1340.zip",
+          "member": "jastarnia/copy_C9DD705D-BCA0-4182-B420-AA513AB046EF.MOV",
+          "start": 8,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Wspólny krąg"
+        }
+      ],
+      "mobile_shots": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        6
+      ]
+    },
+    "dabki": {
+      "shots": [
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_D02D7D0E-F3BF-44E5-A2D9-285508F22F56.MOV",
+          "start": 22.5,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Windsurfing na jeziorze"
+        },
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_ADC2BD28-FEBB-481F-825B-8F1AA74834CE.MOV",
+          "start": 47.5,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Spacer i kąpiel"
+        },
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_ADC2BD28-FEBB-481F-825B-8F1AA74834CE.MOV",
+          "start": 18.2,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Przygotowanie do zajęć"
+        },
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_81C8A7D6-1A27-4413-863C-044C42C3606E.MOV",
+          "start": 2.5,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Bransoletki"
+        },
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_7C061CB6-6821-46F8-9E7D-69A1CB487B5D.MOV",
+          "start": 0.3,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Zajęcia w bazie"
+        },
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_11CCE1D2-46DD-4B06-BA89-09678309F2BA.MOV",
+          "start": 6.5,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Warsztaty"
+        },
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_ADC2BD28-FEBB-481F-825B-8F1AA74834CE.MOV",
+          "start": 0.8,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Joga i poczęstunek"
+        },
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_C8A31D51-0943-4D38-817C-E14DA3FA9AEB.MOV",
+          "start": 0.1,
+          "duration": 6.4,
+          "color": "p3",
+          "subject": "Wspólne gotowanie"
+        },
+        {
+          "archive": "wetransfer_dabki_2026-11-17_1333.zip",
+          "member": "dabki/copy_ADC2BD28-FEBB-481F-825B-8F1AA74834CE.MOV",
+          "start": 39.7,
+          "duration": 6.4,
+          "color": "hlg",
+          "subject": "Życie campu i sosnowy las"
+        }
+      ],
+      "mobile_shots": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        8
+      ]
+    }
+  }
+}

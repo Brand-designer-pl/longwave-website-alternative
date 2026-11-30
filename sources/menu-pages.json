@@ -374,7 +374,8 @@
       "distance": "Tuż przy samej plaży",
       "packing": true,
       "promo": true,
-      "destinationFaq": true
+      "destinationFaq": true,
+      "campHero": "lazy"
     },
     {
       "route": "wyjazdy/jastarnia",
@@ -843,7 +844,8 @@
       "distance": "Tuż przy zatoce",
       "packing": true,
       "promo": true,
-      "destinationFaq": true
+      "destinationFaq": true,
+      "campHero": "jastarnia"
     },
     {
       "route": "wyjazdy/dabki",
@@ -1373,7 +1375,8 @@
       "distance": "Tuż przy jeziorze. 3 km od morza",
       "packing": true,
       "promo": true,
-      "destinationFaq": true
+      "destinationFaq": true,
+      "campHero": "dabki"
     },
     {
       "route": "wyjazdy/rodos",
