@@ -120,6 +120,10 @@ def sync():
         if not terms:
             markup=f'<div class="offers-empty"><h3>Wyjazdy: {esc(label)}.</h3><p>Nowe terminy pojawią się tutaj po dodaniu oferty. Chcesz wiedzieć więcej?</p><a class="pill" href="mailto:info@longwaveboards.com?subject={quote("Wyjazd " + label)}">Zapytaj o wyjazd{ARROW}</a></div>'
         page=ROOT/f'amigos/wyjazdy/{key}/index.html'
+        # Current destination pages are rebuilt below from the refreshed catalogs.
+        # Legacy marker replacement only applies to the previous layout.
+        if 'brief-page' in page.read_text(encoding='utf-8'):
+            continue
         replace(page,'LOCATION_OFFERS',markup)
         sync_destination_ctas(page,terms,label)
         print(f'{label}: {len(terms)} terms, {sum(t["draft"] for t in terms)} previews')
