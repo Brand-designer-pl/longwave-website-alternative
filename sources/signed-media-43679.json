@@ -1,0 +1,698 @@
+{
+  "source": "mail:1657100986:INBOX:43679",
+  "transfer": "510549d6e839ba498114ef32b7df7fdb20261130134540",
+  "publicationScope": "Signed photo replacements and native video loops; this is not completion of the entire correction brief.",
+  "photos": [
+    {
+      "key": "signed-6a21421cdec1",
+      "source": "PRASONISI/ATRAKCJE.JPEG",
+      "sha256": "6a21421cdec106323a5f3bbfb0a25c7c332aefe36c1a4e4268a874f5805ac966"
+    },
+    {
+      "key": "signed-a5f9df9efdc4",
+      "source": "PRASONISI/DLA KOGO.JPEG",
+      "sha256": "a5f9df9efdc4eb4139ef5be217097b15d5ad76e4ccc087e5fc9a4fbba4623afe"
+    },
+    {
+      "key": "signed-daa23b554825",
+      "source": "PRASONISI/WYŻYWIENIE.JPEG",
+      "sha256": "daa23b5548259c04985da826137ca436ca8fa44815d7cc11b3343cad6dbf112f"
+    },
+    {
+      "key": "signed-1dabda67118c",
+      "source": "PRASONISI/DLACZEGO.JPEG",
+      "sha256": "1dabda67118cab1eda9725e603c5db928549f5d71089926abbb316af46beef48"
+    },
+    {
+      "key": "signed-0a9257b3d3a9",
+      "source": "PRASONISI/KADRA I BEZPIECZENSTWO.JPEG",
+      "sha256": "0a9257b3d3a9e96dd46404458592aa0431442d46c548c08413b13c031afd6bca"
+    },
+    {
+      "key": "signed-9913a09c28f1",
+      "source": "PRASONISI/SURF BAZA.JPEG",
+      "sha256": "9913a09c28f18243a5bdad7f4e1cd76ddb02edcbc25a20f42a55bd1bf372112f"
+    },
+    {
+      "key": "signed-aaf3af7715d5",
+      "source": "PRASONISI/CO ZAPEWNIAMY.JPEG",
+      "sha256": "aaf3af7715d536df2dc0d9845a60ee18acafefe03149736c2b9f394fb160aa2c"
+    },
+    {
+      "key": "signed-6ac00581d1de",
+      "source": "PRASONISI/PRZYKLADOWY DZIEN.jpg",
+      "sha256": "6ac00581d1debca82a2728bc9c0712716f3d58de329c374d11004eb37bbcb73a"
+    },
+    {
+      "key": "signed-5ec5ab1e5b08",
+      "source": "STRONA GLOWNA/WYKWALIFIKOWANY ZESPOL.JPEG",
+      "sha256": "5ec5ab1e5b08ddde0cbf95723251a239f6ce6bdad8a5cf41cd200f9bfc77ff55"
+    },
+    {
+      "key": "signed-8a0bec4030e6",
+      "source": "STRONA GLOWNA/FAMILY VIBES.JPG",
+      "sha256": "8a0bec4030e689ea52eca0e040c0c06d17e593a35f992f8c9cb9cd7d92352f54"
+    },
+    {
+      "key": "signed-8e41b4a7c43e",
+      "source": "STRONA GLOWNA/DESKI.jpg",
+      "sha256": "8e41b4a7c43ef298f98f6a8d9bdcba2abab2d30b3b47949048e565ba31d3a095"
+    },
+    {
+      "key": "signed-012eeffb6ec4",
+      "source": "STRONA GLOWNA/PROFESJONALIZM.JPEG",
+      "sha256": "012eeffb6ec428b09da084f81029721f0493b5023b42d1a7d517625786cbcc58"
+    },
+    {
+      "key": "signed-57042f801c20",
+      "source": "STRONA GLOWNA/SPOŁECZNOŚĆ.jpg",
+      "sha256": "57042f801c20421e8dd8cc3b1b51cfd9b7368dee5a2e37605ac8af26346426fe"
+    },
+    {
+      "key": "signed-3bc453d39022",
+      "source": "STRONA GLOWNA/DOŚWIADCZENIE.JPG",
+      "sha256": "3bc453d39022f4a9517035a5604e60f8e56467f996e2b755d440c4eaf82567ba"
+    },
+    {
+      "key": "signed-6509a6d6db35",
+      "source": "STRONA GLOWNA/WYJAZDY DLA KAZDEGO.jpg",
+      "sha256": "6509a6d6db358c16e2f28b897def95dd3f9fd0389a4a5c28b00abe7697d8f847"
+    },
+    {
+      "key": "signed-6b63f884941c",
+      "source": "STRONA GLOWNA/COMMUNIY.jpg",
+      "sha256": "6b63f884941cb68793feba42067ad7c964d2aad29ec96dea6d98dc7c17a53e6f"
+    },
+    {
+      "key": "signed-7756f337b8e6",
+      "source": "STRONA GLOWNA/MERCH.JPEG",
+      "sha256": "7756f337b8e65d18194cd206638e6f93cb09187583319bf905e4ae9c23ce6022"
+    },
+    {
+      "key": "signed-c6f3fdd300af",
+      "source": "STRONA GLOWNA/JAKOŚĆ.jpg",
+      "sha256": "c6f3fdd300af85d7ab0b2ba1ee96681f8af985dafd4ba6610955041c0430ab3a"
+    },
+    {
+      "key": "signed-a336a7f8c707",
+      "source": "STRONA GLOWNA/ZUZIA + TOMEK.jpg",
+      "sha256": "a336a7f8c7071ff130573e5a7b20cd59afa1897dade9b601c941e4e0c53aca62"
+    },
+    {
+      "key": "signed-3a01fb691ca7",
+      "source": "STRONA GLOWNA/WYJĄTKOWOSC.JPEG",
+      "sha256": "3a01fb691ca716a3d258b5ae0a8dd9c168d7db25627648d260c178b21b0f1b97"
+    },
+    {
+      "key": "signed-b2abfa551ff3",
+      "source": "STRONA GLOWNA/EVENTY.jpg",
+      "sha256": "b2abfa551ff3c20abdba313660f80cd917c5cbf6127c18b6dd0ecdb696a17920"
+    },
+    {
+      "key": "signed-4790ed6f6752",
+      "source": "STRONA GLOWNA/PROGRAM LIDERSKI.HEIC",
+      "sha256": "4790ed6f6752e4c83adb1c2bcaa526b89939d53fcc3e18f8e1d5abff653a4796"
+    },
+    {
+      "key": "signed-be1f44a6b439",
+      "source": "STRONA GLOWNA/AUTENTYCZNOŚĆ.jpg",
+      "sha256": "be1f44a6b4399da4e0b205afc19857819c8366fc05cd3818e8fdb05bd3bac905"
+    },
+    {
+      "key": "signed-8428c02f25ad",
+      "source": "STRONA GLOWNA/NOCLEGI.jpg",
+      "sha256": "8428c02f25ad859a9f970495934a3d7861922809cdf71902ddd5ae30f03aa85a"
+    },
+    {
+      "key": "signed-1a5506a44969",
+      "source": "STRONA GLOWNA/WIECEJ NIZ JEDEN TYDZIEN.JPEG",
+      "sha256": "1a5506a44969bdbc2f434acf91f428b250ef37019e5fb9cae58ffcb988c9a475"
+    },
+    {
+      "key": "signed-3c408deb2e36",
+      "source": "DĄBKI/WYŻYWIENIE.JPEG",
+      "sha256": "3c408deb2e3618bdf95854f5e016852f3ffbba712c98f2b034555c66d4b452a7"
+    },
+    {
+      "key": "signed-29fd96516a95",
+      "source": "DĄBKI/PRZYKŁADOWY DZIEŃ.HEIC",
+      "sha256": "29fd96516a9519361a8129452f01305f461a06479a8e9da822a40cabbfb585c8"
+    },
+    {
+      "key": "signed-8d90b569c3fc",
+      "source": "DĄBKI/KADRA I BEZPIECZENSTWO.JPEG",
+      "sha256": "8d90b569c3fcc918c9091758fb70d449671364ec0b873486d10d4d64ae52d5c0"
+    },
+    {
+      "key": "signed-f7ff1838d6d0",
+      "source": "DĄBKI/DLA KOGO.HEIC",
+      "sha256": "f7ff1838d6d07a0148c9d8c400f8886f9ca537550f6f66c31e9e4878c4ba8147"
+    },
+    {
+      "key": "signed-73183ac8246f",
+      "source": "DĄBKI/ATRAKCJE.HEIC",
+      "sha256": "73183ac8246fd4c90d8cecf6462a1ef05c1fb30df4e2a6991e634965ebf4d459"
+    },
+    {
+      "key": "signed-432ec79c6784",
+      "source": "DĄBKI/CO ZAPEWNIAMY.JPEG",
+      "sha256": "432ec79c678443b3da59eeea8183df264d4799920b19eb77fb459e66dd1db5f1"
+    },
+    {
+      "key": "signed-05eee3f4e2ba",
+      "source": "JASTARNIA/DLA KOGO.JPEG",
+      "sha256": "05eee3f4e2baf6874cc8ea1750062a6bc194eaba06a0f9efbbad802b04da7904"
+    },
+    {
+      "key": "signed-f856a0091ded",
+      "source": "JASTARNIA/WYŻYWIENIE.JPEG",
+      "sha256": "f856a0091ded4903ab19af459ced5ad3d2410680e8965fb0ff125985bec61b1a"
+    },
+    {
+      "key": "signed-e43d3b896f32",
+      "source": "JASTARNIA/CO ZAPEWNIAMY.HEIC",
+      "sha256": "e43d3b896f328b5774e59da926b561b87634c61a0a2148b8fc2586450f87e869"
+    },
+    {
+      "key": "signed-b988c46d302e",
+      "source": "JASTARNIA/NASZA BAZA.HEIC",
+      "sha256": "b988c46d302e348ad0796bcec14941fe76ef4a26f7a71d1bb825683cc27854b6"
+    },
+    {
+      "key": "signed-e0b0ce07cc20",
+      "source": "ŁAZY/WYŻYWIENIE.JPEG",
+      "sha256": "e0b0ce07cc208e3f2219db40e9cac820c9339aeacf30dbedec2dbf481478edbc"
+    },
+    {
+      "key": "signed-08c381ad5fb2",
+      "source": "ŁAZY/CO ZAPEWNIAMY.HEIC",
+      "sha256": "08c381ad5fb20ec15c5f66f6fa974305112e1a00e2f27e4bbb189ac5bdf9c60f"
+    },
+    {
+      "key": "signed-4041f7b7946e",
+      "source": "ŁAZY/PRZYKŁADOWY DZIEN.JPEG",
+      "sha256": "4041f7b7946eabad225c212e349a7cc661bb1bc7a0b04aba37031e36847d6a91"
+    },
+    {
+      "key": "signed-758240aaf395",
+      "source": "ŁĄCZYMY POKOLENIA/CO ZAPENIAMY.JPG",
+      "sha256": "758240aaf39548de1f49fa518b7e01eff759960ffb0cc80b4ed6752dbc534f04"
+    },
+    {
+      "key": "signed-cd9a271778db",
+      "source": "ŁĄCZYMY POKOLENIA/PRZYKLADOWY.JPG",
+      "sha256": "cd9a271778db091d53ef07cd7b8b2d1a6573546b0073f82f507e36f5aac60566"
+    },
+    {
+      "key": "signed-bd8392f46ee4",
+      "source": "ŁĄCZYMY POKOLENIA/NAJWAŻNIEJSZE.jpg",
+      "sha256": "bd8392f46ee4ba43d06f90444c536b5b533d6b50980b8199dcdc6d9bfa07699d"
+    },
+    {
+      "key": "signed-d93cfc682d07",
+      "source": "ŁĄCZYMY POKOLENIA/ATRAKCJE.JPG",
+      "sha256": "d93cfc682d079afe4496989944a11b9981bca477f7dd81e20ff9a752566759a7"
+    },
+    {
+      "key": "signed-d9f56fb74f6a",
+      "source": "DĄBKI/DO PRZEWIJANIA/016F2919-145B-4D79-A4B3-7107997FE211.JPG",
+      "sha256": "d9f56fb74f6a25d84d68fd8a9082810cb9f159d6b71eb435b9d1f8bf03856cc9"
+    },
+    {
+      "key": "signed-98de4520b2f6",
+      "source": "DĄBKI/DO PRZEWIJANIA/0817047C-6C35-4F59-920D-A6760D475559 2.HEIC",
+      "sha256": "98de4520b2f6dd8e577867ef8944c4e4fa30994b5ed2119b7013487361b3abb7"
+    },
+    {
+      "key": "signed-a8beb8ba76d9",
+      "source": "DĄBKI/DO PRZEWIJANIA/15BD4F99-12C6-406F-9E22-5F48B6FA276C.JPEG",
+      "sha256": "a8beb8ba76d9ae745c51bceef568577c04bba8090e743c24bdc8ffe5458928f3"
+    },
+    {
+      "key": "signed-7d8e7d156f1e",
+      "source": "DĄBKI/DO PRZEWIJANIA/1A8A5DE9-A7D1-4BE1-BD40-E0A9C804EDF6 2.JPEG",
+      "sha256": "7d8e7d156f1eaa70027c08793c23d6f7ebf6853c6708120d26d7005d18eb375c"
+    },
+    {
+      "key": "signed-b026cd667d93",
+      "source": "DĄBKI/DO PRZEWIJANIA/1E08B930-7989-4284-82BC-9498148145CA.JPEG",
+      "sha256": "b026cd667d936f094c35e27e7c85311bfb68d2d46676574d5715f3ad4ee4e891"
+    },
+    {
+      "key": "signed-79dbab257dd1",
+      "source": "DĄBKI/DO PRZEWIJANIA/1ED2B71A-9936-47AB-811E-1E2CF1CF9114 2.HEIC",
+      "sha256": "79dbab257dd1fb05d4428dec0a457a14c0513c640aab380965315cb08e8cf30d"
+    },
+    {
+      "key": "signed-a0015ddd4cf8",
+      "source": "DĄBKI/DO PRZEWIJANIA/2C9B2960-4653-4D73-998F-AD1C3335D4D0.JPEG",
+      "sha256": "a0015ddd4cf81838df4f5fdcb85dec826b1cfbe953260db122b976076d039b67"
+    },
+    {
+      "key": "signed-7549b71180a6",
+      "source": "DĄBKI/DO PRZEWIJANIA/2CDCF9F3-958C-43ED-A3E4-C6DB04157B11.JPEG",
+      "sha256": "7549b71180a636cf59901ef12ec925a5cd709983dbfe21c8b97f2a9783feb57f"
+    },
+    {
+      "key": "signed-4a661375fa61",
+      "source": "DĄBKI/DO PRZEWIJANIA/3DBD6C7B-5F20-43CE-B4E5-710BBDA89866.JPEG",
+      "sha256": "4a661375fa613232b3995c7b262472519c0cb64e8015c4841fcb6a63fd08df57"
+    },
+    {
+      "key": "signed-20bf603586c9",
+      "source": "DĄBKI/DO PRZEWIJANIA/5CB5F0DF-C1D9-46E8-A387-B322569E516D.JPEG",
+      "sha256": "20bf603586c925556f247df4bac0fb071664f50df6a2c8c686b91ff7e35e0988"
+    },
+    {
+      "key": "signed-b4260d9e0d7b",
+      "source": "DĄBKI/DO PRZEWIJANIA/5EDFBD89-B816-4308-AC61-7F1EE1BE2EB3.JPEG",
+      "sha256": "b4260d9e0d7b67d8f838f6cf4359da159af166e59bcb148e4886c5347c305ead"
+    },
+    {
+      "key": "signed-45715bb35d8a",
+      "source": "JASTARNIA/DO PRZEWIJANIA/00A83FB9-83F1-4BC6-8DDF-B7C229597252.JPEG",
+      "sha256": "45715bb35d8a5204ff0c32e36922646e730aee25d6f3033a7394f63da5585277"
+    },
+    {
+      "key": "signed-76aece0fd5bd",
+      "source": "JASTARNIA/DO PRZEWIJANIA/016CE743-443B-42E2-81F1-22EF6E24D38D.JPEG",
+      "sha256": "76aece0fd5bdaa93faf0ed9454d64c61d7173f9ee221854e169d09de07a05398"
+    },
+    {
+      "key": "signed-c2c482c8fd18",
+      "source": "JASTARNIA/DO PRZEWIJANIA/06952D56-5076-4B71-ADD0-DB4718730178 2.HEIC",
+      "sha256": "c2c482c8fd1801d574d096af59cb8e229f7e31d69bdc70b665bc47bee0ff32a1"
+    },
+    {
+      "key": "signed-ca559e4a3376",
+      "source": "JASTARNIA/DO PRZEWIJANIA/1D16CBD9-70E8-4FB0-8EBA-11A2BC59F0F1.JPEG",
+      "sha256": "ca559e4a3376c34383cc491223bdcc0e7a1af6fe82fc928d46d9a3d19c5e282d"
+    },
+    {
+      "key": "signed-675193acbcbd",
+      "source": "JASTARNIA/DO PRZEWIJANIA/24FC8823-9316-4A2E-9890-33E269AFA2C8 2.HEIC",
+      "sha256": "675193acbcbd7eae706a1422cb76f7f6fecaf808cc55c50aa9fbc11c75abba7c"
+    },
+    {
+      "key": "signed-98247d389f85",
+      "source": "JASTARNIA/DO PRZEWIJANIA/291F934F-9FF5-4137-9EFC-F38CFBE45F64.JPEG",
+      "sha256": "98247d389f85fc5cdffb012f992549816b0b9427fab44a2e4a1661a442577a41"
+    },
+    {
+      "key": "signed-f7fab0099f55",
+      "source": "JASTARNIA/DO PRZEWIJANIA/2BA730ED-5BB4-4902-93B2-EF9DE87201C4.JPEG",
+      "sha256": "f7fab0099f550ed3137c0da694a5de654588ad342910f57efe74d67324343ed5"
+    },
+    {
+      "key": "signed-1d7a8d4bee92",
+      "source": "JASTARNIA/DO PRZEWIJANIA/2D277155-F8A7-4BC3-BB1A-AC6CB2AE32FB 2.JPEG",
+      "sha256": "1d7a8d4bee9236a84bef0ff6046362e3df695b9b2cb5a4793a599034b092a182"
+    },
+    {
+      "key": "signed-6c93d54b11d7",
+      "source": "JASTARNIA/DO PRZEWIJANIA/3B093CBA-81F9-4176-97B1-9F29554AFF61.JPEG",
+      "sha256": "6c93d54b11d77bef365aec2168c6902b0eb6e1cd88584cdc7230b58a1e7e09df"
+    },
+    {
+      "key": "signed-3d529174e29c",
+      "source": "JASTARNIA/DO PRZEWIJANIA/451DB6C6-C956-42CC-B625-4538FC5B433F 2.JPEG",
+      "sha256": "3d529174e29c2329c2ed5a4d0447ac1015fd3a72619f1430b8bd2ffb6ac0325a"
+    },
+    {
+      "key": "signed-f428b76b43fa",
+      "source": "JASTARNIA/DO PRZEWIJANIA/5166B15C-7FA4-4A62-858C-27249D7C6ABB.JPEG",
+      "sha256": "f428b76b43fa41e7292a9748972d7416739f2e93a95380bed2f918d0a3c59118"
+    },
+    {
+      "key": "signed-c7c9d3c4e814",
+      "source": "JASTARNIA/DO PRZEWIJANIA/87A85393-7F1C-4EDC-B13C-ECFD07816140 2.JPEG",
+      "sha256": "c7c9d3c4e8145e93e213d6b529ff0e60faa7efbcaac3b32d2842b1a93c394b30"
+    },
+    {
+      "key": "signed-3603af51f633",
+      "source": "PRASONISI/DO PRZEWIJANIA/012EFA63-5214-4975-BFDD-7661981C8747.JPEG",
+      "sha256": "3603af51f6333a6dd773c07bfdf00bbd2f726b023323b691c68ec1dddc863e30"
+    },
+    {
+      "key": "signed-49aaa28426dc",
+      "source": "PRASONISI/DO PRZEWIJANIA/020B38CC-B03A-45BA-8A80-F4D510139348.JPEG",
+      "sha256": "49aaa28426dcd59105d90b0f7a081de542f2ad0d3379ab18ea57b2b45fae848f"
+    },
+    {
+      "key": "signed-11e08f1405be",
+      "source": "PRASONISI/DO PRZEWIJANIA/0277BA89-4064-41A9-93BC-8D79AA4EE858.JPEG",
+      "sha256": "11e08f1405be1feef321cff906165d4ef4c9db1802a44d841ff4445b973e7e3e"
+    },
+    {
+      "key": "signed-0db5d989347c",
+      "source": "PRASONISI/DO PRZEWIJANIA/0487C1C9-0F11-400C-923E-5107ED43A076.JPEG",
+      "sha256": "0db5d989347c8bddaea3d25e4e2ecb955761e7962593e5a15f121d97563e66d1"
+    },
+    {
+      "key": "signed-3a2d1639730c",
+      "source": "PRASONISI/DO PRZEWIJANIA/04A0CFCA-074A-4E77-81CF-6F531508C21C.JPEG",
+      "sha256": "3a2d1639730ccfbb4ba4919517373c645a06b7e07106501909b80fca12154d05"
+    },
+    {
+      "key": "signed-3ae01116b1d5",
+      "source": "PRASONISI/DO PRZEWIJANIA/11E792CC-D812-45C8-9FAB-9E7287BBFB75.JPEG",
+      "sha256": "3ae01116b1d52c4a4628ece777eb91505a6886ce6a57f8ba19d3e1c6cf7d1572"
+    },
+    {
+      "key": "signed-4a51a0c5ee02",
+      "source": "PRASONISI/DO PRZEWIJANIA/156CD3E6-DB7C-4704-9EE7-674C257305E8.JPEG",
+      "sha256": "4a51a0c5ee02479592102aff19cbacadb8995d4f7102b1d89f3022db724eca9b"
+    },
+    {
+      "key": "signed-ba43c9181922",
+      "source": "PRASONISI/DO PRZEWIJANIA/1BEB5189-45E0-493A-9002-8DD664182CC9.JPEG",
+      "sha256": "ba43c91819226a02f2485e454438705763c38a64ed0bc88e7d15e488c1ad935e"
+    },
+    {
+      "key": "signed-1b5534603b66",
+      "source": "PRASONISI/DO PRZEWIJANIA/1CE73791-C106-416F-B989-A74834734452.JPEG",
+      "sha256": "1b5534603b6674ff73b3c720ec6aa2f4967c8f912da398848216087f6b39789c"
+    },
+    {
+      "key": "signed-95805fe80818",
+      "source": "PRASONISI/DO PRZEWIJANIA/1D1E7EEE-FD9F-4714-A201-BA456C50D265.JPEG",
+      "sha256": "95805fe8081861e115f8ca7cbeaaea0b62a415090b86e14257786086eda6340a"
+    },
+    {
+      "key": "signed-15120fc7d6da",
+      "source": "PRASONISI/DO PRZEWIJANIA/2A54F350-FF85-4ED9-B441-B7BBF81C641C.JPEG",
+      "sha256": "15120fc7d6dac42f7379715e312461d5f96d05179f3c9163cbdff37dc44ae1a9"
+    },
+    {
+      "key": "signed-4794f4bd5732",
+      "source": "PRASONISI/DO PRZEWIJANIA/2D2F4D7B-AFCD-429E-AB3C-192495E712A0.JPEG",
+      "sha256": "4794f4bd5732b7155b18ccdb45f5810cd402ff925541a6f30fbcbc8c89dba86b"
+    },
+    {
+      "key": "signed-af8ec7417889",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/196012C8-64A4-4443-BF8E-A0A530F2E120.JPEG",
+      "sha256": "af8ec74178896dc3c01fcebb0fada45a371940e6fd0c7534fce323da5192b774"
+    },
+    {
+      "key": "signed-62feb2ed5849",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/1F2C5420-7616-4B20-904D-7E5FE911BD08.JPEG",
+      "sha256": "62feb2ed5849a42787da099eccd994a363486ae74e7a9db212bf7f7bb68c10a7"
+    },
+    {
+      "key": "signed-ab6cee739dc9",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/22EDB218-E98E-4198-96E2-0948B401A534.JPEG",
+      "sha256": "ab6cee739dc9f73a83a7fe714be3ca52a827554b05d35d2a37f18314b5726131"
+    },
+    {
+      "key": "signed-a189e5d6e104",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/2518487D-622E-43A8-8CE5-0FDC9EDFFF5A.PNG",
+      "sha256": "a189e5d6e104c46d2d3d406a4f4f9ac170e8b2ef24c344f1c215deb2ff03b0d5"
+    },
+    {
+      "key": "signed-5e9ccb1905dc",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/2ACCD7CC-8C24-4C99-B3F2-949AB14BBE5E.JPEG",
+      "sha256": "5e9ccb1905dc0192d331a804973a4ec280a4be43da28ea37f9d1625f89bbeb31"
+    },
+    {
+      "key": "signed-9078614a882a",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/2B794A1D-20E5-462A-B10A-64B1B7557AC5.JPEG",
+      "sha256": "9078614a882af7fbeb25bc044d95be247fa4d8c5cfc26c0d5377d1011f60b352"
+    },
+    {
+      "key": "signed-8ab222b40128",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/3CDDEDF2-8CCD-4B08-AD09-7B3EB4FE712B.JPEG",
+      "sha256": "8ab222b40128404eb3644600c727878b1ab6d15fe6fa434ae7847231f1eb5a9a"
+    },
+    {
+      "key": "signed-862929821696",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/4F788B66-31A2-442C-8C49-B5F9353A65D0.PNG",
+      "sha256": "8629298216969e299f99a3adc7a72c9a4bb5e9525c35ad42a2facec367d1986b"
+    },
+    {
+      "key": "signed-aa766f44a8ae",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/5CDD45BB-C5AD-4E6F-A7CB-4069E4AF350D.JPEG",
+      "sha256": "aa766f44a8aebc52fa34a90dee109ede173e85f125aa1b148b5c52b00be9183a"
+    },
+    {
+      "key": "signed-84d27bc32621",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/6E0E5515-A6C5-45C8-B5A5-81972F5E1CAB.JPEG",
+      "sha256": "84d27bc3262160f74114ab095010a1a185fb71f003751395a61fb5484c73c764"
+    },
+    {
+      "key": "signed-b785ce8faa8f",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/8C268462-8B39-4AB3-A46C-B9F76758E339.JPEG",
+      "sha256": "b785ce8faa8fdcaedfdd260eb5ffb0b80cc05273c7388070ad696a6e821e9309"
+    },
+    {
+      "key": "signed-e7c95d45393a",
+      "source": "ŁAZY/ZDJECIA DO PRZEWIJANIA/9D8CFFCC-17E5-4667-B2EA-DFA132AA24AC.JPEG",
+      "sha256": "e7c95d45393aad94f72c03f7bbbcefc9ae59392e8cccfbf541a0ddd1563cec99"
+    },
+    {
+      "key": "signed-6a41466a0d03",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/11652260-2814-4E77-8588-C6238E9E9CB3.HEIC",
+      "sha256": "6a41466a0d03885051931ad95542d406c1c916820a989a7151556979fb97fd1f"
+    },
+    {
+      "key": "signed-b5da2cb73910",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/2B9DE6A5-525D-4359-A8F2-FC70C5B1E856.HEIC",
+      "sha256": "b5da2cb7391030efb70565d33b24d95d82a511aa35594aa09a713fe4b2bd639c"
+    },
+    {
+      "key": "signed-2d61e8a59c93",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/2DA102E2-231C-4D89-B58B-78E210DBFE07.HEIC",
+      "sha256": "2d61e8a59c93ebb2e20bfd3360fcd23bf7ed38a565fe1b72745d8b9f5bb53c27"
+    },
+    {
+      "key": "signed-22a75fa81d63",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/335054F2-54A2-42C4-9866-17729293F168.JPG",
+      "sha256": "22a75fa81d63b01f6d65e95857e184e9c2e0382e47e99cf91381aad35c29211e"
+    },
+    {
+      "key": "signed-d6997c1f04a7",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/3CD4C397-AD55-4AD7-A0B6-16882F323020.HEIC",
+      "sha256": "d6997c1f04a74e03f7a5b22e0b0b7dce0b15610882ae67794f51ef28c490a39a"
+    },
+    {
+      "key": "signed-2820eb243650",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/607BA0E4-90B0-4DC4-9E93-7E43F6960C9F.JPG",
+      "sha256": "2820eb2436502466b129d2b1b14bfa2fd8941d46f83904ce7e61a49ab3207198"
+    },
+    {
+      "key": "signed-3e1c035e9c2c",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/9C67685C-EDF8-4474-A734-8412F3DB4732.HEIC",
+      "sha256": "3e1c035e9c2c911463c7734032e67af8dfa26b7ac80d6173ab6b47f2b8fc57a2"
+    },
+    {
+      "key": "signed-d381370f2e80",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/9F426E77-2602-4D23-A36F-451028AC5101.JPG",
+      "sha256": "d381370f2e804dbb1a0477b2a92032bf01f347cd1d94f472ac77307ec7dd2e9d"
+    },
+    {
+      "key": "signed-3ecd7e77227f",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/BF0A1935-6F51-4D97-8F81-AB8938CBC585.HEIC",
+      "sha256": "3ecd7e77227fe2dc47437781a4b73ec7203dd79f2fa0b6cbbb8eed1b028dc6df"
+    },
+    {
+      "key": "signed-ef6abed0c1e4",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/DSC_0047.jpg",
+      "sha256": "ef6abed0c1e47680eba365aefa14a2524a079f52a714a6cd3c3072d2d87203a8"
+    },
+    {
+      "key": "signed-68a30c4c2c10",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/DSC_0883.jpg",
+      "sha256": "68a30c4c2c10e77d12b049fe9b885a477e56093aa1caa7079cc0ac97b4af40ce"
+    },
+    {
+      "key": "signed-dc6bbf4fad02",
+      "source": "ŁĄCZYMY POKOLENIA/PRZEWIJANIE/DSC_5150.jpg",
+      "sha256": "dc6bbf4fad0276c38d2fac6e4693c230758f8f9a41527e50b33311b93b7cd101"
+    },
+    {
+      "key": "signed-a368c712f53c",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/1395217A-D519-41C0-BB57-BFBBE271B1B3.HEIC",
+      "sha256": "a368c712f53c01815400a7dd79aaac5a9eeb7b6ba4d0cd928851d7c09ae0a844"
+    },
+    {
+      "key": "signed-f751c8db17db",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/21091197-0D31-4FF9-B7D8-5C89F1278D37 2.JPG",
+      "sha256": "f751c8db17db2685b90394b7f64a22cef41e5bb5953a0f3dcc3baeb53b9d9e7b"
+    },
+    {
+      "key": "signed-9bb03680241c",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/293EF742-EC25-4912-9F5E-EB803265C52B.JPG",
+      "sha256": "9bb03680241c90fbbbd9224e8ada3a8ba44174c49b1de050ff8d1f6d1c74e2e7"
+    },
+    {
+      "key": "signed-580fd63c2190",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/6CFFB625-E72F-468C-B9A1-2CAFE3F9444E.HEIC",
+      "sha256": "580fd63c2190f0b6be549c0081f941f58f02f3d9e0e851f675668b45737deec6"
+    },
+    {
+      "key": "signed-372686ef83c5",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/8B73C6F0-61F5-4EFF-86A6-E7458C4C6E80 2.HEIC",
+      "sha256": "372686ef83c54f3ea4610ccdbc6b5088cb5a14a691c33dece74bf6f8c4672522"
+    },
+    {
+      "key": "signed-039cb2a65819",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/9C2FF9B3-EBA7-4247-A477-8BBCC7F47134.JPG",
+      "sha256": "039cb2a65819edb13ce0d70b838cf3d44bf65a646f2983d4d3c6336c75be234b"
+    },
+    {
+      "key": "signed-86d359257645",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/9D351155-B565-49DA-9035-3C342AF0AA14 2.HEIC",
+      "sha256": "86d3592576452fe95985e888aabc798292fa42b32559165719f0032799be0092"
+    },
+    {
+      "key": "signed-c082be556fb6",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/A8F080DB-B7E6-4737-A83A-6680E6A59BC2.HEIC",
+      "sha256": "c082be556fb61a24d472d19bee871a387aa1ba24aae4c8e83d3b50809bcd4db8"
+    },
+    {
+      "key": "signed-df74f9437265",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/B698956B-790D-4E97-80BC-722FED8EF6ED.HEIC",
+      "sha256": "df74f9437265c1bcf83fcce685f8e122ca3d694d5ff4dffd28de578abcd19a45"
+    },
+    {
+      "key": "signed-78e068e2b6a4",
+      "source": "JASTARNIA/ZAJRZYJ DO SRODKA/E9F94E51-FA29-4EDE-BD01-36DBE59EF15B.HEIC",
+      "sha256": "78e068e2b6a46a95b17f4fe3deed310b94f4c3e694e511afaa92b4b9bfea444e"
+    },
+    {
+      "key": "signed-20afda182472",
+      "source": "STRONA GLOWNA/LONGWAVE SOCIAL CLUB/7A723414-CE13-4AF4-9D42-FD31F6366133.JPEG",
+      "sha256": "20afda182472507543efea69a76cadcc04c5733526666e080101c33179c65a7a"
+    },
+    {
+      "key": "signed-e9bb47023e38",
+      "source": "STRONA GLOWNA/LONGWAVE SOCIAL CLUB/02B2F99E-439D-4B22-A840-5B18B8550BEC.HEIC",
+      "sha256": "e9bb47023e3894325a014b6236c5d8dc4d83cdbf98f7bfb6d18c38bc82677c14"
+    },
+    {
+      "key": "signed-28ac003916de",
+      "source": "STRONA GLOWNA/LONGWAVE SOCIAL CLUB/97A13C2D-4B88-4130-8342-AF2A38926D29.JPEG",
+      "sha256": "28ac003916ded0e72cc8217a84101eabe23fc13304720f8d98bf84c757d431f8"
+    },
+    {
+      "key": "signed-51310e2ef594",
+      "source": "STRONA GLOWNA/LONGWAVE SOCIAL CLUB/F3DE7E54-7402-4D87-B155-531359D97684.JPEG",
+      "sha256": "51310e2ef5948814d60c368ba7db0692161ce5e8ed5e535f45628b977acb176d"
+    },
+    {
+      "key": "signed-687d3132b5af",
+      "source": "STRONA GLOWNA/LONGWAVE SOCIAL CLUB/C6C8772D-6FF0-4F87-8A36-6BAE77932F0F.JPEG",
+      "sha256": "687d3132b5af9da61883dbf412806d0da5a7b3c4c3f3ba3d61ccb0d0413ef7af"
+    },
+    {
+      "key": "signed-1909786bb4d3",
+      "source": "STRONA GLOWNA/LONGWAVE SOCIAL CLUB/980ADABE-7470-4232-AB38-022113D56D49.JPEG",
+      "sha256": "1909786bb4d31f1ae5831bab597701565c8fc96fd229f6ad5a6786f5400af465"
+    }
+  ],
+  "galleries": {
+    "DĄBKI/DO PRZEWIJANIA": [
+      "signed-d9f56fb74f6a",
+      "signed-98de4520b2f6",
+      "signed-a8beb8ba76d9",
+      "signed-7d8e7d156f1e",
+      "signed-3a01fb691ca7",
+      "signed-b026cd667d93",
+      "signed-79dbab257dd1",
+      "signed-a0015ddd4cf8",
+      "signed-7549b71180a6",
+      "signed-4a661375fa61",
+      "signed-20bf603586c9",
+      "signed-b4260d9e0d7b"
+    ],
+    "JASTARNIA/DO PRZEWIJANIA": [
+      "signed-45715bb35d8a",
+      "signed-76aece0fd5bd",
+      "signed-c2c482c8fd18",
+      "signed-ca559e4a3376",
+      "signed-675193acbcbd",
+      "signed-98247d389f85",
+      "signed-f7fab0099f55",
+      "signed-1d7a8d4bee92",
+      "signed-6c93d54b11d7",
+      "signed-3d529174e29c",
+      "signed-f428b76b43fa",
+      "signed-c7c9d3c4e814"
+    ],
+    "PRASONISI/DO PRZEWIJANIA": [
+      "signed-3603af51f633",
+      "signed-49aaa28426dc",
+      "signed-11e08f1405be",
+      "signed-0db5d989347c",
+      "signed-3a2d1639730c",
+      "signed-3ae01116b1d5",
+      "signed-4a51a0c5ee02",
+      "signed-ba43c9181922",
+      "signed-1b5534603b66",
+      "signed-95805fe80818",
+      "signed-15120fc7d6da",
+      "signed-4794f4bd5732"
+    ],
+    "ŁAZY/ZDJECIA DO PRZEWIJANIA": [
+      "signed-af8ec7417889",
+      "signed-62feb2ed5849",
+      "signed-ab6cee739dc9",
+      "signed-a189e5d6e104",
+      "signed-5e9ccb1905dc",
+      "signed-9078614a882a",
+      "signed-8ab222b40128",
+      "signed-862929821696",
+      "signed-aa766f44a8ae",
+      "signed-84d27bc32621",
+      "signed-b785ce8faa8f",
+      "signed-e7c95d45393a"
+    ],
+    "ŁĄCZYMY POKOLENIA/PRZEWIJANIE": [
+      "signed-6a41466a0d03",
+      "signed-b5da2cb73910",
+      "signed-2d61e8a59c93",
+      "signed-22a75fa81d63",
+      "signed-d6997c1f04a7",
+      "signed-2820eb243650",
+      "signed-3e1c035e9c2c",
+      "signed-d381370f2e80",
+      "signed-3ecd7e77227f",
+      "signed-ef6abed0c1e4",
+      "signed-68a30c4c2c10",
+      "signed-dc6bbf4fad02"
+    ],
+    "JASTARNIA/ZAJRZYJ DO SRODKA": [
+      "signed-a368c712f53c",
+      "signed-f751c8db17db",
+      "signed-9bb03680241c",
+      "signed-580fd63c2190",
+      "signed-372686ef83c5",
+      "signed-039cb2a65819",
+      "signed-86d359257645",
+      "signed-c082be556fb6",
+      "signed-df74f9437265",
+      "signed-78e068e2b6a4"
+    ]
+  },
+  "social": [
+    "signed-95805fe80818",
+    "signed-20afda182472",
+    "signed-e9bb47023e38",
+    "signed-3d529174e29c",
+    "signed-28ac003916de",
+    "signed-6c93d54b11d7",
+    "signed-51310e2ef594",
+    "signed-687d3132b5af",
+    "signed-1909786bb4d3",
+    "signed-4041f7b7946e"
+  ],
+  "deferred": [
+    "REJS JACHT ZAGLOWY/NASZA BAZA.jpg: 533x800, keep existing photo",
+    "ŁĄCZYMY POKOLENIA/WYŻYWIENIE.jpg: not a food photograph, keep existing photo",
+    "Łazy hero: no signed film in this transfer"
+  ],
+  "videoLoops": {
+    "prasonisi": "0–28 seconds, start at second 4",
+    "festiwal": "0–24 seconds",
+    "social": "4 full supplied clips, only visible clips play"
+  }
+}

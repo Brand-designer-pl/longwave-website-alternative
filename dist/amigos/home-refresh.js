@@ -82,24 +82,37 @@
   });
   const social = document.querySelector('.social-section');
   if (!social) return;
-  const video = social.querySelector('video');
+  const videos = [...social.querySelectorAll('video')];
   const button = social.querySelector('[data-social-pause]');
   const menu = document.querySelector('#fullscreen-menu');
-  let visible = false, paused = false, active = true, pending = false;
+  const visibleVideos = new Set(), pendingVideos = new Set();
+  let visible = false, paused = false, active = true;
   const motionOK = () => !paused && !reduced.matches && !navigator.connection?.saveData;
+  const canPlay = video => motionOK() && visible && visibleVideos.has(video) && active && !document.hidden && !menu?.open;
   const update = () => {
     const play = motionOK() && visible && active && !document.hidden && !menu?.open;
     social.classList.toggle('social-active',play);
     social.classList.toggle('social-paused',!play);
-    button.textContent = paused ? 'Wznów ruch' : 'Zatrzymaj ruch';
-    button.setAttribute('aria-pressed',String(paused));
-    button.hidden = reduced.matches || !!navigator.connection?.saveData;
-    if (!play) { video.pause(); return; }
-    if (!video.getAttribute('src')) { video.src=video.dataset.loopSrc; video.muted=true; video.load(); }
-    if (!pending && video.paused) {pending=true;video.play().then(()=>{if(!(motionOK()&&visible&&active&&!document.hidden&&!menu?.open))video.pause();}).catch(()=>{}).finally(()=>pending=false);}
+    if (button) {
+      button.textContent = paused ? 'Wznów ruch' : 'Zatrzymaj ruch';
+      button.setAttribute('aria-pressed',String(paused));
+      button.hidden = reduced.matches || !!navigator.connection?.saveData;
+    }
+    videos.forEach(video => {
+      if (!canPlay(video)) { video.pause(); return; }
+      if (!video.getAttribute('src')) { video.src=video.dataset.loopSrc; video.muted=true; video.load(); }
+      if (!pendingVideos.has(video) && video.paused) {
+        pendingVideos.add(video);
+        video.play().then(()=>{if(!canPlay(video))video.pause();}).catch(()=>{}).finally(()=>pendingVideos.delete(video));
+      }
+    });
   };
-  button.addEventListener('click',()=>{paused=!paused;update();});
+  button?.addEventListener('click',()=>{paused=!paused;update();});
   new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;update();}).observe(social);
+  const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>entry.isIntersecting ? visibleVideos.add(entry.target) : visibleVideos.delete(entry.target));update();
+  }, {threshold:0.1});
+  videos.forEach(video=>observer.observe(video));
   if(menu)new MutationObserver(update).observe(menu,{attributes:true,attributeFilter:['open']});
   reduced.addEventListener('change',update);
   navigator.connection?.addEventListener('change',update);

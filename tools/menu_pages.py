@@ -55,8 +55,8 @@ def copy(blocks):
   out+=f'<{tag}>{text}</{tag}>'
  return out+('</ul>' if inlist else '')
 def button(route,label,target,extra=''):return f'<a class="pill" href="{E(href(route,target))}" {extra}>{E(label)}{ARROW}</a>'
-def gallery(route,keys,label='Chwile, które zostają.',ident='galeria'):
- return f'<section class="brief-gallery" id="{ident}"><div class="wrap brief-gallery-head"><div><p class="kicker">Kadry LONGWAVE</p><h2>{E(label)}</h2></div><div class="brief-gallery-controls" hidden><button type="button" data-gallery-prev aria-label="Poprzednie zdjęcia" aria-controls="{ident}-track">{ARROW}</button><button type="button" data-gallery-next aria-label="Następne zdjęcia" aria-controls="{ident}-track">{ARROW}</button></div></div><div class="brief-photo-track" id="{ident}-track" tabindex="0" role="region" aria-label="{E(label)}">'+''.join('<figure>'+image(route,k)+'<figcaption>'+E(LIB.get(k,{}).get('alt',''))+'</figcaption></figure>' for k in keys)+'</div></section>'
+def gallery(route,keys,label='#longwavefamilyvibes',ident='galeria'):
+ return f'<section class="brief-gallery" id="{ident}"><div class="wrap brief-gallery-head"><div><h2>{E(label)}</h2></div><div class="brief-gallery-controls" hidden><button type="button" data-gallery-prev aria-label="Poprzednie zdjęcia" aria-controls="{ident}-track">{ARROW}</button><button type="button" data-gallery-next aria-label="Następne zdjęcia" aria-controls="{ident}-track">{ARROW}</button></div></div><div class="brief-photo-track" id="{ident}-track" tabindex="0" role="region" aria-label="{E(label)}">'+''.join('<figure>'+image(route,k)+'</figure>' for k in keys)+'</div></section>'
 def section(route,s,i):
  ident=s.get('id','sekcja-'+str(i));kind=s['kind'];content=copy(s['blocks'])
  heading=f'<h2>{E(s["title"])}</h2>'
@@ -92,6 +92,11 @@ def build():
   label='Sprawdź terminy' if loc or p.get('offerId') else 'Terminy i ceny' if '#ceny'==cta else 'Porozmawiajmy' if cta=='#kontakt-strony' else 'Poznaj nas'
   herocta=f'<a class="pill" href="{cta}"'+(' data-location-cta="hero" aria-label="Sprawdź terminy: '+E(p['title'])+'"' if loc else '')+'>'+label+ARROW+'</a>'
   body=f'<section class="brief-hero'+(' brief-hero--short' if p.get('faq') else '')+'">'+image(r,p['hero'],True)+'<div class="brief-hero-veil"></div><div class="wrap brief-hero-copy"><p class="kicker">'+E(p['kicker'])+'</p><h1>'+E(p['title'])+'</h1>'+herocta+'</div></section>'
+  if p.get('heroVideo'):
+   video=p['heroVideo'];base=prefix(r)+'../assets/signed-43679/'+video
+   player=f'<video class="hero-film" data-desktop-src="{base}-desktop.mp4" data-mobile-src="{base}-mobile.mp4" data-start="{4 if video=="prasonisi" else 0}" poster="{base}-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video>'
+   body=body.replace('<div class="brief-hero-veil">',player+'<div class="brief-hero-veil">')
+   body=body.replace('</section>','<button type="button" class="film-control" hidden aria-pressed="true">Wyłącz film w tle</button></section>',1)
   jumps=[('#opis','Opis campu' if p.get('camp') or loc=='rodos' else 'Poznaj szczegóły')]
   if any(s.get('id')=='zakwaterowanie' for s in p['sections']):jumps.append(('#zakwaterowanie','Zakwaterowanie'))
   if booking:jumps.append((cta,'Terminy i ceny' if cta=='#ceny' else 'Terminy' if cta=='#dostepnosc' else 'Zapytaj o wyjazd'))
@@ -102,9 +107,9 @@ def build():
   if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
   for i,s in enumerate(p['sections']):
    body+=section(r,s,i)
-   if i==1 and p.get('gallery'):body+=gallery(r,p['gallery'])
+   if i==1 and p.get('gallery'):body+=gallery(r,p['gallery'],p.get('galleryLabel','#longwavefamilyvibes'))
    if s['kind']=='packages':body+='<div class="wrap brief-packages">'+''.join('<article><h3>'+E(x['label'])+'</h3><strong>'+E(x['price'])+'</strong><span>za osobę</span></article>' for x in p.get('packages',[]))+'</div>'
-   if s.get('id')=='zakwaterowanie' and p.get('rooms'):body+=gallery(r,p['rooms'],'Zajrzyj do naszej bazy.','baza-galeria')
+   if s.get('id')=='zakwaterowanie' and p.get('rooms'):body+=gallery(r,p['rooms'],'Zajrzyj do środka.','baza-galeria')
   if r in ('wyjazdy/rodos','wyjazdy/rodos-dla-kazdego'):
    body+='<section class="wrap brief-video"><div><p class="kicker">Zobacz Prasonisi</p><h2>Wiatr, woda i nasza ekipa.</h2><p>Zajrzyj na spot, na którym spędzamy dni pełne windsurfingu.</p></div><video controls playsinline preload="none" poster="'+prefix(r)+'../assets/places/hero-rodos-mobile.webp" src="'+href(r,'wyjazdy/rodos/hero-mobile.mp4')+'" aria-label="Film z Prasonisi na Rodos"></video></section>'
   if p.get('map'):

@@ -104,8 +104,24 @@
               "text": "Pakiety obozowicza LONGWAVE."
             }
           ],
-          "image": null,
-          "kind": "accordion"
+          "image": "signed-08c381ad5fb2",
+          "kind": "split"
+        },
+        {
+          "title": "KADRA I BEZPIECZEŃSTWO",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Za LONGWAVE odpowiadają ludzie, którzy na co dzień pracują ze sportem, dziećmi i młodzieżą."
+            },
+            {
+              "type": "p",
+              "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
+            }
+          ],
+          "image": "signed-8d90b569c3fc",
+          "kind": "split",
+          "id": "kadra"
         },
         {
           "title": "WYŻYWIENIE",
@@ -123,8 +139,24 @@
               "text": "Istnieje możliwość wykupienia dodatkowych diet do wyżywienia za dodatkową opłatą"
             }
           ],
-          "image": "lazy-salon",
+          "image": "signed-e0b0ce07cc20",
           "kind": "split"
+        },
+        {
+          "title": "Przykładowy dzień obozu",
+          "kind": "split",
+          "id": "dzien",
+          "image": "signed-4041f7b7946e",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Poranny rozruch, wspólne posiłki, aktywności sportowe i kreatywne warsztaty. W ciągu dnia korzystamy z atrakcji Holiday Golden Resort, spędzamy czas na plaży i próbujemy nowych rzeczy razem z ekipą."
+            },
+            {
+              "type": "p",
+              "text": "Wieczorem spotykamy się na wspólnych aktywnościach. Program dopasowujemy do pogody, wieku i możliwości uczestników."
+            }
+          ]
         },
         {
           "title": "Atrakcje: ruch, przygoda i dobra zabawa",
@@ -245,12 +277,18 @@
       ],
       "location": "lazy",
       "gallery": [
-        "lazy-longboard",
-        "lazy-nauka",
-        "lazy-grupa",
-        "lazy-plaza",
-        "lazy-zjezdzalnia",
-        "lazy-gry"
+        "signed-af8ec7417889",
+        "signed-62feb2ed5849",
+        "signed-ab6cee739dc9",
+        "signed-a189e5d6e104",
+        "signed-5e9ccb1905dc",
+        "signed-9078614a882a",
+        "signed-8ab222b40128",
+        "signed-862929821696",
+        "signed-aa766f44a8ae",
+        "signed-84d27bc32621",
+        "signed-b785ce8faa8f",
+        "signed-e7c95d45393a"
       ],
       "rooms": [
         "lazy-domki",
@@ -258,7 +296,8 @@
         "lazy-sypialnia"
       ],
       "map": "Holiday Golden Resort Łazy",
-      "camp": true
+      "camp": true,
+      "galleryLabel": "#longwavefamilyvibes"
     },
     {
       "route": "wyjazdy/jastarnia",
@@ -342,7 +381,7 @@
               "text": "Zapraszamy zarówno osoby początkujące, jak i te, które chcą doskonalić swoje umiejętności. Grupy tworzymy z uwzględnieniem wieku i umiejętności uczestników, dzięki czemu każdy może rozwijać się we własnym tempie, próbować nowych rzeczy i czerpać radość ze wspólnego działania."
             }
           ],
-          "image": "jastarnia-windsurfing",
+          "image": "signed-05eee3f4e2ba",
           "kind": "split",
           "id": "opis"
         },
@@ -378,8 +417,8 @@
               "text": "Pakiety obozowicza LONGWAVE."
             }
           ],
-          "image": null,
-          "kind": "accordion"
+          "image": "signed-e43d3b896f32",
+          "kind": "split"
         },
         {
           "title": "KADRA I BEZPIECZEŃSTWO",
@@ -397,7 +436,7 @@
               "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
             }
           ],
-          "image": "jastarnia-zagle",
+          "image": "signed-8d90b569c3fc",
           "kind": "split"
         },
         {
@@ -420,7 +459,7 @@
               "text": "Dostępna jest również opcja diety wegetariańskiej za dodatkową opłatą."
             }
           ],
-          "image": "jastarnia-kuchnia",
+          "image": "signed-f856a0091ded",
           "kind": "split"
         },
         {
@@ -675,27 +714,41 @@
               "text": "Lokalizacja: ul. Rybacka 33, Jastarnia."
             }
           ],
-          "image": "jastarnia-domek",
+          "image": "signed-b988c46d302e",
           "kind": "split",
           "id": "zakwaterowanie"
         }
       ],
       "location": "jastarnia",
       "gallery": [
-        "jastarnia-ekipa",
-        "jastarnia-zagle",
-        "jastarnia-zachod",
-        "jastarnia-woda",
-        "jastarnia-windsurfing"
+        "signed-45715bb35d8a",
+        "signed-76aece0fd5bd",
+        "signed-c2c482c8fd18",
+        "signed-ca559e4a3376",
+        "signed-675193acbcbd",
+        "signed-98247d389f85",
+        "signed-f7fab0099f55",
+        "signed-1d7a8d4bee92",
+        "signed-6c93d54b11d7",
+        "signed-3d529174e29c",
+        "signed-f428b76b43fa",
+        "signed-c7c9d3c4e814"
       ],
       "rooms": [
-        "jastarnia-domek",
-        "jastarnia-pokoj",
-        "jastarnia-kuchnia",
-        "home-spot-2-front"
+        "signed-a368c712f53c",
+        "signed-f751c8db17db",
+        "signed-9bb03680241c",
+        "signed-580fd63c2190",
+        "signed-372686ef83c5",
+        "signed-039cb2a65819",
+        "signed-86d359257645",
+        "signed-c082be556fb6",
+        "signed-df74f9437265",
+        "signed-78e068e2b6a4"
       ],
       "map": "Molo Surf Rybacka 33 Jastarnia",
-      "camp": true
+      "camp": true,
+      "galleryLabel": "#longwavefamilyvibes"
     },
     {
       "route": "wyjazdy/dabki",
@@ -791,7 +844,7 @@
               "text": "Najważniejsza jest chęć próbowania nowych rzeczy, dobra zabawa i wspólnie spędzony czas."
             }
           ],
-          "image": "dabki-windsurf",
+          "image": "signed-f7ff1838d6d0",
           "kind": "split",
           "id": "opis"
         },
@@ -835,8 +888,8 @@
               "text": "Pakiet obozowicza LONGWAVE - pamiątka z naszych wspólnych wakacji."
             }
           ],
-          "image": null,
-          "kind": "accordion"
+          "image": "signed-432ec79c6784",
+          "kind": "split"
         },
         {
           "title": "KADRA I BEZPIECZEŃSTWO",
@@ -854,7 +907,7 @@
               "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
             }
           ],
-          "image": "dabki-razem",
+          "image": "signed-8d90b569c3fc",
           "kind": "split"
         },
         {
@@ -877,7 +930,7 @@
               "text": "Istnieje możliwość wykupienia diety wegetariańskiej za dodatkową opłatą."
             }
           ],
-          "image": "dabki-wnetrze",
+          "image": "signed-3c408deb2e36",
           "kind": "split"
         },
         {
@@ -960,7 +1013,7 @@
               "text": "To przykładowy plan dnia. Godziny i kolejność zajęć mogą się zmieniać w zależności od pogody, warunków wiatrowych i programu turnusu."
             }
           ],
-          "image": "dabki-sup",
+          "image": "signed-29fd96516a95",
           "kind": "day",
           "id": "dzien"
         },
@@ -1072,7 +1125,7 @@
               "text": "Program dostosowujemy do pogody, warunków na wodzie i harmonogramu turnusu."
             }
           ],
-          "image": "dabki-warsztaty",
+          "image": "signed-73183ac8246f",
           "kind": "split"
         },
         {
@@ -1191,12 +1244,18 @@
       ],
       "location": "dabki",
       "gallery": [
-        "dabki-windsurf",
-        "dabki-sup",
-        "dabki-warsztaty",
-        "dabki-ognisko",
-        "dabki-sport",
-        "dabki-razem"
+        "signed-d9f56fb74f6a",
+        "signed-98de4520b2f6",
+        "signed-a8beb8ba76d9",
+        "signed-7d8e7d156f1e",
+        "signed-3a01fb691ca7",
+        "signed-b026cd667d93",
+        "signed-79dbab257dd1",
+        "signed-a0015ddd4cf8",
+        "signed-7549b71180a6",
+        "signed-4a661375fa61",
+        "signed-20bf603586c9",
+        "signed-b4260d9e0d7b"
       ],
       "rooms": [
         "dabki-domki",
@@ -1204,7 +1263,8 @@
         "dabki-wnetrze"
       ],
       "map": "WIND4YOU Gleźnowo 57 Dąbki",
-      "camp": true
+      "camp": true,
+      "galleryLabel": "#longwavefamilyvibes"
     },
     {
       "route": "wyjazdy/rodos",
@@ -1232,7 +1292,7 @@
           "text": "ludzie z pasją, greckie słońce, dużo czasu na wodzie i ISLAND VIBE!"
         }
       ],
-      "hero": "hero-rodos",
+      "hero": "signed-video-prasonisi",
       "features": [
         {
           "title": "LEGENDARNE PRASONISI",
@@ -1320,7 +1380,7 @@
               "text": "Profesjonalne szkolenia i świetna atmosfera - czyli tak, jak lubimy!"
             }
           ],
-          "image": "rodos-przygotowanie",
+          "image": "signed-9913a09c28f1",
           "kind": "split"
         },
         {
@@ -1435,7 +1495,7 @@
               "text": "Program dodatkowych aktywności dostosowujemy do warunków pogodowych, intensywności szkoleń i możliwości grupy."
             }
           ],
-          "image": "rodos-zachod",
+          "image": "signed-6a21421cdec1",
           "kind": "split"
         },
         {
@@ -1466,7 +1526,7 @@
               "text": "Każdy progres się liczy!"
             }
           ],
-          "image": "rodos-ekipa",
+          "image": "signed-a5f9df9efdc4",
           "kind": "split"
         },
         {
@@ -1513,8 +1573,24 @@
               "text": "Pakiet LONGWAVE przygotowany dla uczestników wyjazdu."
             }
           ],
-          "image": null,
-          "kind": "accordion"
+          "image": "signed-aaf3af7715d5",
+          "kind": "split"
+        },
+        {
+          "title": "KADRA I BEZPIECZEŃSTWO",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Za LONGWAVE odpowiadają ludzie, którzy na co dzień pracują ze sportem, dziećmi i młodzieżą."
+            },
+            {
+              "type": "p",
+              "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
+            }
+          ],
+          "image": "signed-0a9257b3d3a9",
+          "kind": "split",
+          "id": "kadra"
         },
         {
           "title": "Wyżywienie",
@@ -1540,7 +1616,7 @@
               "text": "Wyżywienie nie jest wliczone w cenę wyjazdu."
             }
           ],
-          "image": "rodos-kolacja",
+          "image": "signed-daa23b554825",
           "kind": "split"
         },
         {
@@ -1689,7 +1765,7 @@
               "text": "To przykładowy harmonogram. Godziny oraz liczba i długość sesji zależą od potwierdzonego programu turnusu i warunków na wodzie. Posiłki nie są wliczone w cenę."
             }
           ],
-          "image": "rodos-windsurf",
+          "image": "signed-6ac00581d1de",
           "kind": "day",
           "id": "dzien"
         },
@@ -1717,24 +1793,32 @@
               "text": "Super jest dzielić się z Wami miejscem, które tak bardzo kochamy, i razem tworzyć kolejne historie LONGWAVE!"
             }
           ],
-          "image": "rodos-zachod",
+          "image": "signed-1dabda67118c",
           "kind": "split"
         }
       ],
       "location": "rodos",
       "gallery": [
-        "rodos-przygotowanie",
-        "rodos-windsurf",
-        "rodos-kolacja",
-        "rodos-basen-relacja",
-        "rodos-zachod",
-        "rodos-ekipa"
+        "signed-3603af51f633",
+        "signed-49aaa28426dc",
+        "signed-11e08f1405be",
+        "signed-0db5d989347c",
+        "signed-3a2d1639730c",
+        "signed-3ae01116b1d5",
+        "signed-4a51a0c5ee02",
+        "signed-ba43c9181922",
+        "signed-1b5534603b66",
+        "signed-95805fe80818",
+        "signed-15120fc7d6da",
+        "signed-4794f4bd5732"
       ],
       "rooms": [
         "rodos-basen",
         "rodos-pokoj",
         "rodos-taras"
-      ]
+      ],
+      "galleryLabel": "#progrescamp",
+      "heroVideo": "prasonisi"
     },
     {
       "route": "wyjazdy/rodos-dla-kazdego",
@@ -1762,7 +1846,7 @@
           "text": "ludzie z pasją, greckie słońce, dużo czasu na wodzie i ISLAND VIBE!"
         }
       ],
-      "hero": "hero-rodos",
+      "hero": "signed-video-prasonisi",
       "features": [
         {
           "title": "LEGENDARNE PRASONISI",
@@ -2258,7 +2342,8 @@
         "rodos-pokoj",
         "rodos-taras"
       ],
-      "inquiry": true
+      "inquiry": true,
+      "heroVideo": "prasonisi"
     },
     {
       "route": "wyjazdy/festiwal-longwave",
@@ -2294,7 +2379,7 @@
           "text": "Ekstra ludzie, piękna natura, muzyka, sport i klimat, który trudno opisać, ale na pewno go wyczujesz!"
         }
       ],
-      "hero": "hero-eventy",
+      "hero": "signed-video-festiwal",
       "features": [
         {
           "title": "4 IKONKI  CAŁY OŚRODEK DLA LONGWAVE",
@@ -2486,7 +2571,7 @@
               "text": "Program poszczególnych aktywności dopasowujemy do pogody, warunków na wodzie i harmonogramu wydarzenia."
             }
           ],
-          "image": "festiwal-ruch",
+          "image": "signed-d93cfc682d07",
           "kind": "split"
         },
         {
@@ -2556,8 +2641,8 @@
               "text": "Pakiet uczestnika LONGWAVE - mała pamiątka z naszego festiwalu."
             }
           ],
-          "image": null,
-          "kind": "accordion"
+          "image": "signed-758240aaf395",
+          "kind": "split"
         },
         {
           "title": "WYŻYWIENIE",
@@ -2760,7 +2845,7 @@
               "text": "To przykładowy dzień. Nie wszystkie atrakcje odbywają się codziennie. Posiłki są zapewnione w ramach pakietów z wyżywieniem."
             }
           ],
-          "image": "festiwal-muzyka",
+          "image": "signed-cd9a271778db",
           "kind": "day"
         },
         {
@@ -2783,17 +2868,23 @@
               "text": "ŁĄCZYMY POKOLENIA. JUŻ PO RAZ SIÓDMY!"
             }
           ],
-          "image": "festiwal-koncert",
+          "image": "signed-bd8392f46ee4",
           "kind": "split"
         }
       ],
       "gallery": [
-        "festiwal-ruch",
-        "festiwal-muzyka",
-        "festiwal-kamper",
-        "festiwal-koncert",
-        "festiwal-taniec",
-        "festiwal-ekipa"
+        "signed-6a41466a0d03",
+        "signed-b5da2cb73910",
+        "signed-2d61e8a59c93",
+        "signed-22a75fa81d63",
+        "signed-d6997c1f04a7",
+        "signed-2820eb243650",
+        "signed-3e1c035e9c2c",
+        "signed-d381370f2e80",
+        "signed-3ecd7e77227f",
+        "signed-ef6abed0c1e4",
+        "signed-68a30c4c2c10",
+        "signed-dc6bbf4fad02"
       ],
       "offerId": 5,
       "packages": [
@@ -2813,7 +2904,9 @@
           "label": "Domek z łazienką, z wyżywieniem",
           "price": "1090 zł"
         }
-      ]
+      ],
+      "galleryLabel": "#longwavefamilyvibes",
+      "heroVideo": "festiwal"
     },
     {
       "route": "wyjazdy/rejsy-chorwacja/wrzesien",

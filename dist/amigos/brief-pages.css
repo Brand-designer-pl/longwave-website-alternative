@@ -10,3 +10,8 @@
 .brief-price-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.brief-price-options article{border-top:2px solid #000;padding:25px 0}.brief-price-options h3{margin-top:14px}.brief-price-options strong{display:block;font-size:40px;letter-spacing:-.04em}.brief-price-options p:last-child{font-size:13px}@media(max-width:700px){.brief-price-options{grid-template-columns:1fr;gap:15px}}
 /* Keep the Community group visible above the banner copy. */
 .brief-page:is(.content-layout-club,.content-layout-community) .brief-hero-copy{justify-content:flex-end;padding-bottom:clamp(38px,7vh,72px)}
+
+/* Signed media: native hero playback and full, uncropped gallery photographs. */
+.brief-hero>.hero-film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;pointer-events:none}.brief-hero>.hero-film.is-playing{opacity:1}.brief-hero>.film-control{z-index:3;position:absolute;bottom:18px;right:18px;max-width:calc(100% - 36px)}
+.brief-gallery-head>div:first-child{min-width:0}.brief-gallery-head h2{overflow-wrap:anywhere}.brief-gallery-controls{flex-shrink:0}@media(max-width:700px){.brief-gallery-head{flex-wrap:wrap}.brief-gallery-head>div:first-child{flex-basis:100%}.brief-gallery-head h2{font-size:clamp(18px,4.5vw,27px)}.brief-gallery-controls{margin-left:auto}}
+@media(max-width:450px){.brief-packages{grid-template-columns:minmax(0,1fr)}.brief-packages article{min-width:0}.brief-jump .wrap{justify-content:flex-start}}

@@ -35,5 +35,6 @@ def render(terms, today=None):
         if not t:
             warnings.warn(f"Homepage featured offer {offer_id} ({label}) has no future public terms; update the editorial selection.", stacklevel=2)
             continue
-        featured.append(f'<a class="taped-trip" href="{link(t)}"><div class="taped-visual"><span class="paper-tape">{label}</span><div class="taped-photo"><img src="../{E(t["image"])}" alt="{E(t["title"])}" width="720" height="480" loading="lazy" decoding="async"></div></div><div class="taped-caption"><div><p>{E(t["dates"])}</p><h3>{E(t["title"])}</h3><span>{E(t["priceLabel"])}</span></div>{ARROW}</div></a>')
+        photo = 'assets/signed-43679/signed-5ec5ab1e5b08.webp' if offer_id == 4 else t['image']
+        featured.append(f'<a class="taped-trip" href="{link(t)}"><div class="taped-visual"><span class="paper-tape">{label}</span><div class="taped-photo"><img src="../{E(photo)}" alt="{E(t["title"])}" width="720" height="480" loading="lazy" decoding="async"></div></div><div class="taped-caption"><div><p>{E(t["dates"])}</p><h3>{E(t["title"])}</h3><span>{E(t["priceLabel"])}</span></div>{ARROW}</div></a>')
     return ''.join(calendar),''.join(featured)
