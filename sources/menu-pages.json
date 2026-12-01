@@ -1361,7 +1361,10 @@
       "rooms": [
         "dabki-domki",
         "dabki-pokoj",
-        "dabki-wnetrze"
+        "dabki-wnetrze",
+        "dabki-wind4you-wnetrze-5",
+        "dabki-wind4you-wnetrze-7",
+        "dabki-wind4you-wnetrze-2"
       ],
       "map": "WIND4YOU Gleźnowo 57 Dąbki",
       "camp": true,
@@ -2792,7 +2795,7 @@
               "text": "Dostępna jest także opcja diety wegetariańskiej za dodatkową opłatą"
             }
           ],
-          "image": "festiwal-kamper",
+          "image": "signed-6509a6d6db35",
           "kind": "split",
           "id": "wyzywienie"
         },
@@ -3057,7 +3060,10 @@
       "rooms": [
         "dabki-domki",
         "dabki-pokoj",
-        "dabki-wnetrze"
+        "dabki-wnetrze",
+        "dabki-wind4you-wnetrze-5",
+        "dabki-wind4you-wnetrze-7",
+        "dabki-wind4you-wnetrze-2"
       ],
       "galleryAfter": "zapewniamy",
       "valuesAfter": "dzien",
@@ -3155,7 +3161,8 @@
               "text": "Przykładowa jednostka: Jeanneau Sun Odyssey 490. Dokładny model i wyposażenie potwierdzimy przed rezerwacją."
             }
           ],
-          "image": "sailing-wrzesien-kabina",
+          "image": "sailing-wrzesien-nasza-baza",
+          "portraitPhoto": true,
           "kind": "split",
           "id": "zakwaterowanie"
         },

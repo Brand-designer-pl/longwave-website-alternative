@@ -22,3 +22,13 @@
 @media(prefers-reduced-motion:reduce){.brief-promo a{animation:none;width:auto;white-space:normal;padding-inline:20px}.brief-promo span[aria-hidden]{display:none}}
 
 .brief-statement{padding-block:clamp(50px,7vw,110px);text-align:center}.brief-statement h2{max-width:1000px;margin:auto;text-wrap:balance}
+
+.brief-section-photo.brief-section-photo--portrait img {
+  display: block;
+  width: min(100%, 533px);
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: auto;
+  margin-inline: auto;
+}

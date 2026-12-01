@@ -2019,5 +2019,45 @@
     "width": 1600,
     "height": 900,
     "alt": "Relacja z wyjazdu LONGWAVE"
+  },
+  "dabki-wind4you-wnetrze-5": {
+    "src": "places/dabki-wind4you-wnetrze-5.webp",
+    "small": "places/dabki-wind4you-wnetrze-5-small.webp",
+    "width": 1440,
+    "height": 938,
+    "smallWidth": 640,
+    "alt": "Wnętrze zakwaterowania WIND4YOU w Dąbkach",
+    "source": "sources/wetransfer_zakwaterowanie-foto_2026-11-24_1821/Zakwaterownaie DĄBKI/SAND_SURF_wind4you5.jpg",
+    "bytes": 105060
+  },
+  "dabki-wind4you-wnetrze-7": {
+    "src": "places/dabki-wind4you-wnetrze-7.webp",
+    "small": "places/dabki-wind4you-wnetrze-7-small.webp",
+    "width": 1440,
+    "height": 955,
+    "smallWidth": 640,
+    "alt": "Wnętrze zakwaterowania WIND4YOU w Dąbkach",
+    "source": "sources/wetransfer_zakwaterowanie-foto_2026-11-24_1821/Zakwaterownaie DĄBKI/SAND_SURF_wind4you7.jpg",
+    "bytes": 62378
+  },
+  "dabki-wind4you-wnetrze-2": {
+    "src": "places/dabki-wind4you-wnetrze-2.webp",
+    "small": "places/dabki-wind4you-wnetrze-2-small.webp",
+    "width": 1440,
+    "height": 949,
+    "smallWidth": 640,
+    "alt": "Wnętrze zakwaterowania WIND4YOU w Dąbkach",
+    "source": "sources/wetransfer_zakwaterowanie-foto_2026-11-24_1821/Zakwaterownaie DĄBKI/SAND_SURF_wind4you2.jpg",
+    "bytes": 114646
+  },
+  "sailing-wrzesien-nasza-baza": {
+    "src": "places/sailing-wrzesien-nasza-baza.webp",
+    "small": "places/sailing-wrzesien-nasza-baza-small.webp",
+    "width": 533,
+    "height": 800,
+    "smallWidth": 360,
+    "alt": "Jacht żaglowy widziany z góry",
+    "source": "sources/wetransfer_foldery-i-zdjecia-podpisane_2026-11-30_1345/REJS JACHT ZAGLOWY/NASZA BAZA.jpg",
+    "bytes": 39494
   }
 }

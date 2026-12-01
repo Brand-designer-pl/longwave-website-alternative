@@ -72,7 +72,8 @@ def section(route,s,i):
  if kind=='prices' and s.get('priceOptions'):
   content='<div class="brief-price-options">'+''.join('<article><p class="kicker">'+E(x['date'])+'</p><h3>'+E(x['label'])+'</h3><p>Cena regularna: '+E(x['regular'])+' zł / osoba</p><strong>'+E(x['promo'])+' zł</strong><p>Cena promocyjna za osobę</p></article>' for x in s['priceOptions'])+'</div>'
  if kind=='day':content='<div class="brief-day">'+content+'</div>'
- pic=f'<figure class="brief-section-photo">{image(route,s["image"])}</figure>' if s.get('image') else ''
+ photo_class=" brief-section-photo--portrait" if s.get("portraitPhoto") else ""
+ pic=f'<figure class="brief-section-photo{photo_class}">{image(route,s["image"])}</figure>' if s.get('image') else ''
  if kind=='note':heading='<span class="brief-tape">OFFLINE IS THE NEW LUXURY</span>'+heading
  return f'<section class="brief-section brief-section--{kind}'+(' brief-reverse' if s.get('photoSide')=='left' or (i%2 and not s.get('photoSide')) else '')+f'" id="{ident}"><div class="wrap brief-section-grid'+(' brief-section-grid--text' if not pic else '')+f'"><div class="brief-copy">{heading}{content}</div>{pic}</div></section>'
 def contact(route):
