@@ -6,6 +6,7 @@ ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'dist/amigos'
 E=lambda x:html.escape(str(x),quote=True)
 VERSION='menu-'+hashlib.sha256((SITE/'brief-pages.css').read_bytes()+(SITE/'brief-pages.js').read_bytes()).hexdigest()[:12]
+APP_DEPTH_VERSION=hashlib.sha256((SITE/'app-depth.css').read_bytes()).hexdigest()[:12]
 EDITORIAL_VERSION='editorial-'+hashlib.sha256((SITE/'editorial.js').read_bytes()).hexdigest()[:12]
 MENU_PHOTOS=json.loads((ROOT/'sources/menu-photos.json').read_text())
 ARROW='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20C8 18 13 11 20 4M9 4C13 5 17 4 20 4C19 8 20 12 19 15"/></svg>'
@@ -91,7 +92,7 @@ def reels_markup(route,p):
 def packing_markup(route):
  items=['Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','Legitymacja szkolna','Kieszonkowe — około 100 zł','Mały plecak','Krem z filtrem UV','Strój kąpielowy na przebranie','Kurtka przeciwdeszczowa','Dwa ręczniki: pod prysznic i na plażę','Dres i wygodne ubrania do aktywności']
  return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'packing.webp','blocks':[{'type':'li','text':x} for x in items]},0)
-def booking_markup(route,p,terms):
+def booking_markup(route,p,terms,phone):
  from home_offers import link
  groups={}
  for t in terms:groups.setdefault(t['title'],[]).append(t)
@@ -107,7 +108,7 @@ def booking_markup(route,p,terms):
   planned=p.get('plannedDates',[])
   prices=next((s.get('priceOptions',[]) for s in p.get('sections',[]) if s.get('id')=='ceny'),[]) if p.get('sailingLayout') else []
   markup=''.join('<div class="brief-term-row"><div><strong>'+E(x)+'</strong>'+''.join('<p>'+E(o['label'])+' · cena regularna '+E(o['regular'])+' zł / osoba; cena promocyjna '+E(o['promo'])+' zł / osoba.</p>' for o in prices if o['date']==x)+'</div><span class="term-pending">Zapowiedź wyjazdu</span></div>' for x in planned)+'<p>Zapisy na ten wyjazd nie są jeszcze otwarte w aplikacji. Sprawdź aktualną dostępność lub skontaktuj się z nami.</p>'
- return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main"><p class="kicker">Twój kolejny wyjazd</p><h2>Terminy i rezerwacja</h2><div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app"><img src="'+prefix(route)+'../assets/app-phone.webp" alt="Podgląd aplikacji LONGWAVE do zapisów na wyjazdy" width="640" height="1200" loading="lazy"><p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji','https://app.longwaveboards.com/#oferty')+'</aside></section>'
+ return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main"><p class="kicker">Twój kolejny wyjazd</p><h2>Terminy i rezerwacja</h2><div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app">'+phone.replace('src="../assets/', 'src="'+prefix(route)+'../assets/')+'<p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji','https://app.longwaveboards.com/#oferty')+'</aside></section>'
 def faq_markup(groups):
  return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join('<details><summary>'+E(q['title'])+'</summary><div class="brief-details-body">'+copy(q['blocks'])+'</div></details>' for q in g['questions'])+'</section>' for g in groups)
 def build():
@@ -117,6 +118,10 @@ def build():
  catalog=json.loads((SITE/'location-offers.json').read_text())['items']
  live=json.loads((ROOT/'dist/offers.json').read_text())['items']
  faq=next(p for p in pages if p['route']=='faq')['faq']
+ # Reuse the artwork from the homepage without its interactive animation.
+ phone_match=re.search(r'(<div class="app-device app-depth">.*?)<div class="app-copy">',source.read_text(),re.S)
+ if not phone_match:raise ValueError('Homepage app artwork is missing')
+ phone=phone_match.group(1)
  values=re.findall(r'<article class="home-slide why-slide">.*?</article>',source.read_text(),re.S)
  for p in pages:
   r=p['route'];loc=p.get('location');booking=bool(loc or p.get('offerId') or p.get('inquiry'))
@@ -155,7 +160,7 @@ def build():
   if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
   for i,s in enumerate(p['sections']):
    if p.get('sailingLayout') and s.get('id')=='ceny':
-    body+=booking_markup(r,p,terms);continue
+    body+=booking_markup(r,p,terms,phone);continue
    body+=section(r,s,i)
    if s.get('id')==p.get('valuesAfter'):body+=values_markup(r,values)
    if s.get('id')==p.get('reelsAfter'):
@@ -172,7 +177,7 @@ def build():
   if p.get('promo') and date.today()<=date(2027,3,31):
    message='DO KOŃCA MARCA ZNIŻKA NA WYJAZDY. SPRAWDŹ I ZAPISZ SIĘ W APLIKACJI LONGWAVE'
    body+='<aside class="brief-promo"><a href="https://app.longwaveboards.com/#oferty"><span>'+message+'</span><span aria-hidden="true">'+message+'</span></a></aside>'
-  if p.get('destinationLayout'):body+=booking_markup(r,p,terms)
+  if p.get('destinationLayout'):body+=booking_markup(r,p,terms,phone)
   if p.get('destinationFaq'):
    questions=p.get('sailingFaq') or (faq[0]['questions'] if p.get('camp') else [q for g in faq for q in g['questions'] if any(x in q['title'].casefold() for x in ['zapisa','rezerw','ubezpie','płatno'])][:4])
    body+='<section class="brief-camp-faq" id="faq">'+faq_markup([{'title':'FAQ — WARTO WIEDZIEĆ','questions':questions}])+'<div class="wrap">'+button(r,'Dowiedz się więcej','faq/')+'</div></section>'
@@ -190,6 +195,8 @@ def build():
   file=SITE/r/'index.html';htmltext=file.read_text().replace('class="content-page ', 'class="brief-page content-page ')
   htmltext=re.sub(r'<link rel="stylesheet" href="[^"]*support-layouts.css[^"]*">','',htmltext)
   htmltext=re.sub(r'<script defer src="[^"]*content-motion.js[^"]*"></script>','',htmltext)
+  if 'class="brief-booking-app"' in body:
+   htmltext=htmltext.replace('</head>',f'<link rel="stylesheet" href="{prefix(r)}app-depth.css?v={APP_DEPTH_VERSION}"></head>')
   htmltext=htmltext.replace('</head>',f'<link rel="stylesheet" href="{prefix(r)}brief-pages.css?v={VERSION}"><script defer src="{prefix(r)}brief-pages.js?v={VERSION}"></script></head>')
   htmltext=htmltext.replace('<span>LONGWAVE Zuzanna Przybylska · NIP 5842812617</span>','')
   file.write_text(htmltext)

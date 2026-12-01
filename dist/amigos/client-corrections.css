@@ -23,3 +23,52 @@
 
 .home-refresh main>.partner-strip{background:#fff;max-width:none;width:100%;padding-inline:4%}
 .newsletter-frame[hidden],.newsletter-reopen[hidden]{display:none!important}
+
+/* Section headings need room before the content that follows. */
+main section {
+  --section-heading-space: clamp(28px, 4vw, 48px);
+}
+main section > h2:where(:has(+ *)),
+main section > :where(div) > h2:where(:has(+ *)),
+main section > :where(.section-heading, header):where(:has(> h2):has(+ *)) {
+  margin-block-end: var(--section-heading-space);
+}
+
+/* Keep Community cards aligned while allowing each story to open in place. */
+#community-slides {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+#community-slides .community-slide {
+  grid-template-rows: auto 1fr;
+}
+#community-slides .community-slide > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 18rem;
+}
+#community-slides .community-slide > div > .pill {
+  margin-block-start: auto;
+}
+.community-details {
+  margin-block: 0.75rem 1rem;
+}
+.community-details summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+  align-content: center;
+}
+.community-details summary span {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.community-details:not([open]) summary span + span,
+.community-details[open] summary span:first-child {
+  display: none;
+}
+@media (max-width: 700px) {
+  #community-slides .community-slide { flex-basis: 84%; }
+}
