@@ -68,9 +68,14 @@
     const previous = controls.querySelector('[data-slide-prev]');
     const next = controls.querySelector('[data-slide-next]');
     const status = controls.querySelector('[data-slide-status]');
-    const current = () => cards.reduce((best, card, i) => Math.abs(card.offsetLeft-track.offsetLeft-track.scrollLeft) < Math.abs(cards[best].offsetLeft-track.offsetLeft-track.scrollLeft) ? i : best, 0);
-    const go = n => track.scrollTo({left:cards[Math.max(0,Math.min(cards.length-1,n))].offsetLeft-track.offsetLeft,behavior:reduced.matches?'instant':'smooth'});
-    const update = () => { const n = current(); status.textContent = `${n+1} / ${cards.length}`; previous.disabled = n === 0; next.disabled = n === cards.length-1; };
+    const startOf = card => card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+    const current = () => cards.reduce((best, card, i) => Math.abs(startOf(card) - track.scrollLeft) < Math.abs(startOf(cards[best]) - track.scrollLeft) ? i : best, 0);
+    const go = n => track.scrollTo({left:startOf(cards[Math.max(0,Math.min(cards.length-1,n))]),behavior:reduced.matches?'instant':'smooth'});
+    const update = () => {
+      status.textContent = `${current()+1} / ${cards.length}`;
+      previous.disabled = track.scrollLeft <= 1;
+      next.disabled = track.scrollWidth - track.clientWidth - track.scrollLeft <= 1;
+    };
     controls.hidden = false;
     previous.addEventListener('click', () => go(current()-1));
     next.addEventListener('click', () => go(current()+1));
@@ -122,6 +127,21 @@
       }
     });
   };
+  const controls = social.querySelector('.social-gallery-controls');
+  if (track && controls) {
+    const previous=controls.querySelector('[data-gallery-prev]'), next=controls.querySelector('[data-gallery-next]'), status=controls.querySelector('[data-gallery-status]');
+    const cards=[...track.children];
+    const updateControls=()=>{previous.disabled=track.scrollLeft<2;next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-2;status.textContent=`${Math.min(cards.length,Math.round(track.scrollLeft/cards[0].getBoundingClientRect().width)+1)} / ${cards.length}`;};
+    const go=direction=>{
+      // Stop the autoplay frame from overwriting manual smooth scrolling.
+      paused=true;
+      update();
+      track.scrollBy({left:direction*cards[0].getBoundingClientRect().width,behavior:reduced.matches?'instant':'smooth'});
+    };
+    previous.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));
+    track.addEventListener('keydown',event=>{if(event.target===track&&['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();go(event.key==='ArrowLeft'?-1:1);}});
+    track.addEventListener('scroll',updateControls,{passive:true});new ResizeObserver(updateControls).observe(track);controls.hidden=false;updateControls();
+  }
   button?.addEventListener('click',()=>{paused=!paused;update();});
   new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;update();}).observe(social);
   const observer = new IntersectionObserver(entries=>{
@@ -154,15 +174,5 @@
     addEventListener('pagehide',()=>cancelAnimationFrame(frame));
     update();
   }
-  const gallery = document.querySelector('.social-filmstrip');
-  const controls = document.querySelector('.social-gallery-controls');
-  if (gallery && controls) {
-    const previous=controls.querySelector('[data-gallery-prev]'), next=controls.querySelector('[data-gallery-next]'), status=controls.querySelector('[data-gallery-status]');
-    const cards=[...gallery.children];
-    const update=()=>{previous.disabled=gallery.scrollLeft<2;next.disabled=gallery.scrollLeft+gallery.clientWidth>=gallery.scrollWidth-2;status.textContent=`${Math.min(cards.length,Math.round(gallery.scrollLeft/cards[0].getBoundingClientRect().width)+1)} / ${cards.length}`;};
-    const go=direction=>gallery.scrollBy({left:direction*cards[0].getBoundingClientRect().width,behavior:reduced.matches?'instant':'smooth'});
-    previous.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));
-    gallery.addEventListener('keydown',event=>{if(event.target===gallery&&['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();go(event.key==='ArrowLeft'?-1:1);}});
-    gallery.addEventListener('scroll',update,{passive:true});new ResizeObserver(update).observe(gallery);controls.hidden=false;update();
-  }
+
 })();
