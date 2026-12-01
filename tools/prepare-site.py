@@ -25,6 +25,25 @@ def mark_action_arrows(text):
   return re.sub(r'<svg\b[^>]*>.*?</svg>',svg,match[0],flags=re.S)
  return re.sub(r'<(a|button)\b[^>]*>.*?</\1>',action,text,flags=re.S)
 
+def mark_long_headings(text):
+ # A display face works best for short titles. Ignore decorative icons and
+ # count words after decoding entities and line breaks.
+ def heading(match):
+  tag, body, closing = match.groups()
+  body = re.sub(r'<svg\b[^>]*>.*?</svg>', '', body, flags=re.S | re.I)
+  label = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', body)).split())
+  if len(label) <= 48 and len(label.split()) <= 7:
+   return match[0]
+  classes = re.search(r'\bclass=(["\'])(.*?)\1', tag)
+  if classes and 'long-heading' in classes[2].split():
+   return match[0]
+  if classes:
+   tag = tag[:classes.start(2)] + 'long-heading ' + tag[classes.start(2):]
+  else:
+   tag = tag[:-1] + ' class="long-heading">'
+  return tag + match[2] + closing
+ return re.sub(r'(<h[12]\b[^>]*>)(.*?)(</h[12]>)', heading, text, flags=re.S | re.I)
+
 def prepare():
  output=ROOT/'dist'
  editorial_css_version='editorial-'+hashlib.sha256((output/'amigos/editorial.css').read_bytes()).hexdigest()[:12]
@@ -52,7 +71,7 @@ def prepare():
   for asset in ('home-refresh.js','reviews.js','home-refresh.css','brief-pages.css','brief-pages.js'):
    v=hashlib.sha256((output/'amigos'/asset).read_bytes()).hexdigest()[:12]
    text=re.sub(re.escape(asset)+r'\?v=[^\"\']+',asset+'?v='+v,text)
-  text=mark_action_arrows(text)
+  text=mark_long_headings(mark_action_arrows(text))
   text=re.sub(r'<link\b[^>]*rel=[\"\']canonical[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*(?:property|name)=[\"\']og:url[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*name=[\"\']robots[\"\'][^>]*>','',text)
