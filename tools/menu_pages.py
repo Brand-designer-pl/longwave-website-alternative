@@ -88,7 +88,7 @@ def reels_markup(route,p):
  if not items:return ''
  title='LONGWAVE CAMP '+{'lazy':'ŁAZY','jastarnia':'JASTARNIA','dabki':'DĄBKI','rodos':'GRECJA','festiwal':''}.get(p.get('reelsKey'),'')+' VIBES'
  base=prefix(route)+'../assets/'
- return '<section class="brief-reels wrap"><h2>'+title+'</h2><div class="brief-reel-track" tabindex="0" role="region" aria-label="Filmy z wyjazdu">'+''.join('<video controls playsinline preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(x['label'])+'"></video>' for x in items)+'</div></section>'
+ return '<section class="brief-reels wrap"><h2>'+title+'</h2><div class="brief-reel-track" tabindex="0" role="region" aria-label="Filmy z wyjazdu">'+''.join('<video controls muted playsinline preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(x['label'])+'"></video>' for x in items)+'</div></section>'
 def packing_markup(route):
  items=['Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','Legitymacja szkolna','Kieszonkowe — około 100 zł','Mały plecak','Krem z filtrem UV','Strój kąpielowy na przebranie','Kurtka przeciwdeszczowa','Dwa ręczniki: pod prysznic i na plażę','Dres i wygodne ubrania do aktywności']
  return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'packing.webp','blocks':[{'type':'li','text':x} for x in items]},0)
@@ -158,11 +158,12 @@ def build():
   body+='<section class="wrap brief-intro"'+(' id="opis"' if p.get('faq') else '')+'>'+copy(p['intro'])+'</section>'
   if p['features']:body+='<section class="wrap brief-features" aria-label="Co nas wyróżnia">'+''.join(f'<article>{feature_icon(f["title"],i)}<h2>{E(f["title"])}</h2><p>{E(f["text"])}</p></article>' for i,f in enumerate(p['features']))+'</section>'
   if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
+  values_after=p.get('valuesAfter')
   for i,s in enumerate(p['sections']):
    if p.get('sailingLayout') and s.get('id')=='ceny':
     body+=booking_markup(r,p,terms,phone);continue
    body+=section(r,s,i)
-   if s.get('id')==p.get('valuesAfter'):body+=values_markup(r,values)
+   if values_after and s.get('id')==values_after:body+=values_markup(r,values)
    if s.get('id')==p.get('reelsAfter'):
     body+=reels_markup(r,p)
     if p.get('packing'):body+=packing_markup(r)

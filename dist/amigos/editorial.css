@@ -684,14 +684,14 @@ body.home-refresh .vibe-track span{font-family:Manrope,Arial,sans-serif;font-wei
 @media(max-width:700px){body.brief-page .brief-hero h1{font-size:clamp(1.7rem,7.5vw,2.7rem)}body.brief-page .brief-copy h2{font-size:clamp(1.35rem,5.8vw,2rem)}}
 
 /* Photo-and-copy carousels show two cards and half of the next. */
-:is(.home-slider .home-slides, .brief-values .brief-value-track) {
+.home-slider .home-slides {
   --story-card-gap: clamp(8px, 1.4vw, 22px);
   gap: var(--story-card-gap);
   align-items: flex-start;
   min-width: 0;
   overscroll-behavior-inline: contain;
 }
-:is(.home-slider .home-slides, .brief-values .brief-value-track) > :is(.home-slide, .why-slide) {
+.home-slider .home-slides > :is(.home-slide, .why-slide) {
   flex: 0 0 calc((100% - 2 * var(--story-card-gap)) / 2.5);
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -700,7 +700,7 @@ body.home-refresh .vibe-track span{font-family:Manrope,Arial,sans-serif;font-wei
   gap: 0;
   padding: clamp(4px, .7vw, 10px);
 }
-:is(.home-slider .home-slides, .brief-values .brief-value-track) > :is(.home-slide, .why-slide) > figure {
+.home-slider .home-slides > :is(.home-slide, .why-slide) > figure {
   position: relative;
   height: auto;
   min-height: 0;
@@ -710,7 +710,7 @@ body.home-refresh .vibe-track span{font-family:Manrope,Arial,sans-serif;font-wei
   overflow: hidden;
   border-radius: 10px;
 }
-:is(.home-slider .home-slides, .brief-values .brief-value-track) > :is(.home-slide, .why-slide) > figure img {
+.home-slider .home-slides > :is(.home-slide, .why-slide) > figure img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -718,26 +718,26 @@ body.home-refresh .vibe-track span{font-family:Manrope,Arial,sans-serif;font-wei
   min-height: 0;
   object-fit: cover;
 }
-:is(.home-slider .home-slides, .brief-values .brief-value-track) > :is(.home-slide, .why-slide) > div {
+.home-slider .home-slides > :is(.home-slide, .why-slide) > div {
   align-self: start;
   padding: clamp(6px, 1.3vw, 18px);
 }
-body :is(.home-slider .home-slides, .brief-values .brief-value-track) > :is(.home-slide, .why-slide) h3 {
+body .home-slider .home-slides > :is(.home-slide, .why-slide) h3 {
   max-width: none;
   margin-bottom: .45em;
   font-size: clamp(.875rem, 1.8vw, 1.9rem);
   line-height: 1.2;
   overflow-wrap: anywhere;
 }
-:is(.home-slider .home-slides, .brief-values .brief-value-track) > :is(.home-slide, .why-slide) p:not(.kicker) {
+.home-slider .home-slides > :is(.home-slide, .why-slide) p:not(.kicker) {
   line-height: 1.55;
   overflow-wrap: anywhere;
 }
 @media (max-width: 600px) {
-  :is(.home-slider .home-slides, .brief-values .brief-value-track) > :is(.home-slide, .why-slide) {
+  .home-slider .home-slides > :is(.home-slide, .why-slide) {
     border-radius: 12px;
   }
-  :is(.home-slider .home-slides, .brief-values .brief-value-track) > :is(.home-slide, .why-slide) p {
+  .home-slider .home-slides > :is(.home-slide, .why-slide) p {
     font-size: .8125rem;
   }
   .home-slider .home-slide .pill {

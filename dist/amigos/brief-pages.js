@@ -28,13 +28,68 @@
     gallery.querySelectorAll('button').forEach(button => button.addEventListener('click', () => track.scrollBy({left: track.clientWidth * .8 * (button.hasAttribute('data-gallery-prev') ? -1 : 1), behavior: reduce.matches ? 'auto' : 'smooth'})));
   });
 })();
-// Only fetch a reel close to view; never download an entire strip during first paint.
+// Keep one visible reel playing and fetch media only when it is close to view.
 (() => {
- const videos=[...document.querySelectorAll('[data-reel-src]')];
- const observer=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{
-  if(isIntersecting&&!target.src){target.src=target.dataset.reelSrc;target.preload='metadata';}
-  if(!isIntersecting) target.pause();
- }),{rootMargin:'100px',threshold:0});
- videos.forEach(v=>{observer.observe(v);v.addEventListener('play',()=>videos.forEach(other=>{if(other!==v)other.pause();}));});
- document.addEventListener('visibilitychange',()=>{if(document.hidden)videos.forEach(v=>v.pause());});
+  const reels = [...document.querySelectorAll('[data-reel-src]')];
+  if (!reels.length || !('IntersectionObserver' in window)) return;
+
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const connection = navigator.connection;
+  const ratios = new Map();
+  let selected = null;
+  let playing = null;
+
+  const load = video => {
+    if (!video.hasAttribute('src')) video.src = video.dataset.reelSrc;
+  };
+  const update = () => {
+    const canAutoplay = !document.hidden && !reduced.matches && !connection?.saveData;
+    if (playing && (document.hidden || (ratios.get(playing) ?? 0) === 0)) playing.pause();
+
+    const next = canAutoplay ? reels.reduce((best, video) => {
+      const ratio = ratios.get(video) ?? 0;
+      return ratio >= .6 && (!best || ratio > ratios.get(best)) ? video : best;
+    }, null) : null;
+
+    if (!canAutoplay && selected === playing) playing?.pause();
+    if (next === selected) return;
+    if (selected === playing) selected?.pause();
+    selected = next;
+    if (!next || (playing && !playing.paused)) return;
+
+    load(next);
+    next.muted = true;
+    next.play().catch(() => {
+      // Autoplay may be blocked by the browser; native controls remain available.
+    });
+  };
+
+  const nearby = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) load(entry.target);
+    });
+  }, {rootMargin:'100px'});
+  const inView = new IntersectionObserver(entries => {
+    entries.forEach(entry => ratios.set(entry.target, entry.intersectionRatio));
+    update();
+  }, {threshold:[0, .6, .75, .9, 1]});
+
+  reels.forEach(video => {
+    nearby.observe(video);
+    inView.observe(video);
+    video.addEventListener('play', () => {
+      if (document.hidden || (ratios.get(video) ?? 0) === 0) {
+        video.pause();
+        return;
+      }
+      if (playing !== video) playing?.pause();
+      playing = video;
+    });
+    video.addEventListener('pause', () => {
+      if (playing === video) playing = null;
+    });
+  });
+  document.addEventListener('visibilitychange', update);
+  reduced.addEventListener('change', update);
+  connection?.addEventListener('change', update);
 })();
