@@ -118,3 +118,79 @@ main section > :where(.section-heading, header):where(:has(> h2):has(+ *)) {
     flex-basis: 84%;
   }
 }
+
+/* MailerLite delivers subscriptions; the footer owns the visual layout. */
+.newsletter-subscribe {
+  margin-top: 16px;
+}
+.newsletter-subscribe .newsletter-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px 10px;
+}
+.newsletter-fields > label {
+  grid-column: 1 / -1;
+  font: 700 13px/1.35 Manrope, sans-serif;
+}
+.newsletter-fields input[type="email"] {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px 16px;
+  border: 1px solid #a09d94;
+  border-radius: 999px;
+  background: #171717;
+  color: #fff;
+  font: 400 16px/1.35 Manrope, sans-serif;
+}
+.newsletter-fields input[type="email"]::placeholder { color: #bfbab1; }
+.newsletter-fields button {
+  min-height: 48px;
+  padding: 10px 18px;
+  border: 1px solid #fff3cc;
+  border-radius: 999px;
+  background: #fff3cc;
+  color: #080808;
+  font: 800 14px/1.35 Manrope, sans-serif;
+  cursor: pointer;
+}
+.newsletter-fields button:hover { background: #fff; border-color: #fff; }
+.newsletter-subscribe :is(input, button, a):focus-visible {
+  outline: 2px solid #fff3cc;
+  outline-offset: 3px;
+}
+.newsletter-subscribe .newsletter-consent {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  min-height: 44px;
+  margin-top: 4px;
+  font: 600 13px/1.4 Manrope, sans-serif;
+}
+.newsletter-consent input {
+  flex: 0 0 17px;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: #fff3cc;
+}
+.home-footer .newsletter-privacy {
+  width: fit-content;
+  color: #e1ddd2;
+  font: 400 12px/1.4 Manrope, sans-serif;
+  text-decoration: underline;
+}
+.newsletter-subscribe :is(.ml-server-error,.ml-field-error-message) {
+  grid-column: 1 / -1;
+  color: #ffc2b7;
+  font-size: 13px;
+}
+.newsletter-subscribe .d-none,
+.newsletter-subscribe .ml-block-success { display: none; }
+.newsletter-subscribe .ml-block-success { margin-top: 12px; }
+@media (max-width: 380px) {
+  .newsletter-subscribe .newsletter-fields { grid-template-columns: 1fr; }
+  .newsletter-fields button { justify-self: start; }
+}
