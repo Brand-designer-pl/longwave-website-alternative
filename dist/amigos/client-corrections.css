@@ -269,3 +269,45 @@ body :is(.nav-shell, .mobile-menu-header) > .account-link:focus-visible > .accou
     width: 89px;
   }
 }
+
+/* Shared navigation and footer for the homepage and interior layouts. */
+body > .interior-head:has(.nav-shell) {
+  display: flow-root;
+  background: #000;
+  color: #fff;
+}
+body > .interior-head > .wrap .nav-shell > .wordmark img,
+body > .home-footer .footer-brand img {
+  filter: brightness(0) invert(1);
+}
+body > .interior-head .nav-toggle > summary,
+body > .interior-head .nav-shell > .account-link {
+  color: #fff;
+}
+body:has(main > [data-hero-youtube]:first-child, main > :first-child .hero-film) > .interior-head {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 20;
+  background: transparent;
+  padding: 0;
+}
+body > .interior-head:has(+ main > [data-hero-youtube]:first-child, + main > :first-child .hero-film) .nav-shell {
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+body > .footer.home-footer {
+  background: #000;
+  color: #fff;
+  padding: 0 0 30px;
+}
+body > .home-footer .home-footer-grid h3 { color: #84c7c4; }
+body > .home-footer .home-footer-grid nav a,
+body > .home-footer .footer-socials a { color: #fff; }
+body > .home-footer .footer-shore {
+  height: auto;
+  min-height: 45px;
+  background: #fff;
+  display: flex;
+  align-items: end;
+}
