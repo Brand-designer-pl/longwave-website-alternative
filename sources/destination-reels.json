@@ -4,49 +4,57 @@
       "src": "brief-reels/lazy-1.mp4",
       "poster": "brief-reels/lazy-1.webp",
       "label": "Fragment relacji LONGWAVE — lazy, 1",
-      "source": "łazy/copy_A440953A-0657-4BFA-9842-C583768BB45C.MOV"
+      "source": "łazy/copy_A440953A-0657-4BFA-9842-C583768BB45C.MOV",
+      "section": "opis"
     },
     {
       "src": "brief-reels/lazy-2.mp4",
       "poster": "brief-reels/lazy-2.webp",
       "label": "Fragment relacji LONGWAVE — lazy, 2",
-      "source": "łazy/copy_73E92622-3DC8-4C58-87AB-EFEC9A0AD043.MOV"
+      "source": "łazy/copy_73E92622-3DC8-4C58-87AB-EFEC9A0AD043.MOV",
+      "section": "atrakcje"
     },
     {
       "src": "brief-reels/lazy-3.mp4",
       "poster": "brief-reels/lazy-3.webp",
       "label": "Fragment relacji LONGWAVE — lazy, 3",
-      "source": "łazy/copy_2F2D6129-EEF4-4E89-861C-44C9B2B7FDC2.MOV"
+      "source": "łazy/copy_2F2D6129-EEF4-4E89-861C-44C9B2B7FDC2.MOV",
+      "section": "dzien"
     },
     {
       "src": "brief-reels/lazy-4.mp4",
       "poster": "brief-reels/lazy-4.webp",
       "label": "Fragment relacji LONGWAVE — lazy, 4",
-      "source": "łazy/copy_5C73E520-3FC9-481A-96A3-23AEF58276E5.MOV"
+      "source": "łazy/copy_5C73E520-3FC9-481A-96A3-23AEF58276E5.MOV",
+      "section": "dzien"
     },
     {
       "src": "brief-reels/lazy-5.mp4",
       "poster": "brief-reels/lazy-5.webp",
       "label": "Fragment relacji LONGWAVE — lazy, 5",
-      "source": "łazy/copy_2759B54A-DCA8-4E1C-B9BC-3E946A83F2D5.MOV"
+      "source": "łazy/copy_2759B54A-DCA8-4E1C-B9BC-3E946A83F2D5.MOV",
+      "section": "atrakcje"
     },
     {
       "src": "brief-reels/lazy-6.mp4",
       "poster": "brief-reels/lazy-6.webp",
       "label": "Fragment relacji LONGWAVE — lazy, 6",
-      "source": "łazy/copy_16DBF4E9-7E9A-4F96-9131-62C527B4C770.MOV"
+      "source": "łazy/copy_16DBF4E9-7E9A-4F96-9131-62C527B4C770.MOV",
+      "section": "atrakcje"
     },
     {
       "src": "brief-reels/lazy-7.mp4",
       "poster": "brief-reels/lazy-7.webp",
       "label": "Fragment relacji LONGWAVE — lazy, 7",
-      "source": "łazy/copy_2BE1A9EE-F7EE-449E-B194-6E67B2EB79BD.MOV"
+      "source": "łazy/copy_2BE1A9EE-F7EE-449E-B194-6E67B2EB79BD.MOV",
+      "section": "kadra"
     },
     {
       "src": "brief-reels/lazy-8.mp4",
       "poster": "brief-reels/lazy-8.webp",
       "label": "Fragment relacji LONGWAVE — lazy, 8",
-      "source": "łazy/copy_12326FC5-3A5C-4DC5-BE23-D5A746FF2736.MOV"
+      "source": "łazy/copy_12326FC5-3A5C-4DC5-BE23-D5A746FF2736.MOV",
+      "section": "zakwaterowanie"
     }
   ],
   "jastarnia": [
@@ -54,49 +62,57 @@
       "src": "brief-reels/jastarnia-1.mp4",
       "poster": "brief-reels/jastarnia-1.webp",
       "label": "Fragment relacji LONGWAVE — jastarnia, 1",
-      "source": "jastarnia/copy_B29CD6F7-308D-4C79-A62E-92D4E0F8F333.MOV"
+      "source": "jastarnia/copy_B29CD6F7-308D-4C79-A62E-92D4E0F8F333.MOV",
+      "section": "opis"
     },
     {
       "src": "brief-reels/jastarnia-2.mp4",
       "poster": "brief-reels/jastarnia-2.webp",
       "label": "Fragment relacji LONGWAVE — jastarnia, 2",
-      "source": "jastarnia/copy_B707BFF2-8449-4AB5-952B-063D404AA6C3.MOV"
+      "source": "jastarnia/copy_B707BFF2-8449-4AB5-952B-063D404AA6C3.MOV",
+      "section": "atrakcje"
     },
     {
       "src": "brief-reels/jastarnia-3.mp4",
       "poster": "brief-reels/jastarnia-3.webp",
       "label": "Fragment relacji LONGWAVE — jastarnia, 3",
-      "source": "jastarnia/copy_6F526298-DE16-48D6-8892-BD83BE9E740D.MOV"
+      "source": "jastarnia/copy_6F526298-DE16-48D6-8892-BD83BE9E740D.MOV",
+      "section": "zakwaterowanie"
     },
     {
       "src": "brief-reels/jastarnia-4.mp4",
       "poster": "brief-reels/jastarnia-4.webp",
       "label": "Fragment relacji LONGWAVE — jastarnia, 4",
-      "source": "jastarnia/copy_70EEECD7-83FC-4FC6-A496-3CFD9CF67B10.MOV"
+      "source": "jastarnia/copy_70EEECD7-83FC-4FC6-A496-3CFD9CF67B10.MOV",
+      "section": "opis"
     },
     {
       "src": "brief-reels/jastarnia-5.mp4",
       "poster": "brief-reels/jastarnia-5.webp",
       "label": "Fragment relacji LONGWAVE — jastarnia, 5",
-      "source": "jastarnia/copy_4276831B-6703-4003-9FD4-58B7738D289B.MOV"
+      "source": "jastarnia/copy_4276831B-6703-4003-9FD4-58B7738D289B.MOV",
+      "section": "atrakcje"
     },
     {
       "src": "brief-reels/jastarnia-6.mp4",
       "poster": "brief-reels/jastarnia-6.webp",
       "label": "Fragment relacji LONGWAVE — jastarnia, 6",
-      "source": "jastarnia/copy_7DB22392-E283-443C-B17C-4CC5942E0077.MOV"
+      "source": "jastarnia/copy_7DB22392-E283-443C-B17C-4CC5942E0077.MOV",
+      "section": "dzien"
     },
     {
       "src": "brief-reels/jastarnia-7.mp4",
       "poster": "brief-reels/jastarnia-7.webp",
       "label": "Fragment relacji LONGWAVE — jastarnia, 7",
-      "source": "jastarnia/copy_BB02D266-89EB-4B40-AF68-4253F80AE69D.MOV"
+      "source": "jastarnia/copy_BB02D266-89EB-4B40-AF68-4253F80AE69D.MOV",
+      "section": "zakwaterowanie"
     },
     {
       "src": "brief-reels/jastarnia-8.mp4",
       "poster": "brief-reels/jastarnia-8.webp",
       "label": "Fragment relacji LONGWAVE — jastarnia, 8",
-      "source": "jastarnia/copy_9FBF6B68-993A-48DD-95FB-CF8751D4C1BF.MOV"
+      "source": "jastarnia/copy_9FBF6B68-993A-48DD-95FB-CF8751D4C1BF.MOV",
+      "section": "kadra"
     }
   ],
   "dabki": [
@@ -104,49 +120,57 @@
       "src": "brief-reels/dabki-1.mp4",
       "poster": "brief-reels/dabki-1.webp",
       "label": "Fragment relacji LONGWAVE — dabki, 1",
-      "source": "dabki/copy_69CE1F34-2068-4202-8B16-4FE1349FE2EF.MOV"
+      "source": "dabki/copy_69CE1F34-2068-4202-8B16-4FE1349FE2EF.MOV",
+      "section": "atrakcje"
     },
     {
       "src": "brief-reels/dabki-2.mp4",
       "poster": "brief-reels/dabki-2.webp",
       "label": "Fragment relacji LONGWAVE — dabki, 2",
-      "source": "dabki/copy_0E157517-B5E5-42A5-BCD1-29BC9048D5EA.MOV"
+      "source": "dabki/copy_0E157517-B5E5-42A5-BCD1-29BC9048D5EA.MOV",
+      "section": "atrakcje"
     },
     {
       "src": "brief-reels/dabki-3.mp4",
       "poster": "brief-reels/dabki-3.webp",
       "label": "Fragment relacji LONGWAVE — dabki, 3",
-      "source": "dabki/copy_EFAB4F84-F6A2-429A-A37D-BC5EA018B485.MOV"
+      "source": "dabki/copy_EFAB4F84-F6A2-429A-A37D-BC5EA018B485.MOV",
+      "section": "dzien"
     },
     {
       "src": "brief-reels/dabki-4.mp4",
       "poster": "brief-reels/dabki-4.webp",
       "label": "Fragment relacji LONGWAVE — dabki, 4",
-      "source": "dabki/copy_776695B3-875D-4405-BB2F-2D65344F6817.MOV"
+      "source": "dabki/copy_776695B3-875D-4405-BB2F-2D65344F6817.MOV",
+      "section": "atrakcje"
     },
     {
       "src": "brief-reels/dabki-5.mp4",
       "poster": "brief-reels/dabki-5.webp",
       "label": "Fragment relacji LONGWAVE — dabki, 5",
-      "source": "dabki/copy_53C8A0F0-025A-45D2-9A46-9101541D6EC7.MOV"
+      "source": "dabki/copy_53C8A0F0-025A-45D2-9A46-9101541D6EC7.MOV",
+      "section": "opis"
     },
     {
       "src": "brief-reels/dabki-6.mp4",
       "poster": "brief-reels/dabki-6.webp",
       "label": "Fragment relacji LONGWAVE — dabki, 6",
-      "source": "dabki/copy_81C8A7D6-1A27-4413-863C-044C42C3606E.MOV"
+      "source": "dabki/copy_81C8A7D6-1A27-4413-863C-044C42C3606E.MOV",
+      "section": "wyzywienie"
     },
     {
       "src": "brief-reels/dabki-7.mp4",
       "poster": "brief-reels/dabki-7.webp",
       "label": "Fragment relacji LONGWAVE — dabki, 7",
-      "source": "dabki/copy_AE0238B1-797A-44A0-A8EB-010635B8563F.MOV"
+      "source": "dabki/copy_AE0238B1-797A-44A0-A8EB-010635B8563F.MOV",
+      "section": "dzien"
     },
     {
       "src": "brief-reels/dabki-8.mp4",
       "poster": "brief-reels/dabki-8.webp",
       "label": "Fragment relacji LONGWAVE — dabki, 8",
-      "source": "dabki/copy_C8A31D51-0943-4D38-817C-E14DA3FA9AEB.MOV"
+      "source": "dabki/copy_C8A31D51-0943-4D38-817C-E14DA3FA9AEB.MOV",
+      "section": "atrakcje"
     }
   ],
   "rodos": [
@@ -154,56 +178,65 @@
       "src": "brief-reels/rodos-1.mp4",
       "poster": "brief-reels/rodos-1.webp",
       "label": "Fragment relacji LONGWAVE — rodos, 1",
-      "source": "rodos/copy_DFC0F099-6AA3-4E8A-863F-D54C07CF738C.MOV"
+      "source": "rodos/copy_DFC0F099-6AA3-4E8A-863F-D54C07CF738C.MOV",
+      "section": "surf-baza"
     },
     {
       "src": "brief-reels/rodos-2.mp4",
       "poster": "brief-reels/rodos-2.webp",
       "label": "Fragment relacji LONGWAVE — rodos, 2",
-      "source": "rodos/copy_534A594F-07B1-49A4-8643-17BF3415FA55.MOV"
+      "source": "rodos/copy_534A594F-07B1-49A4-8643-17BF3415FA55.MOV",
+      "section": "opis"
     },
     {
       "src": "brief-reels/rodos-3.mp4",
       "poster": "brief-reels/rodos-3.webp",
       "label": "Fragment relacji LONGWAVE — rodos, 3",
-      "source": "rodos/copy_0C664E16-A21E-465C-BA23-8FF2C2787E26.MOV"
+      "source": "rodos/copy_0C664E16-A21E-465C-BA23-8FF2C2787E26.MOV",
+      "section": "opis"
     },
     {
       "src": "brief-reels/rodos-4.mp4",
       "poster": "brief-reels/rodos-4.webp",
       "label": "Fragment relacji LONGWAVE — rodos, 4",
-      "source": "rodos/copy_42275278-5647-40F9-94E7-33DAE54F17B5.MOV"
+      "source": "rodos/copy_42275278-5647-40F9-94E7-33DAE54F17B5.MOV",
+      "section": "opis"
     },
     {
       "src": "brief-reels/rodos-5.mp4",
       "poster": "brief-reels/rodos-5.webp",
       "label": "Fragment relacji LONGWAVE — rodos, 5",
-      "source": "rodos/copy_620DE0AF-C73D-42DB-A2B5-E3AB809AE04D.MOV"
+      "source": "rodos/copy_620DE0AF-C73D-42DB-A2B5-E3AB809AE04D.MOV",
+      "section": "surf-baza"
     },
     {
       "src": "brief-reels/rodos-6.mp4",
       "poster": "brief-reels/rodos-6.webp",
       "label": "Fragment relacji LONGWAVE — rodos, 6",
-      "source": "rodos/copy_980EB923-8590-4221-98F9-6206C4B0E6E1.MOV"
+      "source": "rodos/copy_980EB923-8590-4221-98F9-6206C4B0E6E1.MOV",
+      "section": "zakwaterowanie"
     },
     {
       "src": "brief-reels/rodos-7.mp4",
       "poster": "brief-reels/rodos-7.webp",
       "label": "Fragment relacji LONGWAVE — rodos, 7",
-      "source": "rodos/copy_06A83E8C-773B-46ED-95E3-0B13D69E0E27.MOV"
+      "source": "rodos/copy_06A83E8C-773B-46ED-95E3-0B13D69E0E27.MOV",
+      "section": "dlaczego-prasonisi"
     },
     {
       "src": "brief-reels/rodos-8.mp4",
       "poster": "brief-reels/rodos-8.webp",
       "label": "Fragment relacji LONGWAVE — rodos, 8",
-      "source": "rodos/copy_830BA9CC-1F91-4ED6-8E60-5C6DAA353044.MOV"
+      "source": "rodos/copy_830BA9CC-1F91-4ED6-8E60-5C6DAA353044.MOV",
+      "section": "surf-baza"
     }
   ],
   "festiwal": [
     {
       "src": "signed-43679/festiwal-mobile.mp4",
       "poster": "signed-43679/festiwal-poster.webp",
-      "label": "Festiwal LONGWAVE — fragment filmu"
+      "label": "Festiwal LONGWAVE — fragment filmu",
+      "section": "atrakcje"
     }
   ]
 }

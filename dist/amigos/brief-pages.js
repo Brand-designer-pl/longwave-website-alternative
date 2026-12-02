@@ -60,7 +60,7 @@
     load(next);
     next.muted = true;
     next.play().catch(() => {
-      // Autoplay may be blocked by the browser; native controls remain available.
+      // If autoplay is blocked, the poster remains visible.
     });
   };
 

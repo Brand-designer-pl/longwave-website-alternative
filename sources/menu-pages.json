@@ -4,6 +4,7 @@
   "pages": [
     {
       "route": "wyjazdy/lazy",
+      "heroYouTube": "YU2fqCBEFI8",
       "title": "Łazy",
       "kicker": "LONGWAVE CAMP 2027 | HOLIDAY GOLDEN RESORT | WIEK 7–15 LAT",
       "intro": [
@@ -374,11 +375,11 @@
       "distance": "Tuż przy samej plaży",
       "packing": true,
       "promo": true,
-      "destinationFaq": true,
-      "campHero": "lazy"
+      "destinationFaq": true
     },
     {
       "route": "wyjazdy/jastarnia",
+      "heroYouTube": "uUz8WTneoNU",
       "title": "Jastarnia",
       "kicker": "LONGWAVE CAMP 2027 | PÓŁWYSEP HELSKI | HOME SPOT | WIEK 7-15",
       "intro": [
@@ -844,11 +845,11 @@
       "distance": "Tuż przy zatoce",
       "packing": true,
       "promo": true,
-      "destinationFaq": true,
-      "campHero": "jastarnia"
+      "destinationFaq": true
     },
     {
       "route": "wyjazdy/dabki",
+      "heroYouTube": "1eDxM-sHTq4",
       "title": "Dąbki",
       "kicker": "LONGWAVE CAMP 2027 | DĄBKI | WIND4YOU | WIEK 7–15 LAT",
       "intro": [
@@ -1378,8 +1379,7 @@
       "distance": "Tuż przy jeziorze. 3 km od morza",
       "packing": true,
       "promo": true,
-      "destinationFaq": true,
-      "campHero": "dabki"
+      "destinationFaq": true
     },
     {
       "route": "wyjazdy/rodos",
