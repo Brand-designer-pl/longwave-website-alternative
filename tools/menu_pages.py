@@ -58,7 +58,7 @@ def copy(blocks):
 def button(route,label,target,extra=''):return f'<a class="pill" href="{E(href(route,target))}" {extra}>{E(label)}{ARROW}</a>'
 def gallery(route,keys,label='#longwavefamilyvibes',ident='galeria'):
  return f'<section class="brief-gallery" id="{ident}"><div class="wrap brief-gallery-head"><div><h2>{E(label)}</h2></div><div class="brief-gallery-controls" hidden><button type="button" data-gallery-prev aria-label="Poprzednie zdjęcia" aria-controls="{ident}-track">{ARROW}</button><button type="button" data-gallery-next aria-label="Następne zdjęcia" aria-controls="{ident}-track">{ARROW}</button></div></div><div class="brief-photo-track" id="{ident}-track" tabindex="0" role="region" aria-label="{E(label)}">'+''.join('<figure>'+image(route,k)+'</figure>' for k in keys)+'</div></section>'
-def section(route,s,i,media=''):
+def section(route,s,i):
  ident=s.get('id','sekcja-'+str(i));kind=s['kind'];content=copy(s['blocks'])
  heading=f'<h2>{E(s["title"])}</h2>'
  if not s["blocks"] and not s.get("image"):return f'<section class="brief-statement wrap" id="{ident}">{heading}</section>'
@@ -76,16 +76,19 @@ def section(route,s,i,media=''):
  photo_class=" brief-section-photo--portrait" if s.get("portraitPhoto") else ""
  pic=f'<figure class="brief-section-photo{photo_class}">{image(route,s["image"])}</figure>' if s.get('image') else ''
  if kind=='note':heading='<span class="brief-tape">OFFLINE IS THE NEW LUXURY</span>'+heading
- return f'<section class="brief-section brief-section--{kind}'+(' brief-reverse' if s.get('photoSide')=='left' or (i%2 and not s.get('photoSide')) else '')+f'" id="{ident}"><div class="wrap brief-section-grid'+(' brief-section-grid--text' if not pic else '')+f'"><div class="brief-copy">{heading}{content}</div>{pic}</div>{media}</section>'
+ return f'<section class="brief-section brief-section--{kind}'+(' brief-reverse' if s.get('photoSide')=='left' or (i%2 and not s.get('photoSide')) else '')+f'" id="{ident}"><div class="wrap brief-section-grid'+(' brief-section-grid--text' if not pic else '')+f'"><div class="brief-copy">{heading}{content}</div>{pic}</div></section>'
 def contact(route):
  return '<section class="brief-contact" id="kontakt-strony"><div class="wrap"><h2>Masz pytanie?</h2><div class="brief-actions">'+button(route,'+48 882 334 889','tel:+48882334889')+button(route,'info@longwaveboards.com','mailto:info@longwaveboards.com')+'</div></div></section>'
 def values_markup(route,values):
  cards=''.join(values).replace('src="../assets/','src="'+prefix(route)+'../assets/').replace('srcset="../assets/','srcset="'+prefix(route)+'../assets/').replace(', ../assets/',', '+prefix(route)+'../assets/')
  return '<section class="brief-values wrap" id="wartosci"><p class="kicker">Nasze wartości</p><h2>Dlaczego LONGWAVE?</h2><div class="brief-value-track" tabindex="0" role="region" aria-label="Osiem wartości LONGWAVE">'+cards+'</div></section>'
-def reels_markup(route,items,heading):
+def reels_markup(route,items,key,sections):
  if not items:return ''
+ title={'lazy':'Łazy Vibes','jastarnia':'Jastarnia Vibes','dabki':'Dąbki Vibes','rodos':'Prasonisi Vibes','festiwal':'Festiwal Longwave Vibes'}[key]
  base=prefix(route)+'../assets/'
- return '<div class="wrap brief-content-reels"><div class="brief-reel-track" tabindex="0" role="region" aria-label="'+E('Filmy: '+heading)+'">'+''.join('<video muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(heading+' · nagranie '+str(i))+'"></video>' for i,x in enumerate(items,1))+'</div></div>'
+ clips=''.join('<video muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(sections.get(x.get('section'),title)+' · nagranie '+str(i))+'"></video>' for i,x in enumerate(items,1))
+ track='<div class="brief-reel-track" tabindex="0" role="region" aria-labelledby="vibes-heading">'+clips+'</div>' if len(items)>1 else '<div class="brief-reel-track">'+clips+'</div>'
+ return '<section class="brief-reels wrap" id="vibes"><h2 id="vibes-heading">'+E(title)+'</h2>'+track+'</section>'
 def packing_markup(route):
  items=['Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','Legitymacja szkolna','Kieszonkowe — około 100 zł','Mały plecak','Krem z filtrem UV','Strój kąpielowy na przebranie','Kurtka przeciwdeszczowa','Dwa ręczniki: pod prysznic i na plażę','Dres i wygodne ubrania do aktywności']
  return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'packing.webp','blocks':[{'type':'li','text':x} for x in items]},0)
@@ -155,12 +158,14 @@ def build():
   if p['features']:body+='<section class="wrap brief-features" aria-label="Co nas wyróżnia">'+''.join(f'<article>{feature_icon(f["title"],i)}<h2>{E(f["title"])}</h2><p>{E(f["text"])}</p></article>' for i,f in enumerate(p['features']))+'</section>'
   if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
   values_after=p.get('valuesAfter')
-  clips=reels.get(p.get('reelsKey'),[])
+  reel_key=p.get('reelsKey')
+  clips=reels.get(reel_key,[])
+  section_titles={s.get('id'):s['title'] for s in p['sections']}
   for i,s in enumerate(p['sections']):
    if p.get('sailingLayout') and s.get('id')=='ceny':
     body+=booking_markup(r,p,terms,phone);continue
-   media=reels_markup(r,[clip for clip in clips if clip['section']==s.get('id')],s['title'])
-   body+=section(r,s,i,media)
+   body+=section(r,s,i)
+   if s.get('id')=='atrakcje' and clips:body+=reels_markup(r,clips,reel_key,section_titles)
    if values_after and s.get('id')==values_after:body+=values_markup(r,values)
    if p.get('packing') and s.get('id')==p.get('reelsAfter'):body+=packing_markup(r)
    if (s.get('id')==p.get('galleryAfter') if p.get('galleryAfter') else i==1) and p.get('gallery'):body+=gallery(r,p['gallery'],p.get('galleryLabel','#longwavefamilyvibes'))
