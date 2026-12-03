@@ -130,3 +130,20 @@ body .brief-value-track > .why-slide h3 {
   pointer-events: none;
 }
 .brief-hero > .location-screen.is-playing > iframe { opacity: 1; }
+
+/* Center constrained copy and incomplete feature rows in centered sections. */
+.brief-intro > p {
+  margin-inline: auto;
+}
+@media (min-width: 701px) {
+  .brief-features:has(> article:nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .brief-features > article:last-child:nth-child(odd):not(:first-child) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 16px) / 2);
+  }
+}
