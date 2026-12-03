@@ -147,3 +147,18 @@ body .brief-value-track > .why-slide h3 {
     width: calc((100% - 16px) / 2);
   }
 }
+
+/* Keep the right-hand photo below the jump bar until the text section ends. */
+@media (min-width: 701px) {
+  .brief-section:not(.brief-reverse) > .brief-section-grid > .brief-section-photo {
+    align-self: start;
+    position: sticky;
+    top: 76px;
+  }
+  .brief-section:not(.brief-reverse) > .brief-section-grid > .brief-section-photo img {
+    display: block;
+    height: auto;
+    min-height: 0;
+    max-height: min(800px, calc(100svh - 100px));
+  }
+}
