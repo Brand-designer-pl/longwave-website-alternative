@@ -29,27 +29,46 @@ def render(terms, today=None):
     )
     locations = {key: label for key, (label, _) in DESTINATIONS.items()}
     categories = CATEGORY_LABELS.copy()
-    rows = []
+    offers = {}
     for term in terms:
-        place = term['place'].strip()
+        offers.setdefault(term['offerId'], []).append(term)
+
+    cards = []
+    for offer_terms in offers.values():
+        offer = offer_terms[0]
+        place = offer['place'].strip()
         place_key = place.casefold()
-        location = term.get('location') or ('chorwacja' if place_key in {'chorwacja', 'croatia'} else 'place:' + place_key)
+        location = offer.get('location') or ('chorwacja' if place_key in {'chorwacja', 'croatia'} else 'place:' + place_key)
         locations.setdefault(location, place)
-        category_name = term['category'].strip()
+        category_name = offer['category'].strip()
         category_keys = {
             label.casefold(): categories.setdefault(label.casefold(), label)
-            for raw in term.get('categories') or [category_name]
+            for raw in offer.get('categories') or [category_name]
             if (label := raw.strip())
         }
         category = CATEGORY_LABELS.get(category_name.casefold(), category_name)
         category_names = ', '.join(category_keys.values())
-        rows.append(
-            f'<li data-trip-place="{escape(location)}" data-trip-start="{escape(term["start"])}" '
-            f'data-trip-end="{escape(term["end"])}" data-trip-locality="{escape(locations[location])}" '
-            f'data-trip-category="{escape(category)}" data-trip-categories="{escape(json.dumps(list(category_keys), ensure_ascii=False))}"><a class="trip-picker-term" href="{link(term)}">'
-            f'<span><strong>{escape(term["title"])}</strong><small>{escape(place)} · {escape(category_names)}</small></span>'
-            f'<span class="trip-picker-date">{escape(term["dates"])}</span>'
-            f'<span class="trip-picker-action">Zobacz w aplikacji{ARROW}</span></a></li>'
+        description = offer.get('description')
+        summary = f'<p>{escape(description)}</p>' if description else ''
+        dates = ''.join(
+            f'<li data-trip-start="{escape(term["start"])}" data-trip-end="{escape(term["end"])}">'
+            f'<a class="trip-picker-term" href="{link(term)}">'
+            f'<strong>{escape(term["dates"])}</strong><span>Przejdź do terminu{ARROW}</span></a></li>'
+            for term in offer_terms
+        )
+        cards.append(
+            f'<li class="trip-picker-card" data-trip-place="{escape(location)}" '
+            f'data-trip-locality="{escape(locations[location])}" data-trip-category="{escape(category)}" '
+            f'data-trip-categories="{escape(json.dumps(list(category_keys), ensure_ascii=False))}">'
+            '<details><summary class="trip-picker-card-summary">'
+            f'<img src="../../{escape(offer["image"])}" width="720" height="450" alt="" loading="lazy" decoding="async">'
+            '<span class="trip-picker-card-copy">'
+            f'<small>{escape(category_names)}</small><strong>{escape(offer["title"])}</strong>'
+            f'<span>{escape(place)}</span><span data-card-date>{escape(offer["dates"])}</span>'
+            f'<span class="trip-picker-card-action">Zobacz terminy {ARROW}</span>'
+            '</span></summary>'
+            f'<div class="trip-picker-card-details">{summary}<h3>Terminy</h3>'
+            f'<ul class="trip-picker-dates">{dates}</ul></div></details></li>'
         )
 
     options = ''.join(
@@ -75,7 +94,7 @@ def render(terms, today=None):
         '</select></label>'
         '<button type="reset">Wyczyść</button></form>'
         '<p class="trip-picker-status" data-trip-status role="status" hidden></p>'
-        '<p class="trip-picker-empty" data-trip-empty' + (' hidden' if rows else '') + '>'
+        '<p class="trip-picker-empty" data-trip-empty' + (' hidden' if cards else '') + '>'
         'Brak opublikowanych terminów w tym wyborze.</p>'
-        '<ul class="trip-picker-terms" aria-label="Terminy wyjazdów">' + ''.join(rows) + '</ul>'
+        '<ul class="trip-picker-grid" aria-label="Oferty wyjazdów">' + ''.join(cards) + '</ul>'
     )

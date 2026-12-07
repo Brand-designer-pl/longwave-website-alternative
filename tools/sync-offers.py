@@ -1,6 +1,7 @@
 """Refresh public offers plus owner-approved draft snapshots for destination pages."""
 import json, re, html, urllib.request, unicodedata
 from pathlib import Path
+from textwrap import shorten
 from urllib.parse import quote, urlencode
 from datetime import datetime, timezone
 ROOT = Path(__file__).resolve().parents[1] / 'dist'
@@ -33,11 +34,15 @@ def normalize(offers, draft=False, today=None):
             except ValueError:
                 categories = None
         categories = [category for category in categories if isinstance(category, str) and category.strip()] if isinstance(categories, list) else []
+        description_lines = (o.get('description') or '').splitlines() if not draft else []
+        while description_lines and ('|' in description_lines[0] or not description_lines[0].strip()):
+            description_lines.pop(0)
+        description = shorten(' '.join(description_lines), width=300, placeholder='…')
         for term in o.get('terms',[]):
             if term['end_date'] < today: continue
             start=datetime.fromisoformat(term['start_date']); end=datetime.fromisoformat(term['end_date'])
             result.append(dict(offerId=o['id'],termId=term['id'],location=location(o['place']) or location(o['title']),draft=draft,
-                title=o['title'],place=o['place'],category=o['category'],categories=categories or [o['category']],image='assets/offers/'+slug+'.webp',
+                title=o['title'],place=o['place'],category=o['category'],categories=categories or [o['category']],description=description,image='assets/offers/'+slug+'.webp',
                 start=term['start_date'],end=term['end_date'],dates=f'{start:%d.%m} – {end:%d.%m.%Y}',
                 age='Każdy wiek' if o.get('age_unrestricted') else f"{o['age_min']}–{o['age_max']} lat",
                 priceLabel=('od ' if variants else '')+f'{price/100:g} zł',

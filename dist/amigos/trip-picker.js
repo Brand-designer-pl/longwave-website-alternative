@@ -1,49 +1,52 @@
 const filters = document.querySelector('[data-trip-filters]');
 if (filters) {
-  const place = filters.elements.namedItem('place');
-  const category = filters.elements.namedItem('category');
-  const from = filters.elements.namedItem('from');
-  const to = filters.elements.namedItem('to');
-  const sort = filters.elements.namedItem('sort');
-  const terms = [...document.querySelectorAll('[data-trip-place]')];
-  const list = document.querySelector('.trip-picker-terms');
-  const categoriesByTerm = new Map(terms.map(term => [term, JSON.parse(term.dataset.tripCategories)]));
-  const collator = new Intl.Collator('pl', {sensitivity: 'base'});
-  const sortFields = {place: 'tripLocality', category: 'tripCategory'};
-  let order = 'date';
-
-  function reorderTrips() {
-    if (sort.value === order) return;
-    order = sort.value;
-    const field = sortFields[order];
-    const sorted = terms.slice();
-    if (field) {
-      sorted.sort((a, b) => collator.compare(a.dataset[field], b.dataset[field]) ||
-        a.dataset.tripStart.localeCompare(b.dataset.tripStart));
-    }
-    list.append(...sorted);
-  }
-
+  const {place, category, from, to, sort} = filters.elements;
+  const grid = document.querySelector('.trip-picker-grid');
+  const offers = [...grid.children].map(card => ({
+    card,
+    categories: JSON.parse(card.dataset.tripCategories),
+    dates: [...card.querySelectorAll('[data-trip-start]')],
+    nextDate: card.querySelector('[data-card-date]'),
+  }));
   const status = document.querySelector('[data-trip-status]');
   const empty = document.querySelector('[data-trip-empty]');
+  const collator = new Intl.Collator('pl', {sensitivity: 'base'});
+  const sortFields = {place: 'tripLocality', category: 'tripCategory'};
 
   function updateTrips() {
-    reorderTrips();
     const invalid = from.value && to.value && from.value > to.value;
     to.setAttribute('aria-invalid', String(Boolean(invalid)));
-    let count = 0;
-    for (const term of terms) {
-      const match = !invalid &&
-        (!place.value || term.dataset.tripPlace === place.value) &&
-        (!category.value || categoriesByTerm.get(term).includes(category.value)) &&
-        (!from.value || term.dataset.tripEnd >= from.value) &&
-        (!to.value || term.dataset.tripStart <= to.value);
-      term.hidden = !match;
-      count += Number(Boolean(match));
+    const visible = [];
+    for (const offer of offers) {
+      const {card, categories, dates, nextDate} = offer;
+      const matchesOffer = !invalid &&
+        (!place.value || card.dataset.tripPlace === place.value) &&
+        (!category.value || categories.includes(category.value));
+      let firstDate = '';
+      for (const term of dates) {
+        const match = matchesOffer &&
+          (!from.value || term.dataset.tripEnd >= from.value) &&
+          (!to.value || term.dataset.tripStart <= to.value);
+        term.hidden = !match;
+        if (match && !firstDate) {
+          firstDate = term.dataset.tripStart;
+          nextDate.textContent = term.querySelector('strong').textContent;
+        }
+      }
+      card.hidden = !firstDate;
+      if (firstDate) visible.push({card, firstDate});
     }
-    empty.hidden = Boolean(invalid || count);
+    const field = sortFields[sort.value];
+    visible.sort((a, b) => (field ? collator.compare(a.card.dataset[field], b.card.dataset[field]) : 0) ||
+      a.firstDate.localeCompare(b.firstDate));
+    visible.forEach(({card}, index) => {
+      const current = grid.children[index];
+      if (current !== card) grid.insertBefore(card, current);
+    });
+
+    empty.hidden = Boolean(invalid || visible.length);
     status.textContent = invalid ? 'Data końcowa nie może być wcześniejsza od początkowej.' :
-      count ? 'Liczba terminów: ' + count : '';
+      visible.length ? 'Liczba wyjazdów: ' + visible.length : '';
   }
 
   filters.addEventListener('submit', event => event.preventDefault());
