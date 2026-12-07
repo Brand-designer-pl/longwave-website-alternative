@@ -11,6 +11,55 @@ EDITORIAL_VERSION='editorial-'+hashlib.sha256((SITE/'editorial.js').read_bytes()
 MENU_PHOTOS=json.loads((ROOT/'sources/menu-photos.json').read_text())
 ARROW='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20C8 18 13 11 20 4M9 4C13 5 17 4 20 4C19 8 20 12 19 15"/></svg>'
 MENU=[('Obozy dla dzieci i młodzieży',[('Wszystkie obozy','wyjazdy/obozy-dla-dzieci/'),('Kalendarz','#wyjazdy'),('Łazy','wyjazdy/lazy/'),('Jastarnia','wyjazdy/jastarnia/'),('Dąbki','wyjazdy/dabki/'),('Grecja','wyjazdy/rodos/')]),('Wyjazdy dla dorosłych i rodzin',[('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/'),('Grecja Rodos','wyjazdy/rodos/')]),('Dla grup i organizatorów',[('Oferta dla grup','eventy/dla-firm/'),('Zielone szkoły','eventy/zielone-szkoly/')]),('Noclegi Jastarnia',[('LONGWAVE Home Spot','noclegi/home-spot-jastarnia/'),('LONGWAVE Home Spot 2.0','noclegi/home-spot-2-0/')]),('Sklep i LONGWAVE Boards',[('Merch','https://sklep.longwaveboards.com/'),('Deski LONGWAVE','sklep-i-boards/boards/')]),('O LONGWAVE',[('Nasza historia','o-longwave/'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/'),('Community','o-longwave/club/'),('Program liderski','o-longwave/program-liderski/'),('Blog','blog/'),('Opinie','o-longwave/opinie/'),('FAQ','faq/'),('Kontakt','kontakt/')])]
+FEATURE_ICONS = {
+ 'house': 'M3 11l9-8 9 8v10H3Zm6 10v-8h6v8',
+ 'pin': 'M19 9c0 5-7 12-7 12S5 14 5 9a7 7 0 1 1 14 0ZM12 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z',
+ 'surf': 'M3 17c3 0 4-2 7-2s4 2 7 2 4-2 5-2M3 21c3 0 4-2 7-2s4 2 7 2 4-2 5-2M5 13c4-5 8-8 15-9-1 5-4 8-7 10',
+ 'school': 'm2 8 10-5 10 5-10 5ZM6 10v6c4 3 8 3 12 0v-6m4-2v8',
+ 'pools': 'M8 16V5a2 2 0 0 1 4 0m3 11V5a2 2 0 0 1 4 0M8 8h7m-7 4h7M2 19c2 2 4 2 6 0 2 2 4 2 6 0 2 2 4 2 8 0',
+ 'slide': 'M3 4h5c1 9 4 13 13 13v4C10 21 5 15 3 4Zm0 0v17m5-7v7',
+ 'star': 'm12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z',
+ 'badge': 'M4 5h16v13H4ZM8 9h8m-8 4h4m2 5 3 4 2-4',
+ 'water': 'M2 9c3-4 6 4 10 0s7 4 10 0M2 15c3-4 6 4 10 0s7 4 10 0M2 21c3-4 6 4 10 0s7 4 10 0',
+ 'sail': 'M12 2v15H3Zm3 3 6 12h-6M2 19h20l-3 3H5Z',
+ 'chat': 'M3 4h18v13H9l-5 4v-4H3Zm4 5h10M7 12h7',
+ 'people': 'M9 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM3 21v-3a6 6 0 0 1 12 0v3m2-17a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2',
+ 'progress': 'M3 20h18M5 16l5-5 4 3 6-9m-6 0h6v6',
+ 'whistle': 'M3 9h10l4-3h4v5l-4 1a7 7 0 1 1-14-3Zm5 4h1',
+ 'sun': 'M16 12a4 4 0 1 0-8 0 4 4 0 1 0 8 0ZM12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M20 4l-2 2M6 18l-2 2',
+ 'leaf': 'M5 19C0 10 8 4 21 3c0 12-5 18-14 16m-4 3L16 9',
+ 'music': 'M9 18V5l12-3v13M9 18a3 2 0 1 1-6 0 3 2 0 0 1 6 0Zm12-3a3 2 0 1 1-6 0 3 2 0 0 1 6 0Z',
+ 'moon': 'M21 15A9 9 0 0 1 9 3a9 9 0 1 0 12 12Z',
+ 'anchor': 'M12 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 0v13m-4-9h8M3 15v4l3-2m15-2v4l-3-2M3 17c4 6 14 6 18 0',
+ 'calendar': 'M3 5h18v16H3Zm0 5h18M8 3v4m8-4v4m-9 7h3m4 0h3m-10 4h3',
+ 'catamaran': 'M12 2v12H4Zm2 5 5 7h-5M2 17h8l-1 4H4Zm12 0h8l-2 4h-5Zm-4 1h4',
+ 'island': 'M3 20h18M4 17c4-2 6-5 10-5s5 3 6 5M13 12l1-6m0 0c-2-2-4-2-6 0m6 0c0-3 3-4 5-3m-5 3c3-1 5 0 6 2',
+ 'checklist': 'M5 4h14v17H5Zm3 5 1 1 2-2m3 1h2m-8 6 1 1 2-2m3 1h2',
+ 'compass': 'M12 2a10 10 0 1 0 0 20 10 10 0 1 0 0-20Zm4 6-2 6-6 2 2-6Z',
+ 'book': 'M12 6C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 2Zm0 0v15',
+ 'heart': 'M12 21 4 13C-2 7 6 1 12 7c6-6 14 0 8 6Z',
+ 'chair': 'M6 12V6h12v6M4 18v3m16-3v3M4 18h16v-6h-3v3H7v-3H4Z',
+ 'camera': 'M3 7h5l2-3h4l2 3h5v13H3Zm9 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
+ 'flash': 'm13 2-8 12h6l-1 8 9-12h-6Z',
+ 'equals': 'M5 9h14M5 15h14',
+ 'link': 'm10 13 4-4m-7 2-3 3a4 4 0 0 0 6 6l3-3m-2-10 3-3a4 4 0 0 1 6 6l-3 3',
+ 'briefcase': 'M3 7h18v14H3Zm5 0V3h8v4M3 12h18m-11 0v3h4v-3',
+ 'shield': 'm12 2 8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5Zm-4 9 3 3 5-6',
+ 'care': 'M3 15h4l3 3h4l6-5c2-1 3 1 2 2l-7 6H8l-5-3Zm9-2-4-4c-2-3 2-5 4-2 2-3 6-1 4 2Z',
+ 'route': 'M5 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm14 14a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9',
+}
+
+def feature_cards(features, route):
+ keys = [feature['icon'] for feature in features]
+ if len(keys) != len(set(keys)):
+  raise ValueError(f'Duplicate feature icons on {route}')
+ cards = ''.join(
+  f'<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{FEATURE_ICONS[feature["icon"]]}"/></svg>'
+  f'<h2>{E(feature["title"])}</h2><p>{E(feature["text"])}</p></article>'
+  for feature in features
+ )
+ return '<section class="wrap brief-features" aria-label="Co nas wyróżnia">'+cards+'</section>'
+
 ICONS=[ '<path d="M3 15c3-5 6 5 9 0s6 5 9 0M3 20c3-5 6 5 9 0s6 5 9 0M12 3v9m-5-5 5-4 5 4"/>', '<path d="m3 11 9-8 9 8v10H3Zm6 10v-8h6v8"/>', '<circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M20 4l-2 2M6 18l-2 2"/>', '<circle cx="9" cy="7" r="3"/><path d="M3 21v-4a6 6 0 0 1 12 0v4m2-17a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2"/>' ]
 def feature_icon(title,index):
  text=title.casefold()
@@ -180,7 +229,7 @@ def build():
    body+='</section>'
   else:
    body+='<section class="wrap brief-intro"'+(' id="opis"' if p.get('faq') else '')+'>'+copy(p['intro'])+'</section>'
-  if p['features']:body+='<section class="wrap brief-features" aria-label="Co nas wyróżnia">'+''.join(f'<article>{feature_icon(f["title"],i)}<h2>{E(f["title"])}</h2><p>{E(f["text"])}</p></article>' for i,f in enumerate(p['features']))+'</section>'
+  if p['features']:body+=feature_cards(p['features'],r)
   if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
   values_after=p.get('valuesAfter')
   reel_key=p.get('reelsKey')

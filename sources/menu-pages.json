@@ -29,19 +29,23 @@
       "features": [
         {
           "title": "4 baseny",
-          "text": ""
+          "text": "",
+          "icon": "pools"
         },
         {
           "title": "aquapark i zjeżdżalnie",
-          "text": ""
+          "text": "",
+          "icon": "slide"
         },
         {
           "title": "4 gwiazdkowy osrodek",
-          "text": ""
+          "text": "",
+          "icon": "star"
         },
         {
           "title": "LONGWAVE - jedyny organizator wypoczynku dla dzieci",
-          "text": ""
+          "text": "",
+          "icon": "badge"
         }
       ],
       "sections": [
@@ -408,19 +412,23 @@
       "features": [
         {
           "title": "BAZA NOCLEGOWA LONGWAVE HOME SPOT",
-          "text": "Nasze miejsce, nasza ekipa."
+          "text": "Nasze miejsce, nasza ekipa.",
+          "icon": "house"
         },
         {
           "title": "MEKKA SPORTÓW WODNYCH",
-          "text": "W samym sercu Półwyspu Helskiego."
+          "text": "W samym sercu Półwyspu Helskiego.",
+          "icon": "pin"
         },
         {
           "title": "SURFERSKI KLIMAT",
-          "text": "Ludzie, natura i dobra energia."
+          "text": "Ludzie, natura i dobra energia.",
+          "icon": "surf"
         },
         {
           "title": "SZKOŁA SPORTÓW WODNYCH",
-          "text": "Zaledwie 10 metrów od bazy."
+          "text": "Zaledwie 10 metrów od bazy.",
+          "icon": "school"
         }
       ],
       "sections": [
@@ -878,19 +886,23 @@
       "features": [
         {
           "title": "JEZIORO I MORZE",
-          "text": "Sportowa baza nad Jeziorem Bukowo, blisko Bałtyku."
+          "text": "Sportowa baza nad Jeziorem Bukowo, blisko Bałtyku.",
+          "icon": "water"
         },
         {
           "title": "WINDSURFING KAŻDEGO DNIA",
-          "text": "Codzienne szkolenia z instruktorami, dopasowane do umiejętności."
+          "text": "Codzienne szkolenia z instruktorami, dopasowane do umiejętności.",
+          "icon": "sail"
         },
         {
           "title": "HISZPAŃSKI NA LUZIE",
-          "text": "Nauka przez zabawę, muzykę i aktywności na świeżym powietrzu."
+          "text": "Nauka przez zabawę, muzykę i aktywności na świeżym powietrzu.",
+          "icon": "chat"
         },
         {
           "title": "KAMERALNA EKIPA LONGWAVE",
-          "text": "Nowe znajomości, wspólne przygody i świetna atmosfera."
+          "text": "Nowe znajomości, wspólne przygody i świetna atmosfera.",
+          "icon": "people"
         }
       ],
       "sections": [
@@ -1411,19 +1423,23 @@
       "features": [
         {
           "title": "LEGENDARNE PRASONISI",
-          "text": "Kultowy spot na Rodos, idealny do rozwijania umiejętności na wodzie."
+          "text": "Kultowy spot na Rodos, idealny do rozwijania umiejętności na wodzie.",
+          "icon": "pin"
         },
         {
           "title": "PROGRES NA WODZIE",
-          "text": "Intensywne treningi windsurfingu i wing foila, dopasowane do poziomu."
+          "text": "Intensywne treningi windsurfingu i wing foila, dopasowane do poziomu.",
+          "icon": "progress"
         },
         {
           "title": "POLSCY INSTRUKTORZY WIND4FUN",
-          "text": "Profesjonalne szkolenia, małe grupy i świetna atmosfera."
+          "text": "Profesjonalne szkolenia, małe grupy i świetna atmosfera.",
+          "icon": "whistle"
         },
         {
           "title": "GRECKI ISLAND VIBE",
-          "text": "Słońce, lokalne jedzenie, baseny i wspólne wieczory z ekipą."
+          "text": "Słońce, lokalne jedzenie, baseny i wspólne wieczory z ekipą.",
+          "icon": "sun"
         }
       ],
       "sections": [
@@ -1993,19 +2009,23 @@
       "features": [
         {
           "title": "LEGENDARNE PRASONISI",
-          "text": "Jeden z najbardziej znanych spotów windsurfingowych na świecie."
+          "text": "Jeden z najbardziej znanych spotów windsurfingowych na świecie.",
+          "icon": "pin"
         },
         {
           "title": "PROGRES NA WODZIE",
-          "text": "Treningi dopasowane do umiejętności, w kameralnych grupach."
+          "text": "Treningi dopasowane do umiejętności, w kameralnych grupach.",
+          "icon": "progress"
         },
         {
           "title": "DLA DOROSŁYCH I RODZIN",
-          "text": "Aktywne wakacje, wspólny czas i swoboda w swoim tempie."
+          "text": "Aktywne wakacje, wspólny czas i swoboda w swoim tempie.",
+          "icon": "people"
         },
         {
           "title": "GRECKI ISLAND VIBE",
-          "text": "Słońce, baseny, lokalna kuchnia i ekstra atmosfera."
+          "text": "Słońce, baseny, lokalna kuchnia i ekstra atmosfera.",
+          "icon": "sun"
         }
       ],
       "sections": [
@@ -2542,15 +2562,18 @@
       "features": [
         {
           "title": "ŁĄCZYMY POKOLENIA",
-          "text": "Dzieci, rodzice, dziadkowie, przyjaciele. Tutaj wiek nie ma znaczenia!"
+          "text": "Dzieci, rodzice, dziadkowie, przyjaciele. Tutaj wiek nie ma znaczenia!",
+          "icon": "people"
         },
         {
           "title": "SPORT, NATURA I BALANS",
-          "text": "Wodne aktywności, joga, warsztaty i czas na relaks."
+          "text": "Wodne aktywności, joga, warsztaty i czas na relaks.",
+          "icon": "leaf"
         },
         {
           "title": "MUZYKA I WSPÓLNE WIECZORY",
-          "text": "Koncert na żywo, ogniska i niepowtarzalna atmosfera."
+          "text": "Koncert na żywo, ogniska i niepowtarzalna atmosfera.",
+          "icon": "music"
         }
       ],
       "sections": [
@@ -3116,19 +3139,23 @@
       "features": [
         {
           "title": "7 NOCY POD ŻAGLAMI",
-          "text": "Tydzień żeglowania po chorwackim Adriatyku."
+          "text": "Tydzień żeglowania po chorwackim Adriatyku.",
+          "icon": "moon"
         },
         {
           "title": "JACHT ŻAGLOWY",
-          "text": "Kabiny do spania, wspólna przestrzeń i pokład na Adriatyku."
+          "text": "Kabiny do spania, wspólna przestrzeń i pokład na Adriatyku.",
+          "icon": "sail"
         },
         {
           "title": "WYSPY I KLIMATYCZNE PORTY",
-          "text": "Turkusowe zatoki, malownicze miejscowości i piękne krajobrazy."
+          "text": "Turkusowe zatoki, malownicze miejscowości i piękne krajobrazy.",
+          "icon": "anchor"
         },
         {
           "title": "EKIPA LONGWAVE",
-          "text": "Kameralna atmosfera, wspólna przygoda i dużo swobody."
+          "text": "Kameralna atmosfera, wspólna przygoda i dużo swobody.",
+          "icon": "people"
         }
       ],
       "sections": [
@@ -3646,19 +3673,23 @@
       "features": [
         {
           "title": "7 NOCY NA ADRIATYKU",
-          "text": "Tydzień żeglowania i odkrywania Chorwacji."
+          "text": "Tydzień żeglowania i odkrywania Chorwacji.",
+          "icon": "calendar"
         },
         {
           "title": "KOMFORTOWY KATAMARAN",
-          "text": "Lagoon 42, przestronne wnętrze i miejsce do wspólnego odpoczynku."
+          "text": "Lagoon 42, przestronne wnętrze i miejsce do wspólnego odpoczynku.",
+          "icon": "catamaran"
         },
         {
           "title": "KAMERALNA EKIPA",
-          "text": "Maksymalnie 8 uczestników na pokładzie."
+          "text": "Maksymalnie 8 uczestników na pokładzie.",
+          "icon": "people"
         },
         {
           "title": "WYSPY I PIĘKNE ZATOKI",
-          "text": "Morze, natura, lokalne smaki i wspólne przygody."
+          "text": "Morze, natura, lokalne smaki i wspólne przygody.",
+          "icon": "island"
         }
       ],
       "sections": [
@@ -4199,19 +4230,23 @@
       "features": [
         {
           "title": "ORGANIZACJA OD A DO Z",
-          "text": "Wyjazdy, eventy i integrację przygotowane od podstaw."
+          "text": "Wyjazdy, eventy i integrację przygotowane od podstaw.",
+          "icon": "checklist"
         },
         {
           "title": "TWORZYMY WYJAZDY RAZEM",
-          "text": "Pomagamy zrealizować pomysły firm, marek i społeczności."
+          "text": "Pomagamy zrealizować pomysły firm, marek i społeczności.",
+          "icon": "link"
         },
         {
           "title": "HOME SPOT NA WYŁĄCZNOŚĆ",
-          "text": "Wasza grupa, nasza surferska baza w Jastarni."
+          "text": "Wasza grupa, nasza surferska baza w Jastarni.",
+          "icon": "house"
         },
         {
           "title": "POLSKA I ZAGRANICA",
-          "text": "Działamy w różnych lokalizacjach, dopasowanych do Waszych potrzeb."
+          "text": "Działamy w różnych lokalizacjach, dopasowanych do Waszych potrzeb.",
+          "icon": "compass"
         }
       ],
       "sections": [
@@ -4613,19 +4648,23 @@
       "features": [
         {
           "title": "SPORTY WODNE NAD ZATOKĄ",
-          "text": "Windsurfing, SUP-y i nowe umiejętności pod okiem instruktorów."
+          "text": "Windsurfing, SUP-y i nowe umiejętności pod okiem instruktorów.",
+          "icon": "surf"
         },
         {
           "title": "HOME SPOT NASZA BAZA",
-          "text": "Surferskie miejsce LONGWAVE w Jastarni."
+          "text": "Surferskie miejsce LONGWAVE w Jastarni.",
+          "icon": "house"
         },
         {
           "title": "PRZYGODA NA PÓŁWYSPIE",
-          "text": "Park linowy, rowery, plaże i odkrywanie nowych miejsc."
+          "text": "Park linowy, rowery, plaże i odkrywanie nowych miejsc.",
+          "icon": "compass"
         },
         {
           "title": "NAUKA PRZEZ DOŚWIADCZENIE",
-          "text": "Przyroda Bałtyku, pierwsza pomoc, warsztaty i integracja."
+          "text": "Przyroda Bałtyku, pierwsza pomoc, warsztaty i integracja.",
+          "icon": "book"
         }
       ],
       "sections": [
@@ -5129,19 +5168,23 @@
       "features": [
         {
           "title": "PASJA",
-          "text": "Wszystko zaczęło się od wspólnej zajawki."
+          "text": "Wszystko zaczęło się od wspólnej zajawki.",
+          "icon": "heart"
         },
         {
           "title": "LUDZIE",
-          "text": "To dla Was i razem z Wami rozwijamy LONGWAVE."
+          "text": "To dla Was i razem z Wami rozwijamy LONGWAVE.",
+          "icon": "people"
         },
         {
           "title": "KOMFORT",
-          "text": "Dbamy o atmosferę i każdy, nawet najmniejszy szczegół."
+          "text": "Dbamy o atmosferę i każdy, nawet najmniejszy szczegół.",
+          "icon": "chair"
         },
         {
           "title": "LIFESTYLE",
-          "text": "Sport, natura, podróże i sposób, w jaki lubimy żyć."
+          "text": "Sport, natura, podróże i sposób, w jaki lubimy żyć.",
+          "icon": "camera"
         }
       ],
       "sections": [
@@ -5386,19 +5429,23 @@
       "features": [
         {
           "title": "WSPÓLNA ZAJAWKA",
-          "text": "Sport, natura, podróże i chęć odkrywania nowych rzeczy."
+          "text": "Sport, natura, podróże i chęć odkrywania nowych rzeczy.",
+          "icon": "flash"
         },
         {
           "title": "EKSTRA LUDZIE",
-          "text": "Nowe znajomości, przyjaźnie i wzajemne wsparcie."
+          "text": "Nowe znajomości, przyjaźnie i wzajemne wsparcie.",
+          "icon": "people"
         },
         {
           "title": "BEZ PODZIAŁÓW",
-          "text": "Różny wiek, różne umiejętności, jedna wspólna energia."
+          "text": "Różny wiek, różne umiejętności, jedna wspólna energia.",
+          "icon": "equals"
         },
         {
           "title": "RAZEM TWORZYMY WIĘCEJ",
-          "text": "Wyjazdy, projekty, wydarzenia i wspólne historie."
+          "text": "Wyjazdy, projekty, wydarzenia i wspólne historie.",
+          "icon": "link"
         }
       ],
       "sections": [
@@ -5663,19 +5710,23 @@
       "features": [
         {
           "title": "BIURO PODRÓŻY I FORMALNOŚCI",
-          "text": "Organizacja wyjazdów zgodnie z obowiązującymi przepisami."
+          "text": "Organizacja wyjazdów zgodnie z obowiązującymi przepisami.",
+          "icon": "briefcase"
         },
         {
           "title": "UBEZPIECZENIA I ZABEZPIECZENIA",
-          "text": "Odpowiednia ochrona uczestników i zabezpieczenie finansowe organizatora."
+          "text": "Odpowiednia ochrona uczestników i zabezpieczenie finansowe organizatora.",
+          "icon": "shield"
         },
         {
           "title": "DOŚWIADCZONA KADRA",
-          "text": "Wykwalifikowani wychowawcy i instruktorzy z pasją do pracy z ludźmi."
+          "text": "Wykwalifikowani wychowawcy i instruktorzy z pasją do pracy z ludźmi.",
+          "icon": "badge"
         },
         {
           "title": "KAMERALNE GRUPY I STAŁA OPIEKA",
-          "text": "Indywidualne podejście, uważność i dobry kontakt z rodzicami."
+          "text": "Indywidualne podejście, uważność i dobry kontakt z rodzicami.",
+          "icon": "care"
         }
       ],
       "sections": [
@@ -6162,19 +6213,23 @@
       "features": [
         {
           "title": "PIERWSZE DOŚWIADCZENIA",
-          "text": "Poznaj organizację obozów od drugiej strony."
+          "text": "Poznaj organizację obozów od drugiej strony.",
+          "icon": "book"
         },
         {
           "title": "ROZWÓJ I SAMODZIELNOŚĆ",
-          "text": "Ćwicz odpowiedzialność, kreatywność i organizację."
+          "text": "Ćwicz odpowiedzialność, kreatywność i organizację.",
+          "icon": "progress"
         },
         {
           "title": "LUDZIE I WSPÓŁPRACA",
-          "text": "Działaj z ekipą, ucz się komunikacji i pracy zespołowej."
+          "text": "Działaj z ekipą, ucz się komunikacji i pracy zespołowej.",
+          "icon": "people"
         },
         {
           "title": "TWOJA DROGA Z LONGWAVE",
-          "text": "Od stażu liderskiego po możliwość przyszłej współpracy."
+          "text": "Od stażu liderskiego po możliwość przyszłej współpracy.",
+          "icon": "route"
         }
       ],
       "sections": [
