@@ -1,9 +1,10 @@
+body:has(.trip-picker){background:#faf6ec}
 .trip-picker{max-width:1120px;padding-block:clamp(44px,7vw,92px)}
 .trip-picker h1{margin:0 0 16px;font-size:clamp(2rem,4.6vw,4.25rem);line-height:1.04}
 .trip-picker h2{font-size:clamp(1.2rem,2.4vw,1.8rem);margin-block:36px 12px}
 .trip-picker-filters{display:grid;grid-template-columns:1.15fr 1.2fr 1fr 1fr 1.15fr auto;gap:14px;align-items:end;margin-block:30px 18px}
 .trip-picker-filters label{display:grid;gap:7px;min-width:0;font-weight:700}
-.trip-picker-filters :is(select,input,button){min-width:0;min-height:48px;padding:8px 12px;border:1px solid #6f6b61;border-radius:12px;background:#fff;color:#161616;font:inherit}
+.trip-picker-filters :is(select,input,button){min-width:0;min-height:48px;padding:8px 12px;border:1px solid #6f6b61;border-radius:12px;background:#fffaf0;color:#161616;font:inherit}
 .trip-picker-filters :is(input,select){width:100%;box-sizing:border-box}
 .trip-picker-filters button{cursor:pointer}
 .trip-picker :is(a,select,input,button):focus-visible{outline:2px solid #175a69;outline-offset:3px}
@@ -46,12 +47,12 @@ body:has(.trip-picker-dialog[open]){overflow:hidden}
   border:0;
   border-radius:20px;
   padding:0;
-  background:#fffdf6;
+  background:#faf6ec;
   color:#141414;
   overflow:auto;
   overscroll-behavior:contain;
 }
-.trip-picker-dialog::backdrop{background:rgb(0 0 0 / .65)}
+.trip-picker-dialog::backdrop{background:rgb(42 35 25 / .52)}
 .trip-picker-dialog-bar{
   position:sticky;
   z-index:1;
@@ -59,7 +60,7 @@ body:has(.trip-picker-dialog[open]){overflow:hidden}
   display:flex;
   justify-content:flex-end;
   padding:10px 16px;
-  background:#fffdf6;
+  background:#faf6ec;
 }
 .trip-picker-dialog-bar button{
   min-height:42px;
