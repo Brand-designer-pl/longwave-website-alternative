@@ -57,7 +57,14 @@ def header(route):
  if '>Vanlife</a>' not in s:s=s.replace('>Surf Party</a>','>Surf Party</a><a href="'+rel(route,'eventy/vanlife')+'">Vanlife</a>')
  if '>Program liderski</a>' not in s:s=s.replace('>Blog i poradnik</a>','>Blog i poradnik</a><a href="'+rel(route,'o-longwave/program-liderski')+'">Program liderski</a><a href="'+rel(route,'o-longwave/opinie')+'">Opinie</a>')
  return '<div class="interior-head"><div class="wrap">'+s+'</div></div>'
+PHOTO_VARIANTS={item['src']:item for item in json.loads((ROOT/'sources/photo-library.json').read_text()).values() if item['src'].startswith('transfer-20261207/')}
 def photo(route,path,alt,lazy=True):
+ if path in PHOTO_VARIANTS:
+  item=PHOTO_VARIANTS[path]
+  source=asset(route,path)
+  small=asset(route,item['small'])
+  sizes='(max-width:700px) 100vw, 60vw' if lazy else '100vw'
+  return f'<img src="{source}" srcset="{small} {item["smallWidth"]}w, {source} {item["width"]}w" sizes="{sizes}" alt="{E(alt)}" width="{item["width"]}" height="{item["height"]}"'+(' loading="lazy"' if lazy else ' fetchpriority="high"')+' decoding="async">'
  return f'<img src="{asset(route,path)}" alt="{E(alt)}" width="1440" height="960"'+(' loading="lazy"' if lazy else ' fetchpriority="high"')+' decoding="async">'
 def pill(route,label,url):return f'<a class="pill" href="{E(rel(route,url))}">{E(label)}{ARROW}</a>'
 def layout(route):
@@ -143,7 +150,7 @@ def build():
   if p['offers']:body+='<section class="wrap section content-offers" id="terminy"><p class="kicker">Wybierz swój termin</p><h2>Najbliższe wyjazdy.</h2><div class="offers-grid" id="content-offers-track" data-offers-track role="region" aria-label="Terminy wyjazdów" data-offer-group="'+p['offers']+'"><!-- CONTENT_OFFERS_START -->'+offer_markup(r,p['offers'])+'<!-- CONTENT_OFFERS_END --></div>'+CONTROLS+'</section>'
   if p['cta']:body+='<section class="content-callout" id="kontakt-strony"><div class="wrap section"><p class="kicker">Zróbmy kolejny krok</p><h2>'+E(p['cta'][0])+'.</h2>'+pill(r,p['cta'][0],p['cta'][1])+'</div></section>'
   body+=related(r,p['related']);shell(r,p['kicker'],p['lead'],body)
- r='blog';body=hero(r,'Historie znad wody.','Blog i poradnik','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','wybor-longwave.webp')
+ r='blog';body=hero(r,'Historie znad wody.','Blog i poradnik','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','transfer-20261207/blog-hero.jpg')
  body+='<section class="wrap section" id="szczegoly"><p class="kicker">Archiwum LONGWAVE</p><h2>Czytaj we własnym tempie.</h2><div class="content-cards blog-cards">'
  for p in POSTS:
   body+=f'<a class="content-card" href="{p["slug"]}/">{photo(r,p["images"][0],p["title"])}<div><time datetime="{p["date"]}">{p["date"]}</time><h3>{E(p["title"])}</h3>{ARROW}</div></a>'
@@ -155,7 +162,7 @@ def build():
   body+='<article class="content-prose" id="szczegoly">'+p['body']+('<h2>Filmy z relacji</h2><ul>'+''.join('<li><a href="'+E(url)+'">Zobacz film z relacji '+str(i+1)+' w YouTube</a></li>' for i,url in enumerate(p.get('videos',[])))+'</ul>' if p.get('videos') else '')+'</article>'+gallery(r,p['images'][1:],'Zobacz także kadry z relacji.')+'<div class="wrap section">'+pill(r,'Wróć do bloga','blog')+'</div>'
   shell(r,p['title'],desc,body)
  r='o-longwave/opinie';reviews=json.loads((ROOT/'sources/reviews.json').read_text())['reviews']
- body=hero(r,'Tak nas wspominacie.','Opinie uczestników i rodziców','Głosy naszej społeczności. Obozy, pasja i wspomnienia, do których chce się wracać.','together.webp')
+ body=hero(r,'Tak nas wspominacie.','Opinie uczestników i rodziców','Głosy naszej społeczności. Obozy, pasja i wspomnienia, do których chce się wracać.','transfer-20261207/opinie-hero.jpg')
  body+='<section class="wrap section" id="szczegoly"><p>Opinie z karuzeli dotychczasowej strony LONGWAVE, zapisane 16 listopada 2026. To archiwalny wybór opinii, bez bieżącej synchronizacji z Google.</p><div class="content-quotes">'+''.join('<figure><blockquote>'+E(x['text'])+'</blockquote><figcaption>'+E(x['author'])+' · '+str(x['rating'])+'/5</figcaption></figure>' for x in reviews)+'</div></section>'+related(r,['wyjazdy/obozy-dla-dzieci','wyjazdy/rodzinne'])
  shell(r,'Opinie uczestników i rodziców','Przeczytaj autentyczne opinie rodziców i uczestników LONGWAVE.',body)
  # Preserve the published documents; do not invent new legal terms.

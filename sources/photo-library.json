@@ -2059,5 +2059,167 @@
     "alt": "Jacht żaglowy widziany z góry",
     "source": "sources/wetransfer_foldery-i-zdjecia-podpisane_2026-11-30_1345/REJS JACHT ZAGLOWY/NASZA BAZA.jpg",
     "bytes": 39494
+  },
+  "liderzy-hero": {
+    "src": "transfer-20261207/liderzy-hero.jpg",
+    "small": "transfer-20261207/liderzy-hero-small.jpg",
+    "width": 1800,
+    "height": 1508,
+    "smallWidth": 640,
+    "alt": "",
+    "mobile": "transfer-20261207/liderzy-hero-small.jpg"
+  },
+  "liderzy-dla-kogo": {
+    "src": "transfer-20261207/liderzy-dla-kogo.jpg",
+    "small": "transfer-20261207/liderzy-dla-kogo-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Rozmowa na plaży"
+  },
+  "liderzy-jaki-lider": {
+    "src": "transfer-20261207/liderzy-jaki-lider.jpg",
+    "small": "transfer-20261207/liderzy-jaki-lider-small.jpg",
+    "width": 1152,
+    "height": 1536,
+    "smallWidth": 640,
+    "alt": "Dwie osoby pokazują naklejki LONGWAVE"
+  },
+  "liderzy-dlaczego": {
+    "src": "transfer-20261207/liderzy-dlaczego.jpg",
+    "small": "transfer-20261207/liderzy-dlaczego-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Grupowe zdjęcie w bazie LONGWAVE"
+  },
+  "liderzy-kolejny-krok": {
+    "src": "transfer-20261207/liderzy-kolejny-krok.jpg",
+    "small": "transfer-20261207/liderzy-kolejny-krok-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Uczestnik w kamizelce asekuracyjnej na plaży"
+  },
+  "liderzy-historia": {
+    "src": "transfer-20261207/liderzy-historia.jpg",
+    "small": "transfer-20261207/liderzy-historia-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Dwie osoby przed wejściem do kampera"
+  },
+  "blog-hero": {
+    "src": "transfer-20261207/blog-hero.jpg",
+    "small": "transfer-20261207/blog-hero-small.jpg",
+    "width": 1800,
+    "height": 1012,
+    "smallWidth": 640,
+    "alt": ""
+  },
+  "faq-hero": {
+    "src": "transfer-20261207/faq-hero.jpg",
+    "small": "transfer-20261207/faq-hero-small.jpg",
+    "width": 1800,
+    "height": 1350,
+    "smallWidth": 640,
+    "alt": "",
+    "mobile": "transfer-20261207/faq-hero-small.jpg"
+  },
+  "kontakt-hero": {
+    "src": "transfer-20261207/kontakt-hero.jpg",
+    "small": "transfer-20261207/kontakt-hero-small.jpg",
+    "width": 1800,
+    "height": 1350,
+    "smallWidth": 640,
+    "alt": ""
+  },
+  "opinie-hero": {
+    "src": "transfer-20261207/opinie-hero.jpg",
+    "small": "transfer-20261207/opinie-hero-small.jpg",
+    "width": 1800,
+    "height": 1350,
+    "smallWidth": 640,
+    "alt": ""
+  },
+  "kontakt-do-zobaczenia": {
+    "src": "transfer-20261207/kontakt-do-zobaczenia.jpg",
+    "small": "transfer-20261207/kontakt-do-zobaczenia-small.jpg",
+    "width": 1152,
+    "height": 1536,
+    "smallWidth": 640,
+    "alt": "Ekipa LONGWAVE przed kamperem"
+  },
+  "liderzy-galeria-01": {
+    "src": "transfer-20261207/liderzy-galeria-01.jpg",
+    "small": "transfer-20261207/liderzy-galeria-01-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Wspólne zdjęcie ekipy LONGWAVE"
+  },
+  "liderzy-galeria-02": {
+    "src": "transfer-20261207/liderzy-galeria-02.jpg",
+    "small": "transfer-20261207/liderzy-galeria-02-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Uczestnicy siedzą razem przy stole"
+  },
+  "liderzy-galeria-03": {
+    "src": "transfer-20261207/liderzy-galeria-03.jpg",
+    "small": "transfer-20261207/liderzy-galeria-03-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Grupa podczas zajęć w świetlicy"
+  },
+  "liderzy-galeria-04": {
+    "src": "transfer-20261207/liderzy-galeria-04.jpg",
+    "small": "transfer-20261207/liderzy-galeria-04-small.jpg",
+    "width": 1280,
+    "height": 1072,
+    "smallWidth": 640,
+    "alt": "Ekipa w kamizelkach na plaży"
+  },
+  "liderzy-galeria-05": {
+    "src": "transfer-20261207/liderzy-galeria-05.jpg",
+    "small": "transfer-20261207/liderzy-galeria-05-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Dwie osoby w okularach przeciwsłonecznych"
+  },
+  "liderzy-galeria-06": {
+    "src": "transfer-20261207/liderzy-galeria-06.jpg",
+    "small": "transfer-20261207/liderzy-galeria-06-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Grupa przed bazą LONGWAVE"
+  },
+  "liderzy-galeria-07": {
+    "src": "transfer-20261207/liderzy-galeria-07.jpg",
+    "small": "transfer-20261207/liderzy-galeria-07-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Uczestnicy w piankach na plaży"
+  },
+  "liderzy-galeria-10": {
+    "src": "transfer-20261207/liderzy-galeria-10.jpg",
+    "small": "transfer-20261207/liderzy-galeria-10-small.jpg",
+    "width": 1152,
+    "height": 1536,
+    "smallWidth": 640,
+    "alt": "Warsztaty przy wspólnym stole"
+  },
+  "liderzy-galeria-13": {
+    "src": "transfer-20261207/liderzy-galeria-13.jpg",
+    "small": "transfer-20261207/liderzy-galeria-13-small.jpg",
+    "width": 1280,
+    "height": 1706,
+    "smallWidth": 640,
+    "alt": "Rozmowa na plaży"
   }
 }

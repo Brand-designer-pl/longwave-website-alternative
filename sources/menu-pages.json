@@ -6138,7 +6138,7 @@
           "text": "Nowe wyzwania, ekstra ludzie i pierwsze kroki w stronę własnej zawodowej przygody!"
         }
       ],
-      "hero": "jastarnia-ekipa",
+      "hero": "liderzy-hero",
       "features": [
         {
           "title": "PIERWSZE DOŚWIADCZENIA",
@@ -6190,7 +6190,7 @@
               "text": "Najważniejsze są chęci, zaangażowanie, otwartość na nowe wyzwania i pozytywne nastawienie!"
             }
           ],
-          "image": "lazy-grupa",
+          "image": "liderzy-kolejny-krok",
           "kind": "split",
           "id": "opis"
         },
@@ -6400,7 +6400,7 @@
               "text": "Program Liderski jest właśnie po to, żeby je odkrywać i rozwijać!"
             }
           ],
-          "image": null,
+          "image": "liderzy-dla-kogo",
           "kind": "split"
         },
         {
@@ -6494,7 +6494,7 @@
               "text": "Bo dobry lider nie musi wiedzieć wszystkiego. Ważne, żeby chciał się uczyć i potrafił działać z ludźmi!"
             }
           ],
-          "image": null,
+          "image": "liderzy-jaki-lider",
           "kind": "split"
         },
         {
@@ -6525,7 +6525,7 @@
               "text": "Jeśli możemy dołożyć kolejną małą cegiełkę do Waszego rozwoju - to dla nas coś naprawdę wartościowego!"
             }
           ],
-          "image": "jastarnia-ekipa",
+          "image": "liderzy-dlaczego",
           "kind": "split"
         },
         {
@@ -6595,14 +6595,23 @@
               "text": "To ludzie, wspólne historie i pasja"
             }
           ],
-          "image": null,
+          "image": "liderzy-historia",
           "kind": "split"
         }
       ],
       "gallery": [
-        "lazy-nauka",
-        "dabki-warsztaty",
-        "jastarnia-ekipa"
+        "liderzy-galeria-01",
+        "liderzy-galeria-02",
+        "liderzy-galeria-03",
+        "liderzy-galeria-04",
+        "liderzy-galeria-05",
+        "liderzy-galeria-06",
+        "liderzy-galeria-07",
+        "liderzy-jaki-lider",
+        "liderzy-galeria-10",
+        "liderzy-dlaczego",
+        "liderzy-historia",
+        "liderzy-galeria-13"
       ],
       "contact": true
     },
@@ -6628,7 +6637,7 @@
           "text": "Chętnie pomożemy!"
         }
       ],
-      "hero": "lazy-grupa",
+      "hero": "faq-hero",
       "features": [],
       "sections": [],
       "faq": [
