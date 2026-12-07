@@ -1,6 +1,7 @@
 """Render public dates used by the all-trips filters."""
 from datetime import date
 from html import escape as escape
+import json
 
 from home_offers import ARROW, link
 
@@ -35,13 +36,18 @@ def render(terms, today=None):
         location = term.get('location') or ('chorwacja' if place_key in {'chorwacja', 'croatia'} else 'place:' + place_key)
         locations.setdefault(location, place)
         category_name = term['category'].strip()
-        category_key = category_name.casefold()
-        category = categories.setdefault(category_key, category_name)
+        category_keys = {
+            label.casefold(): categories.setdefault(label.casefold(), label)
+            for raw in term.get('categories') or [category_name]
+            if (label := raw.strip())
+        }
+        category = CATEGORY_LABELS.get(category_name.casefold(), category_name)
+        category_names = ', '.join(category_keys.values())
         rows.append(
             f'<li data-trip-place="{escape(location)}" data-trip-start="{escape(term["start"])}" '
             f'data-trip-end="{escape(term["end"])}" data-trip-locality="{escape(locations[location])}" '
-            f'data-trip-category="{escape(category)}" data-trip-category-key="{escape(category_key)}"><a class="trip-picker-term" href="{link(term)}">'
-            f'<span><strong>{escape(term["title"])}</strong><small>{escape(place)} · {escape(category)}</small></span>'
+            f'data-trip-category="{escape(category)}" data-trip-categories="{escape(json.dumps(list(category_keys), ensure_ascii=False))}"><a class="trip-picker-term" href="{link(term)}">'
+            f'<span><strong>{escape(term["title"])}</strong><small>{escape(place)} · {escape(category_names)}</small></span>'
             f'<span class="trip-picker-date">{escape(term["dates"])}</span>'
             f'<span class="trip-picker-action">Zobacz w aplikacji{ARROW}</span></a></li>'
         )

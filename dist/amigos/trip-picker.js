@@ -7,6 +7,7 @@ if (filters) {
   const sort = filters.elements.namedItem('sort');
   const terms = [...document.querySelectorAll('[data-trip-place]')];
   const list = document.querySelector('.trip-picker-terms');
+  const categoriesByTerm = new Map(terms.map(term => [term, JSON.parse(term.dataset.tripCategories)]));
   const collator = new Intl.Collator('pl', {sensitivity: 'base'});
   const sortFields = {place: 'tripLocality', category: 'tripCategory'};
   let order = 'date';
@@ -34,7 +35,7 @@ if (filters) {
     for (const term of terms) {
       const match = !invalid &&
         (!place.value || term.dataset.tripPlace === place.value) &&
-        (!category.value || term.dataset.tripCategoryKey === category.value) &&
+        (!category.value || categoriesByTerm.get(term).includes(category.value)) &&
         (!from.value || term.dataset.tripEnd >= from.value) &&
         (!to.value || term.dataset.tripStart <= to.value);
       term.hidden = !match;

@@ -26,11 +26,18 @@ def normalize(offers, draft=False, today=None):
         variants=o.get('price_variants',[])
         if isinstance(variants,str): variants=json.loads(variants)
         price=min(v['price'] for v in variants) if variants else o.get('promo_price') or o['price']
+        categories = o.get('categories')
+        if isinstance(categories, str):
+            try:
+                categories = json.loads(categories)
+            except ValueError:
+                categories = None
+        categories = [category for category in categories if isinstance(category, str) and category.strip()] if isinstance(categories, list) else []
         for term in o.get('terms',[]):
             if term['end_date'] < today: continue
             start=datetime.fromisoformat(term['start_date']); end=datetime.fromisoformat(term['end_date'])
             result.append(dict(offerId=o['id'],termId=term['id'],location=location(o['place']) or location(o['title']),draft=draft,
-                title=o['title'],place=o['place'],category=o['category'],image='assets/offers/'+slug+'.webp',
+                title=o['title'],place=o['place'],category=o['category'],categories=categories or [o['category']],image='assets/offers/'+slug+'.webp',
                 start=term['start_date'],end=term['end_date'],dates=f'{start:%d.%m} – {end:%d.%m.%Y}',
                 age='Każdy wiek' if o.get('age_unrestricted') else f"{o['age_min']}–{o['age_max']} lat",
                 priceLabel=('od ' if variants else '')+f'{price/100:g} zł',
