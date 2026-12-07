@@ -4202,7 +4202,7 @@
     },
     {
       "route": "eventy/dla-firm",
-      "title": "Oferty dla grup",
+      "title": "Wyjazdy dla grup i organizatorów",
       "kicker": "Wasza ekipa, nasze możliwości",
       "intro": [
         {
@@ -4226,7 +4226,7 @@
           "text": "Wasz pomysł, Wasi ludzie, a my pomożemy zadbać o resztę!"
         }
       ],
-      "hero": "festiwal-ekipa",
+      "hero": "oferta-grupy-hero",
       "features": [
         {
           "title": "ORGANIZACJA OD A DO Z",
@@ -4250,6 +4250,62 @@
         }
       ],
       "sections": [
+        {
+          "title": "DLA KOGO?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Dla wszystkich, którzy chcą zebrać swoich ludzi w jednym miejscu i wspólnie coś przeżyć!"
+            },
+            {
+              "type": "h3",
+              "text": "FIRMY I ZESPOŁY"
+            },
+            {
+              "type": "p",
+              "text": "Integracje, wyjazdy firmowe, spotkania zespołu, workation i aktywne weekendy."
+            },
+            {
+              "type": "h3",
+              "text": "MARKI I SPOŁECZNOŚCI"
+            },
+            {
+              "type": "p",
+              "text": "Autorskie wyjazdy, spotkania obserwatorów, eventy i wydarzenia wokół wspólnej pasji."
+            },
+            {
+              "type": "h3",
+              "text": "KLUBY SPORTOWE I INSTRUKTORZY"
+            },
+            {
+              "type": "p",
+              "text": "Campy, warsztaty, treningi i wyjazdy tematyczne."
+            },
+            {
+              "type": "h3",
+              "text": "GRUPY PRZYJACIÓŁ I RODZINY"
+            },
+            {
+              "type": "p",
+              "text": "Wspólne weekendy, wyjazdy okolicznościowe i aktywny wypoczynek."
+            },
+            {
+              "type": "h3",
+              "text": "ORGANIZATORZY WARSZTATÓW I RETREATÓW"
+            },
+            {
+              "type": "p",
+              "text": "Joga, rozwój, twórcze spotkania, sport i czas blisko natury."
+            },
+            {
+              "type": "p",
+              "text": "Nie ograniczamy się do jednego typu wydarzeń. Jeśli macie pomysł na coś innego - chętnie go poznamy!"
+            }
+          ],
+          "image": "oferta-grupy-dla-kogo",
+          "kind": "split",
+          "id": "dla-kogo"
+        },
         {
           "title": "JEDEN POMYSŁ. KILKA MOŻLIWOŚCI.",
           "blocks": [
@@ -4346,7 +4402,7 @@
               "text": "Wynajem na wyłączność dotyczy bazy LONGWAVE HOME SPOT, nie całego kempingu Molo Surf. Dostępność terminów i zakres wynajmu ustalamy indywidualnie."
             }
           ],
-          "image": "festiwal-ruch",
+          "image": "oferta-grupy-pomysl",
           "kind": "split",
           "id": "opis"
         },
@@ -4406,87 +4462,9 @@
               "text": "Dostęp do poszczególnych atrakcji, usług i przestrzeni zależy od terminów oraz zasad obowiązujących na kempingu."
             }
           ],
-          "image": "jastarnia-domek",
+          "image": "oferta-grupy-baza",
           "kind": "split",
           "id": "zakwaterowanie"
-        },
-        {
-          "title": "DLA KOGO?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Dla wszystkich, którzy chcą zebrać swoich ludzi w jednym miejscu i wspólnie coś przeżyć!"
-            },
-            {
-              "type": "h3",
-              "text": "FIRMY I ZESPOŁY"
-            },
-            {
-              "type": "p",
-              "text": "Integracje, wyjazdy firmowe, spotkania zespołu, workation i aktywne weekendy."
-            },
-            {
-              "type": "h3",
-              "text": "MARKI I SPOŁECZNOŚCI"
-            },
-            {
-              "type": "p",
-              "text": "Autorskie wyjazdy, spotkania obserwatorów, eventy i wydarzenia wokół wspólnej pasji."
-            },
-            {
-              "type": "h3",
-              "text": "KLUBY SPORTOWE I INSTRUKTORZY"
-            },
-            {
-              "type": "p",
-              "text": "Campy, warsztaty, treningi i wyjazdy tematyczne."
-            },
-            {
-              "type": "h3",
-              "text": "GRUPY PRZYJACIÓŁ I RODZINY"
-            },
-            {
-              "type": "p",
-              "text": "Wspólne weekendy, wyjazdy okolicznościowe i aktywny wypoczynek."
-            },
-            {
-              "type": "h3",
-              "text": "ORGANIZATORZY WARSZTATÓW I RETREATÓW"
-            },
-            {
-              "type": "p",
-              "text": "Joga, rozwój, twórcze spotkania, sport i czas blisko natury."
-            },
-            {
-              "type": "p",
-              "text": "Nie ograniczamy się do jednego typu wydarzeń. Jeśli macie pomysł na coś innego - chętnie go poznamy!"
-            }
-          ],
-          "image": "festiwal-taniec",
-          "kind": "split"
-        },
-        {
-          "title": "GDZIE MOŻEMY ZORGANIZOWAĆ WYJAZD?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Nie tylko na Półwyspie Helskim!"
-            },
-            {
-              "type": "p",
-              "text": "HOME SPOT to nasza własna baza, ale jako LONGWAVE organizujemy wyjazdy i wydarzenia również w innych lokalizacjach w Polsce i za granicą."
-            },
-            {
-              "type": "p",
-              "text": "Morze, jeziora, góry, zagraniczny kierunek, kameralny weekend czy większe wydarzenie - miejsce dobieramy do charakteru wyjazdu i Waszych potrzeb."
-            },
-            {
-              "type": "p",
-              "text": "Możemy wykorzystać nasze sprawdzone lokalizacje albo wspólnie poszukać zupełnie nowego miejsca."
-            }
-          ],
-          "image": null,
-          "kind": "split"
         },
         {
           "title": "CO MOŻEMY ZORGANIZOWAĆ?",
@@ -4544,7 +4522,30 @@
               "text": "Nie musicie wybierać gotowego pakietu. Zakres organizacji dopasowujemy do Was."
             }
           ],
-          "image": "jastarnia-woda",
+          "image": "oferta-grupy-program",
+          "kind": "split"
+        },
+        {
+          "title": "GDZIE MOŻEMY ZORGANIZOWAĆ WYJAZD?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie tylko na Półwyspie Helskim!"
+            },
+            {
+              "type": "p",
+              "text": "HOME SPOT to nasza własna baza, ale jako LONGWAVE organizujemy wyjazdy i wydarzenia również w innych lokalizacjach w Polsce i za granicą."
+            },
+            {
+              "type": "p",
+              "text": "Morze, jeziora, góry, zagraniczny kierunek, kameralny weekend czy większe wydarzenie - miejsce dobieramy do charakteru wyjazdu i Waszych potrzeb."
+            },
+            {
+              "type": "p",
+              "text": "Możemy wykorzystać nasze sprawdzone lokalizacje albo wspólnie poszukać zupełnie nowego miejsca."
+            }
+          ],
+          "image": "oferta-grupy-gdzie",
           "kind": "split"
         },
         {
@@ -4607,12 +4608,22 @@
         }
       ],
       "gallery": [
-        "festiwal-ekipa",
-        "jastarnia-woda",
-        "festiwal-taniec",
-        "jastarnia-domek"
+        "oferta-grupy-galeria-01",
+        "oferta-grupy-galeria-02",
+        "oferta-grupy-galeria-03",
+        "oferta-grupy-galeria-04",
+        "oferta-grupy-galeria-05",
+        "oferta-grupy-galeria-06",
+        "oferta-grupy-galeria-07",
+        "oferta-grupy-galeria-08",
+        "oferta-grupy-galeria-09",
+        "oferta-grupy-galeria-10",
+        "oferta-grupy-galeria-11",
+        "oferta-grupy-galeria-12"
       ],
-      "contact": true
+      "contact": true,
+      "galleryLabel": "#wyjazdydlagrup",
+      "galleryAfter": "zakwaterowanie"
     },
     {
       "route": "eventy/zielone-szkoly",
@@ -4644,7 +4655,7 @@
           "text": "Gotowi na wspólne przygody, których nie znajdziecie w szkolnym planie lekcji?!"
         }
       ],
-      "hero": "jastarnia-ekipa",
+      "hero": "zielone-szkoly-hero",
       "features": [
         {
           "title": "SPORTY WODNE NAD ZATOKĄ",
@@ -4669,7 +4680,7 @@
       ],
       "sections": [
         {
-          "title": "O ZIELONEJ SZKOLE SPORT, NATURA I ONLY GOOD VIBES",
+          "title": "O zielonej szkole",
           "blocks": [
             {
               "type": "p",
@@ -4696,12 +4707,12 @@
               "text": "Wycieczki rowerowe, park linowy, warsztaty pierwszej pomocy, poznawanie morskiej przyrody, gry zespołowe, kreatywne zajęcia i wieczorne integracje, możliwości jest naprawdę dużo."
             }
           ],
-          "image": "jastarnia-windsurfing",
+          "image": "zielone-szkoly-opis",
           "kind": "split",
           "id": "opis"
         },
         {
-          "title": "NASZA BAZA - LONGWAVE HOME SPOT",
+          "title": "Zakwaterowanie LONGWAVE HOME SPOT",
           "blocks": [
             {
               "type": "p",
@@ -4728,7 +4739,7 @@
               "text": "Szczegóły zakwaterowania, rozkład miejsc i dostępność bazy ustalamy indywidualnie z każdą szkołą."
             }
           ],
-          "image": "jastarnia-domek",
+          "image": "zielone-szkoly-baza",
           "kind": "split",
           "id": "zakwaterowanie"
         },
@@ -4848,35 +4859,8 @@
               "text": "Zestaw atrakcji dobieramy do grupy. Park linowy, zwiedzanie i zajęcia prowadzone przez zewnętrzne instytucje organizujemy po potwierdzeniu dostępności, zasad udziału i kosztów."
             }
           ],
-          "image": "jastarnia-tenis",
-          "kind": "split"
-        },
-        {
-          "title": "DLA KOGO?",
-          "blocks": [
-            {
-              "type": "p",
-              "text": "Dla szkół podstawowych i ponadpodstawowych."
-            },
-            {
-              "type": "p",
-              "text": "Zapraszamy klasy i grupy szkolne, które chcą połączyć wspólny wyjazd z aktywnością, edukacją i integracją."
-            },
-            {
-              "type": "p",
-              "text": "Nie trzeba umieć pływać na windsurfingu ani mieć doświadczenia w sportach wodnych. Program przygotowujemy tak, aby uczniowie mogli poznawać nowe aktywności na poziomie odpowiednim do swojego wieku i umiejętności."
-            },
-            {
-              "type": "p",
-              "text": "Każda klasa jest inna, dlatego nie proponujemy jednego sztywnego scenariusza."
-            },
-            {
-              "type": "p",
-              "text": "Więcej sportu? Więcej edukacji przyrodniczej? A może przede wszystkim integracja klasy? Dopasujemy program do Was!"
-            }
-          ],
-          "image": null,
-          "kind": "split"
+          "kind": "split",
+          "id": "atrakcje"
         },
         {
           "title": "CO ZAPEWNIAMY?",
@@ -4941,7 +4925,7 @@
               "text": "Dbamy też o to, aby pomiędzy zajęciami był czas na odpoczynek, nawodnienie i spokojne przygotowanie się do kolejnych aktywności."
             }
           ],
-          "image": "jastarnia-kuchnia",
+          "image": "zielone-szkoly-posilek",
           "kind": "split"
         },
         {
@@ -5135,12 +5119,38 @@
         }
       ],
       "gallery": [
-        "jastarnia-windsurfing",
-        "jastarnia-woda",
-        "jastarnia-tenis",
-        "jastarnia-ekipa"
+        "zielone-szkoly-atrakcje-01",
+        "zielone-szkoly-atrakcje-02",
+        "zielone-szkoly-atrakcje-03",
+        "zielone-szkoly-atrakcje-04",
+        "zielone-szkoly-atrakcje-05",
+        "zielone-szkoly-atrakcje-06",
+        "zielone-szkoly-atrakcje-07",
+        "zielone-szkoly-atrakcje-08",
+        "zielone-szkoly-atrakcje-09",
+        "zielone-szkoly-atrakcje-10",
+        "zielone-szkoly-atrakcje-11",
+        "zielone-szkoly-atrakcje-12",
+        "zielone-szkoly-atrakcje-13"
       ],
-      "contact": true
+      "contact": true,
+      "galleryAfter": "atrakcje",
+      "galleryLabel": "#zieloneszkoly",
+      "rooms": [
+        "zielone-szkoly-zakwaterowanie-01",
+        "zielone-szkoly-zakwaterowanie-02",
+        "zielone-szkoly-zakwaterowanie-03",
+        "zielone-szkoly-zakwaterowanie-04",
+        "zielone-szkoly-zakwaterowanie-05",
+        "zielone-szkoly-zakwaterowanie-06",
+        "zielone-szkoly-zakwaterowanie-07",
+        "zielone-szkoly-zakwaterowanie-08",
+        "zielone-szkoly-zakwaterowanie-09",
+        "zielone-szkoly-zakwaterowanie-10",
+        "zielone-szkoly-zakwaterowanie-11",
+        "zielone-szkoly-zakwaterowanie-12"
+      ],
+      "roomsLabel": "#longwavehomespot"
     },
     {
       "route": "o-longwave",
@@ -6177,7 +6187,7 @@
     },
     {
       "route": "o-longwave/program-liderski",
-      "title": "Program liderski",
+      "title": "Od uczestnika do kadry LONGWAVE",
       "kicker": "PROGRAM LIDERSKI LONGWAVE | 14+",
       "intro": [
         {
@@ -6209,7 +6219,7 @@
           "text": "Nowe wyzwania, ekstra ludzie i pierwsze kroki w stronę własnej zawodowej przygody!"
         }
       ],
-      "hero": "liderzy-hero",
+      "hero": "program-liderski-hero-grupa",
       "features": [
         {
           "title": "PIERWSZE DOŚWIADCZENIA",

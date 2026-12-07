@@ -121,6 +121,14 @@
     "wyjazdy/obozy-dla-dzieci/": {
       "file": "places/lazy-grupa.webp",
       "position": "50% 50%"
+    },
+    "https://booking.hotres.pl/v4_step1?oid=5121&lang=pl": {
+      "file": "menu/home-spot-taras.webp",
+      "position": "50% 50%"
+    },
+    "noclegi/": {
+      "file": "menu/home-spot-taras.webp",
+      "position": "50% 50%"
     }
   }
 }

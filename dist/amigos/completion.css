@@ -1,0 +1,30 @@
+.stay-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+.stay-choice{overflow:hidden;border-radius:22px;background:#eee9d9}
+.stay-choice>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.stay-choice>div{padding:clamp(20px,4vw,36px);display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px}
+.stay-choice h2{flex-basis:100%;font-size:clamp(1.35rem,3vw,2.4rem)}
+.stay-description{max-width:980px}
+.stay-description h2,.first-longwave h2,.reviews-index h2{overflow-wrap:anywhere}
+.stay-description details,.brief-page .brief-faq-group details{border:1px solid #d5cfbd;border-radius:14px;background:#fffdf6;margin-block:10px;padding:0}
+.stay-description summary,.brief-page .brief-faq-group details>summary{cursor:pointer;padding:16px 22px;line-height:1.35}
+.stay-description details>div,.brief-page .brief-faq-group .brief-details-body{padding:0 22px 12px}
+.stay-description>.pill{margin-top:24px}
+.brief-page .brief-faq-group details[open]{background:#f0ebdc}
+.brief-page #faq .brief-faq-group+.brief-faq-group{margin-top:28px}
+.blog-index fieldset{border:0;padding:0;margin:0;min-inline-size:0}
+.blog-index legend{margin-bottom:12px;font-weight:700}
+.blog-index input[type=radio]{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.blog-index label{display:inline-block;cursor:pointer;margin:0 7px 8px 0;padding:8px 15px;border:1px solid;border-radius:100px}
+.blog-index input:checked+label{background:#141414;color:#fff}
+.blog-index input:focus-visible+label{outline:2px solid #13697a;outline-offset:3px}
+.blog-index .blog-cards{margin-top:20px}
+#blog-camps:checked~.blog-cards [data-category]:not([data-category=camps]),
+#blog-sport:checked~.blog-cards [data-category]:not([data-category=sport]),
+#blog-reports:checked~.blog-cards [data-category]:not([data-category=reports]),
+#blog-boards:checked~.blog-cards [data-category]:not([data-category=boards]){display:none}
+.reviews-index .content-quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.reviews-index figure{min-width:0;margin:0}
+.review-actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+.first-longwave p{max-width:65ch;margin-inline:auto}
+@media(max-width:900px){.reviews-index .content-quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.stay-choices,.reviews-index .content-quotes{grid-template-columns:minmax(0,1fr)}}

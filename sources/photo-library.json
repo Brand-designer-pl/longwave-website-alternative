@@ -2220,5 +2220,482 @@
     "height": 1706,
     "smallWidth": 640,
     "alt": "Rozmowa na plaży"
+  },
+  "oferta-grupy-hero": {
+    "src": "brief-actual/oferta-grupy-hero.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": "Grupa na plaży o zachodzie słońca",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/W TLE.HEIC",
+    "bytes": 417132,
+    "mobile": "brief-actual/oferta-grupy-hero-small.webp"
+  },
+  "oferta-grupy-pomysl": {
+    "src": "brief-actual/oferta-grupy-pomysl.webp",
+    "width": 1440,
+    "height": 960,
+    "alt": "Wieczorny koncert przy kamperze LONGWAVE",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/JEDEN POMYSL.JPG",
+    "bytes": 223336,
+    "small": "brief-actual/oferta-grupy-pomysl-small.webp",
+    "smallWidth": 680
+  },
+  "oferta-grupy-baza": {
+    "src": "brief-actual/oferta-grupy-baza.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Domek LONGWAVE Home Spot",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/LONGWAVE HOME SPOT.HEIC",
+    "bytes": 141938,
+    "small": "brief-actual/oferta-grupy-baza-small.webp",
+    "smallWidth": 540
+  },
+  "oferta-grupy-dla-kogo": {
+    "src": "brief-actual/oferta-grupy-dla-kogo.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Uczestnicy zajęć z windsurfingu na wodzie",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/DLA KOGO.HEIC",
+    "bytes": 147446,
+    "small": "brief-actual/oferta-grupy-dla-kogo-small.webp",
+    "smallWidth": 540
+  },
+  "oferta-grupy-gdzie": {
+    "src": "brief-actual/oferta-grupy-gdzie.webp",
+    "width": 1440,
+    "height": 810,
+    "alt": "Widok z góry na teren festiwalu",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/GDZIE MOZEMY.jpg",
+    "bytes": 257760,
+    "small": "brief-actual/oferta-grupy-gdzie-small.webp",
+    "smallWidth": 680
+  },
+  "oferta-grupy-program": {
+    "src": "brief-actual/oferta-grupy-program.webp",
+    "width": 1440,
+    "height": 960,
+    "alt": "Uczestnicy tańczą przed sceną",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/CO MOZEMY ZORGANIZOWAC.jpg",
+    "bytes": 104958,
+    "small": "brief-actual/oferta-grupy-program-small.webp",
+    "smallWidth": 680
+  },
+  "oferta-grupy-galeria-01": {
+    "src": "brief-actual/oferta-grupy-galeria-01.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Uczestnicy z deskami przy brzegu",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/03C72C20-5636-406F-8D59-24FAE3271A31 2.HEIC",
+    "bytes": 116772,
+    "small": "brief-actual/oferta-grupy-galeria-01-small.webp",
+    "smallWidth": 540
+  },
+  "oferta-grupy-galeria-02": {
+    "src": "brief-actual/oferta-grupy-galeria-02.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Teren wydarzenia z lotu ptaka",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/1000028478.jpg",
+    "bytes": 207654,
+    "small": "brief-actual/oferta-grupy-galeria-02-small.webp",
+    "smallWidth": 680
+  },
+  "oferta-grupy-galeria-03": {
+    "src": "brief-actual/oferta-grupy-galeria-03.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Grupa na plaży",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/31DB7B64-2472-46A9-941D-FFABAD927A61 2.HEIC",
+    "bytes": 180094,
+    "small": "brief-actual/oferta-grupy-galeria-03-small.webp",
+    "smallWidth": 540
+  },
+  "oferta-grupy-galeria-04": {
+    "src": "brief-actual/oferta-grupy-galeria-04.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Wspólny posiłek pod zadaszeniem",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/52E4F15E-4034-4583-A177-F7930EA700DC 2.HEIC",
+    "bytes": 160292,
+    "small": "brief-actual/oferta-grupy-galeria-04-small.webp",
+    "smallWidth": 540
+  },
+  "oferta-grupy-galeria-05": {
+    "src": "brief-actual/oferta-grupy-galeria-05.webp",
+    "width": 733,
+    "height": 1100,
+    "alt": "Zajęcia w plenerze",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/98-DSC04646.jpg",
+    "bytes": 227220,
+    "small": "brief-actual/oferta-grupy-galeria-05-small.webp",
+    "smallWidth": 480
+  },
+  "oferta-grupy-galeria-06": {
+    "src": "brief-actual/oferta-grupy-galeria-06.webp",
+    "width": 733,
+    "height": 1100,
+    "alt": "Wieczorne spotkanie pod sceną",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/DSC_0047.jpg",
+    "bytes": 56754,
+    "small": "brief-actual/oferta-grupy-galeria-06-small.webp",
+    "smallWidth": 480
+  },
+  "oferta-grupy-galeria-07": {
+    "src": "brief-actual/oferta-grupy-galeria-07.webp",
+    "width": 733,
+    "height": 1100,
+    "alt": "Taniec na świeżym powietrzu",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/DSC_5275.jpg",
+    "bytes": 57694,
+    "small": "brief-actual/oferta-grupy-galeria-07-small.webp",
+    "smallWidth": 480
+  },
+  "oferta-grupy-galeria-08": {
+    "src": "brief-actual/oferta-grupy-galeria-08.webp",
+    "width": 733,
+    "height": 1100,
+    "alt": "Spotkanie przy kamperze",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/DSC_8815.jpg",
+    "bytes": 63902,
+    "small": "brief-actual/oferta-grupy-galeria-08-small.webp",
+    "smallWidth": 480
+  },
+  "oferta-grupy-galeria-09": {
+    "src": "brief-actual/oferta-grupy-galeria-09.webp",
+    "width": 733,
+    "height": 1100,
+    "alt": "Koncert na scenie",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/DSC_9367.jpg",
+    "bytes": 41154,
+    "small": "brief-actual/oferta-grupy-galeria-09-small.webp",
+    "smallWidth": 480
+  },
+  "oferta-grupy-galeria-10": {
+    "src": "brief-actual/oferta-grupy-galeria-10.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Uczestniczka przy ognisku",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/IMG_7298.JPG",
+    "bytes": 168096,
+    "small": "brief-actual/oferta-grupy-galeria-10-small.webp",
+    "smallWidth": 540
+  },
+  "oferta-grupy-galeria-11": {
+    "src": "brief-actual/oferta-grupy-galeria-11.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Spotkanie na trawie",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/IMG_9718.JPG",
+    "bytes": 127078,
+    "small": "brief-actual/oferta-grupy-galeria-11-small.webp",
+    "smallWidth": 540
+  },
+  "oferta-grupy-galeria-12": {
+    "src": "brief-actual/oferta-grupy-galeria-12.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Zajęcia z pierwszej pomocy",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#OFERTY DLA GRUP/do przewijania/Zdjęcie 20.07.2022, 11 17 43.jpg",
+    "bytes": 101364,
+    "small": "brief-actual/oferta-grupy-galeria-12-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-hero": {
+    "src": "brief-actual/zielone-szkoly-hero.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": "Grupa na plaży o zachodzie słońca",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/W TLE .HEIC",
+    "bytes": 412256,
+    "mobile": "brief-actual/zielone-szkoly-hero-small.webp"
+  },
+  "zielone-szkoly-opis": {
+    "src": "brief-actual/zielone-szkoly-opis.webp",
+    "width": 675,
+    "height": 1200,
+    "alt": "Uczestnicy z żaglami nad wodą",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/O ZIELONEJ SZKOLE.JPEG",
+    "bytes": 66692,
+    "small": "brief-actual/zielone-szkoly-opis-small.webp",
+    "smallWidth": 405
+  },
+  "zielone-szkoly-baza": {
+    "src": "brief-actual/zielone-szkoly-baza.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Domek LONGWAVE Home Spot w Jastarni",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/LONGWAVE HOME SPOT.HEIC",
+    "bytes": 104336,
+    "small": "brief-actual/zielone-szkoly-baza-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-posilek": {
+    "src": "brief-actual/zielone-szkoly-posilek.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Grupa przed zadaszoną przestrzenią LONGWAVE",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/WYZYWIENIE.JPEG",
+    "bytes": 77268,
+    "small": "brief-actual/zielone-szkoly-posilek-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-01": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-01.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Uczestnicy w kamizelkach z żaglami na brzegu",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_7442.JPG",
+    "bytes": 174980,
+    "small": "brief-actual/zielone-szkoly-atrakcje-01-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-02": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-02.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Gra na korcie",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_0820.JPG",
+    "bytes": 169214,
+    "small": "brief-actual/zielone-szkoly-atrakcje-02-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-03": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-03.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Projekcja dla grupy",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_1682.JPG",
+    "bytes": 88086,
+    "small": "brief-actual/zielone-szkoly-atrakcje-03-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-04": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-04.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Kolorowe hamaki na terenie bazy",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_1815.JPG",
+    "bytes": 273170,
+    "small": "brief-actual/zielone-szkoly-atrakcje-04-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-05": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-05.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Nauka obsługi żagla na brzegu",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_1821.JPG",
+    "bytes": 137548,
+    "small": "brief-actual/zielone-szkoly-atrakcje-05-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-06": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-06.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Zbiórka na boisku",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_2089.JPG",
+    "bytes": 120608,
+    "small": "brief-actual/zielone-szkoly-atrakcje-06-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-07": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-07.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Ćwiczenia z pierwszej pomocy",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_2585.JPG",
+    "bytes": 133446,
+    "small": "brief-actual/zielone-szkoly-atrakcje-07-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-08": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-08.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Grupa w sali kinowej",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_4456.JPG",
+    "bytes": 124256,
+    "small": "brief-actual/zielone-szkoly-atrakcje-08-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-09": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-09.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Zajęcia przy wspólnym stole",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_5929.JPG",
+    "bytes": 117626,
+    "small": "brief-actual/zielone-szkoly-atrakcje-09-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-10": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-10.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Grupa ćwiczy na boisku",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_6893.JPG",
+    "bytes": 92720,
+    "small": "brief-actual/zielone-szkoly-atrakcje-10-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-11": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-11.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Zabawa ruchowa na boisku",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_6908.jpg",
+    "bytes": 84182,
+    "small": "brief-actual/zielone-szkoly-atrakcje-11-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-12": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-12.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Grupa w kamizelkach na plaży",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_8624.JPG",
+    "bytes": 121328,
+    "small": "brief-actual/zielone-szkoly-atrakcje-12-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-atrakcje-13": {
+    "src": "brief-actual/zielone-szkoly-atrakcje-13.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Dwie osoby ćwiczą windsurfing",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ATRAKCJE/IMG_8861.JPG",
+    "bytes": 118958,
+    "small": "brief-actual/zielone-szkoly-atrakcje-13-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-01": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-01.webp",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Widok z góry na półwysep i zatokę",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/W TLE 2.HEIC",
+    "bytes": 467852,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-01-small.webp",
+    "smallWidth": 850
+  },
+  "zielone-szkoly-zakwaterowanie-02": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-02.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "Pokój z piętrowymi łóżkami",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/6B50344A-9E82-445F-86A6-9620A745B993.HEIC",
+    "bytes": 202052,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-02-small.webp",
+    "smallWidth": 680
+  },
+  "zielone-szkoly-zakwaterowanie-03": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-03.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Zadaszona strefa wypoczynku",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/04DE3FE1-BBE0-4A69-A1BD-30C9EFE68EB5.HEIC",
+    "bytes": 114430,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-03-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-04": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-04.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Drewniany pokój z łóżkami",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/20C2DCDA-FF05-49E9-89E7-6FB2A1E400F2 2.HEIC",
+    "bytes": 53456,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-04-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-05": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-05.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Jasny pokój z łóżkami piętrowymi",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/293EF742-EC25-4912-9F5E-EB803265C52B.JPG",
+    "bytes": 138454,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-05-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-06": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-06.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Strefa wspólna pod przeszklonym dachem",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/60B998DE-F7E8-44AB-8896-2F125A9FDE99.HEIC",
+    "bytes": 140272,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-06-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-07": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-07.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Pokój z łóżkami i oknem",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/6CFFB625-E72F-468C-B9A1-2CAFE3F9444E.HEIC",
+    "bytes": 145990,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-07-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-08": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-08.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Ławy w zadaszonej przestrzeni wspólnej",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/7FCA97E7-40F3-48BD-9149-74D3A98F9EAB.HEIC",
+    "bytes": 196434,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-08-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-09": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-09.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Zadaszona jadalnia",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/A2EDD4DD-3910-4844-AA90-2B26783379CE 2.HEIC",
+    "bytes": 127736,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-09-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-10": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-10.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Zewnętrzne przejście między domkami",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/A8F080DB-B7E6-4737-A83A-6680E6A59BC2.HEIC",
+    "bytes": 224126,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-10-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-11": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-11.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Drewniane przejście przy domkach",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/C3B3A445-54A7-4591-BD47-93F7CB961055.HEIC",
+    "bytes": 163736,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-11-small.webp",
+    "smallWidth": 540
+  },
+  "zielone-szkoly-zakwaterowanie-12": {
+    "src": "brief-actual/zielone-szkoly-zakwaterowanie-12.webp",
+    "width": 825,
+    "height": 1100,
+    "alt": "Wnętrze jednego z domków",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#ZIELONE SZKOLY/ZAKWATEROWANIE/F4E73890-4F1E-4B8B-B619-40AC93EB6962.HEIC",
+    "bytes": 231632,
+    "small": "brief-actual/zielone-szkoly-zakwaterowanie-12-small.webp",
+    "smallWidth": 540
+  },
+  "program-liderski-hero-grupa": {
+    "src": "brief-actual/program-liderski-hero-grupa.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": "Uczestnicy programu z deskami na wodzie",
+    "source": "materialy/d428b64d7f023bc0/oryginaly.zip#W TLE LIDERSKI.HEIC",
+    "bytes": 319916,
+    "mobile": "brief-actual/program-liderski-hero-grupa-small.webp"
   }
 }

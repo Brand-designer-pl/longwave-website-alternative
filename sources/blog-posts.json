@@ -8,7 +8,8 @@
       "pages/media-2d0ab7dd4029.webp"
     ],
     "source": "https://longwaveboards.com/szkolenia-surfingowe-nad-baltykiem/",
-    "videos": []
+    "videos": [],
+    "category": "sport"
   },
   {
     "slug": "oboz-surfingowy-dla-dzieci-okolice-hel-jastarnia",
@@ -20,7 +21,8 @@
       "pages/media-7338851543d2.webp"
     ],
     "source": "https://longwaveboards.com/oboz-surfingowy-dla-dzieci-okolice-hel-jastarnia/",
-    "videos": []
+    "videos": [],
+    "category": "camps"
   },
   {
     "slug": "oboz-sportowy-co-zabrac-nad-morze-lista-rzeczy",
@@ -32,7 +34,8 @@
       "pages/media-eafa862b40e8.webp"
     ],
     "source": "https://longwaveboards.com/oboz-sportowy-co-zabrac-nad-morze-lista-rzeczy/",
-    "videos": []
+    "videos": [],
+    "category": "camps"
   },
   {
     "slug": "obozy-dla-dzieci-nad-morzem-2026",
@@ -44,7 +47,8 @@
       "pages/media-10ea955e3814.webp"
     ],
     "source": "https://longwaveboards.com/obozy-dla-dzieci-nad-morzem-2026/",
-    "videos": []
+    "videos": [],
+    "category": "camps"
   },
   {
     "slug": "obozy-sportowe-dla-dzieci-oferta-2026",
@@ -56,7 +60,8 @@
       "pages/media-868c5a3de8a6.webp"
     ],
     "source": "https://longwaveboards.com/obozy-sportowe-dla-dzieci-oferta-2026/",
-    "videos": []
+    "videos": [],
+    "category": "camps"
   },
   {
     "slug": "sprawdzone-obozy-dla-dzieci-oferta-na-sezon-2026-longwave-camp",
@@ -68,7 +73,8 @@
       "pages/media-06bd97501167.webp"
     ],
     "source": "https://longwaveboards.com/sprawdzone-obozy-dla-dzieci-oferta-na-sezon-2026-longwave-camp/",
-    "videos": []
+    "videos": [],
+    "category": "camps"
   },
   {
     "slug": "obozy-windsurfingowe-oferta-2026",
@@ -80,7 +86,8 @@
       "pages/media-dbbb0cb43dae.webp"
     ],
     "source": "https://longwaveboards.com/obozy-windsurfingowe-oferta-2026/",
-    "videos": []
+    "videos": [],
+    "category": "sport"
   },
   {
     "slug": "obozy-mlodziezowe-kitesurfingowe-2026",
@@ -92,7 +99,8 @@
       "pages/media-b6a6b002cbe4.webp"
     ],
     "source": "https://longwaveboards.com/obozy-mlodziezowe-kitesurfingowe-2026/",
-    "videos": []
+    "videos": [],
+    "category": "sport"
   },
   {
     "slug": "kitesurfing-jastarnia",
@@ -104,7 +112,8 @@
       "pages/media-6c253ba1f0c4.webp"
     ],
     "source": "https://longwaveboards.com/kitesurfing-jastarnia/",
-    "videos": []
+    "videos": [],
+    "category": "sport"
   },
   {
     "slug": "przygotuj-sie-do-sezonu-z-longwave-camp",
@@ -116,7 +125,8 @@
       "pages/media-211cd49c82e1.webp"
     ],
     "source": "https://longwaveboards.com/przygotuj-sie-do-sezonu-z-longwave-camp/",
-    "videos": []
+    "videos": [],
+    "category": "camps"
   },
   {
     "slug": "nasz-kamper-vw-w-teledysku",
@@ -131,7 +141,8 @@
     "videos": [
       "https://www.youtube.com/watch?v=Uho7xyVcG5c",
       "https://www.youtube.com/watch?v=4iOV3hSoY60"
-    ]
+    ],
+    "category": "boards"
   },
   {
     "slug": "relacja-z-longwave-camps-2024",
@@ -148,7 +159,8 @@
       "https://www.youtube.com/watch?v=5mpT0Sbeves",
       "https://www.youtube.com/watch?v=aUKJKyGi_Vs",
       "https://www.youtube.com/watch?v=tmrgiU_d-6E"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "iv-edycja-rozpoczecie-sezonu-z-longwave-camp-laczymy-pokolenia-2024",
@@ -162,7 +174,8 @@
     "source": "https://longwaveboards.com/iv-edycja-rozpoczecie-sezonu-z-longwave-camp-laczymy-pokolenia-2024/",
     "videos": [
       "https://www.youtube.com/watch?v=4iOV3hSoY60"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "relacja-z-longwave-camps-2023",
@@ -179,7 +192,8 @@
       "https://www.youtube.com/watch?v=40tnDakPSrk",
       "https://www.youtube.com/watch?v=uom6AzxLtcc",
       "https://www.youtube.com/watch?v=xAmiDJ68K3g"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "iii-edycja-rozpoczecie-sezonu-z-longwave-camp-laczymy-pokolenia",
@@ -193,7 +207,8 @@
     "source": "https://longwaveboards.com/iii-edycja-rozpoczecie-sezonu-z-longwave-camp-laczymy-pokolenia/",
     "videos": [
       "https://www.youtube.com/watch?v=FQFD3DhExT4"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "podsumowanie-roku-2022",
@@ -210,7 +225,8 @@
       "https://www.youtube.com/watch?v=WwXh73qloP4",
       "https://www.youtube.com/watch?v=bpeToWWax9I",
       "https://www.youtube.com/watch?v=7Kd4bq7Dk_Y"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "relacja-z-longwave-camps-2022",
@@ -226,7 +242,8 @@
       "https://www.youtube.com/watch?v=bpeToWWax9I",
       "https://www.youtube.com/watch?v=7Kd4bq7Dk_Y",
       "https://www.youtube.com/watch?v=8nMGELaGzXw"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "boze-cialo-2021-rozpoczecie-sezonu-z-longwave-camp",
@@ -239,7 +256,8 @@
     "source": "https://longwaveboards.com/boze-cialo-2021-rozpoczecie-sezonu-z-longwave-camp/",
     "videos": [
       "https://www.youtube.com/watch?v=KT11d9EQZnk"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "podsumowanie-roku-2021",
@@ -256,7 +274,8 @@
       "https://www.youtube.com/watch?v=n7ItscsjYs8",
       "https://www.youtube.com/watch?v=JfIC1NorD8g",
       "https://www.youtube.com/watch?v=sEj7wZc_Hy8"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "relacja-z-longwave-camps-2021",
@@ -272,7 +291,8 @@
       "https://www.youtube.com/watch?v=JfIC1NorD8g",
       "https://www.youtube.com/watch?v=sEj7wZc_Hy8",
       "https://www.youtube.com/watch?v=-T3XAn2vk0w"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "relacja-z-longwave-camps-2020-2",
@@ -286,7 +306,8 @@
     "videos": [
       "https://www.youtube.com/watch?v=ty1lV8Mrf9Y",
       "https://www.youtube.com/watch?v=srwdlSk3sVQ"
-    ]
+    ],
+    "category": "reports"
   },
   {
     "slug": "odcinek-5-media-o-nas",
@@ -297,7 +318,8 @@
       "pages/media-82d3709511b7.webp"
     ],
     "source": "https://longwaveboards.com/odcinek-5-media-o-nas/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "odcinek-4-trucki-by-longwave-boards",
@@ -308,7 +330,8 @@
       "pages/media-814b6170a8fc.webp"
     ],
     "source": "https://longwaveboards.com/odcinek-4-trucki-by-longwave-boards/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "odcinek-3-technologie-z-cyklu-poznajemy-deski-longwave-boards",
@@ -319,7 +342,8 @@
       "pages/media-11dcc5b67123.webp"
     ],
     "source": "https://longwaveboards.com/odcinek-3-technologie-z-cyklu-poznajemy-deski-longwave-boards/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "odcinek-2-deski-longwave-boards",
@@ -330,7 +354,8 @@
       "pages/media-f158024fe35f.webp"
     ],
     "source": "https://longwaveboards.com/odcinek-2-deski-longwave-boards/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "odcinek-1-deski-longwave-boards",
@@ -341,7 +366,8 @@
       "pages/media-169680ad5970.webp"
     ],
     "source": "https://longwaveboards.com/odcinek-1-deski-longwave-boards/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "longwave-van-w-dzien-dobry-tvn",
@@ -352,7 +378,8 @@
       "pages/media-e80517c17561.webp"
     ],
     "source": "https://longwaveboards.com/longwave-van-w-dzien-dobry-tvn/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "etap-1-eltonthevan-zerowaste",
@@ -363,7 +390,8 @@
       "pages/media-574750a69876.webp"
     ],
     "source": "https://longwaveboards.com/etap-1-eltonthevan-zerowaste/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "kolekcja-surfing-in-the-city-summer-trip-dlaczego",
@@ -374,7 +402,8 @@
       "pages/media-df4a4c7424a5.webp"
     ],
     "source": "https://longwaveboards.com/kolekcja-surfing-in-the-city-summer-trip-dlaczego/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "proces-projektowy-krok-po-kroku-na-przykladzie-wspolpracy-longwave-z-mindsailors-cz-3",
@@ -385,7 +414,8 @@
       "pages/media-78bc2b43e5f4.webp"
     ],
     "source": "https://longwaveboards.com/proces-projektowy-krok-po-kroku-na-przykladzie-wspolpracy-longwave-z-mindsailors-cz-3/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "proces-projektowy-krok-po-kroku-na-przykladzie-wspolpracy-longwave-z-mindsailors-cz-2",
@@ -396,7 +426,8 @@
       "pages/media-14fdc861ba5e.webp"
     ],
     "source": "https://longwaveboards.com/proces-projektowy-krok-po-kroku-na-przykladzie-wspolpracy-longwave-z-mindsailors-cz-2/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   },
   {
     "slug": "proces-projektowy-krok-po-kroku-na-przykladzie-wspolpracy-longwave-z-mindsailors-cz-1",
@@ -407,6 +438,7 @@
       "pages/media-402f6195e334.webp"
     ],
     "source": "https://longwaveboards.com/proces-projektowy-krok-po-kroku-na-przykladzie-wspolpracy-longwave-z-mindsailors-cz-1/",
-    "videos": []
+    "videos": [],
+    "category": "boards"
   }
 ]
