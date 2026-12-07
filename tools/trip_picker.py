@@ -97,4 +97,7 @@ def render(terms, today=None):
         '<p class="trip-picker-empty" data-trip-empty' + (' hidden' if cards else '') + '>'
         'Brak opublikowanych terminów w tym wyborze.</p>'
         '<ul class="trip-picker-grid" aria-label="Oferty wyjazdów">' + ''.join(cards) + '</ul>'
+        '<dialog class="trip-picker-dialog" aria-labelledby="trip-picker-dialog-title">'
+        '<form method="dialog" class="trip-picker-dialog-bar"><button type="submit" autofocus>Zamknij</button></form>'
+        '<div class="trip-picker-dialog-content"></div></dialog>'
     )

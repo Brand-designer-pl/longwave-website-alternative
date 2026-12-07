@@ -57,3 +57,34 @@ if (filters) {
   status.hidden = false;
   updateTrips();
 }
+
+const tripDialog = document.querySelector('.trip-picker-dialog');
+if (tripDialog && typeof tripDialog.showModal === 'function') {
+  const content = tripDialog.querySelector('.trip-picker-dialog-content');
+  let opener = null;
+
+  document.querySelectorAll('.trip-picker-card-summary').forEach(summary => {
+    summary.setAttribute('aria-haspopup', 'dialog');
+    summary.addEventListener('click', event => {
+      event.preventDefault();
+      opener = summary;
+      const image = summary.querySelector('img').cloneNode();
+      image.loading = 'eager';
+
+      const title = document.createElement('h2');
+      title.id = 'trip-picker-dialog-title';
+      title.textContent = summary.querySelector('strong').textContent;
+
+      const details = summary.nextElementSibling.cloneNode(true);
+      details.querySelectorAll('[data-trip-start][hidden]').forEach(term => term.remove());
+      content.replaceChildren(image, title, details);
+      tripDialog.showModal();
+      tripDialog.scrollTop = 0;
+    });
+  });
+
+  tripDialog.addEventListener('close', () => {
+    opener?.focus({preventScroll: true});
+    opener = null;
+  });
+}
