@@ -3,11 +3,30 @@ if (filters) {
   const place = filters.elements.namedItem('place');
   const from = filters.elements.namedItem('from');
   const to = filters.elements.namedItem('to');
+  const sort = filters.elements.namedItem('sort');
   const terms = [...document.querySelectorAll('[data-trip-place]')];
+  const list = document.querySelector('.trip-picker-terms');
+  const collator = new Intl.Collator('pl', {sensitivity: 'base'});
+  const sortFields = {place: 'tripLocality', category: 'tripCategory'};
+  let order = 'date';
+
+  function reorderTrips() {
+    if (sort.value === order) return;
+    order = sort.value;
+    const field = sortFields[order];
+    const sorted = terms.slice();
+    if (field) {
+      sorted.sort((a, b) => collator.compare(a.dataset[field], b.dataset[field]) ||
+        a.dataset.tripStart.localeCompare(b.dataset.tripStart));
+    }
+    list.append(...sorted);
+  }
+
   const status = document.querySelector('[data-trip-status]');
   const empty = document.querySelector('[data-trip-empty]');
 
   function updateTrips() {
+    reorderTrips();
     const invalid = from.value && to.value && from.value > to.value;
     to.setAttribute('aria-invalid', String(Boolean(invalid)));
     let count = 0;
