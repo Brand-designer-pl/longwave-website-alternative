@@ -1,8 +1,16 @@
 const filters = document.querySelector('[data-trip-filters]');
 if (filters) {
-  const {place, category, from, to, sort} = filters.elements;
+  const {q, place, category, from, to, sort} = filters.elements;
   const grid = document.querySelector('.trip-picker-grid');
+  const normalizeSearch = value => value.toLocaleLowerCase('pl').normalize('NFD')
+    .replace(/\p{M}/gu, '').replace(/ł/g, 'l').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   const offers = [...grid.children].map(card => ({
+    search: normalizeSearch([
+      card.querySelector('.trip-picker-card-copy small').textContent,
+      card.querySelector('.trip-picker-card-copy strong').textContent,
+      card.dataset.tripLocality,
+      card.querySelector('.trip-picker-card-details p')?.textContent || '',
+    ].join(' ')),
     card,
     categories: JSON.parse(card.dataset.tripCategories),
     dates: [...card.querySelectorAll('[data-trip-start]')],
@@ -17,9 +25,11 @@ if (filters) {
     const invalid = from.value && to.value && from.value > to.value;
     to.setAttribute('aria-invalid', String(Boolean(invalid)));
     const visible = [];
+    const query = normalizeSearch(q.value);
     for (const offer of offers) {
-      const {card, categories, dates, nextDate} = offer;
+      const {card, categories, dates, nextDate, search} = offer;
       const matchesOffer = !invalid &&
+        (!query || search.startsWith(query) || search.includes(' ' + query)) &&
         (!place.value || card.dataset.tripPlace === place.value) &&
         (!category.value || categories.includes(category.value));
       let firstDate = '';

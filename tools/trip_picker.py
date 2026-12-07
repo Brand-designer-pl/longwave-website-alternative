@@ -81,6 +81,8 @@ def render(terms, today=None):
     )
     return (
         '<form class="trip-picker-filters" data-trip-filters hidden>'
+        '<label class="trip-picker-search"><span id="trip-picker-search-label">Szukaj wyjazdu</span>'
+        '<input type="search" name="q" aria-labelledby="trip-picker-search-label" placeholder="Np. Jastarnia lub windsurfing"></label>'
         '<label>Miejsce<select name="place"><option value="">Wszystkie miejsca</option>'
         + options + '</select></label>'
         '<label><span id="trip-picker-category">Kategoria</span><select name="category" aria-labelledby="trip-picker-category"><option value="">Wszystkie kategorie</option>'
