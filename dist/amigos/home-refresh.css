@@ -114,8 +114,8 @@
 .instagram-grid a>img{position:absolute;inset:0}
 @media(max-width:700px){.instagram-grid a,.instagram-grid a:nth-child(even),.instagram-grid a:nth-child(3n+2){aspect-ratio:3/4}.brand-decoration-sun{width:85px;top:0;right:5%}}
 
-/* Paint the native video poster immediately while the complete movie buffers. */
-.home-refresh .hero-film[poster]{opacity:1}
+/* Keep the responsive picture visible until the background video plays. */
+.home-refresh .hero-film.is-playing{opacity:1}
 
 /* Keep glass CTA text and animated fills in the homepage black palette. */
 .home-refresh :is(.pill,.account-link,.film-control,.round-arrow){--button-fill:var(--contrast)}

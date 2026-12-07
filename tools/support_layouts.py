@@ -40,9 +40,7 @@ def render_support(p, hero, photo, pill, arrow):
   body+='<div class="wrap club-panorama">'+image('wide')+'</div>'+note(p['sections'][1])
  elif kind=='contact':
   body+='<section class="wrap section contact-desk" id="szczegoly"><div>'+heading(p['heading'],'Najprościej — bezpośrednio')+'<a class="contact-email" href="mailto:info@longwaveboards.com">info@<wbr>longwaveboards.com'+arrow+'</a>'+pill(r,'+48 882 334 889','tel:+48882334889')+'</div><div class="story-copy">'+paragraphs()+'</div></section>'
-  s=p['sections'][0]
-  body+='<section class="contact-topics" id="'+E(s['id'])+'"><div class="wrap section"><div class="contact-topic-heading">'+heading(s['title'],'Wybierz temat')+'<p>'+E(s['text'])+'</p></div><div class="contact-topic-grid">'+''.join('<a class="contact-topic" href="'+E(it['href'],quote=True)+'"><span class="kicker">'+f'{i+1:02}'+'</span><div><h3>'+E(it['title'])+'</h3><p>'+E(it['text'])+'</p><span class="topic-label">'+E(it['label'])+'</span></div>'+arrow+'</a>' for i,it in enumerate(s['items']))+'</div></div></section>'
-  body+='<section class="wrap section contact-photo-row">'+image('wide')+'<div>'+heading('Do zobaczenia nad wodą.','LONGWAVE')+'<p>Na wyjeździe, podczas wydarzenia albo w naszym Home Spocie. Zacznijmy od rozmowy.</p></div></section>'
+  body+='<section class="wrap section contact-photo-row">'+image('wide')+'<div>'+heading('Do zobaczenia na wyjeździe.','LONGWAVE')+'<p>Na wyjeździe, podczas wydarzenia albo w naszym Home Spocie. Zacznijmy od rozmowy.</p></div></section>'
  elif kind=='answers':
   body+='<section class="wrap section answer-guide" id="szczegoly"><aside class="answer-aside">'+heading(p['heading'],'Przewodnik przed wyjazdem')+image('portrait',caption=False)+'<nav aria-label="Kategorie pytań"><a href="#faq-wyjazdy">Wyjazdy i zapisy '+arrow+'</a><a href="#faq-noclegi">Noclegi '+arrow+'</a><a href="#faq-nowy-spot">Home Spot 2.0 '+arrow+'</a></nav></aside><div class="answer-content"><div class="story-copy">'+paragraphs()+'</div><div id="pytania">'
   for start,end,id_,title in [(0,7,'faq-wyjazdy','Wyjazdy i zapisy'),(7,10,'faq-noclegi','Noclegi'),(10,11,'faq-nowy-spot','Home Spot 2.0')]:

@@ -1,15 +1,7 @@
 {
   "groups": {
     "Obozy dla dzieci i młodzieży": {
-      "file": "places/lazy-grupa-small.webp",
-      "position": "50% 50%"
-    },
-    "Wyjazdy dla każdego": {
-      "file": "places/rodos-ekipa-small.webp",
-      "position": "50% 50%"
-    },
-    "Eventy": {
-      "file": "places/festiwal-taniec.webp",
+      "file": "places/lazy-grupa.webp",
       "position": "50% 50%"
     },
     "Noclegi Jastarnia": {
@@ -21,17 +13,25 @@
       "position": "50% 50%"
     },
     "O LONGWAVE": {
-      "file": "places/historia-razem-small.webp",
+      "file": "places/historia-razem.webp",
+      "position": "50% 50%"
+    },
+    "Wyjazdy dla dorosłych i rodzin": {
+      "file": "places/rodos-ekipa.webp",
+      "position": "50% 50%"
+    },
+    "Dla grup i organizatorów": {
+      "file": "places/festiwal-taniec.webp",
       "position": "50% 50%"
     }
   },
   "links": {
     "#wyjazdy": {
-      "file": "places/jastarnia-ekipa-small.webp",
+      "file": "places/jastarnia-ekipa.webp",
       "position": "50% 50%"
     },
     "wyjazdy/lazy/": {
-      "file": "places/lazy-longboard-small.webp",
+      "file": "places/lazy-longboard.webp",
       "position": "50% 42%"
     },
     "wyjazdy/jastarnia/": {
@@ -43,7 +43,7 @@
       "position": "55% 50%"
     },
     "wyjazdy/rodos/": {
-      "file": "places/rodos-windsurf-small.webp",
+      "file": "places/rodos-windsurf.webp",
       "position": "50% 50%"
     },
     "wyjazdy/festiwal-longwave/": {
@@ -51,19 +51,19 @@
       "position": "50% 50%"
     },
     "wyjazdy/rejsy-chorwacja/": {
-      "file": "places/sailing-maj-katamaran-small.webp",
+      "file": "places/sailing-maj-katamaran.webp",
       "position": "50% 50%"
     },
     "wyjazdy/rodos-dla-kazdego/": {
-      "file": "places/rodos-ekipa-small.webp",
+      "file": "places/rodos-ekipa.webp",
       "position": "50% 50%"
     },
     "eventy/dla-firm/": {
-      "file": "places/festiwal-ruch-small.webp",
+      "file": "places/festiwal-ruch.webp",
       "position": "50% 38%"
     },
     "eventy/zielone-szkoly/": {
-      "file": "places/lazy-ruch-small.webp",
+      "file": "places/lazy-ruch.webp",
       "position": "50% 50%"
     },
     "eventy/": {
@@ -87,35 +87,39 @@
       "position": "50% 62%"
     },
     "o-longwave/": {
-      "file": "places/historia-razem-small.webp",
+      "file": "places/historia-razem.webp",
       "position": "50% 50%"
     },
     "o-longwave/bezpieczenstwo/": {
-      "file": "places/rodos-przygotowanie-small.webp",
+      "file": "places/rodos-przygotowanie.webp",
       "position": "40% 42%"
     },
     "o-longwave/club/": {
-      "file": "places/community-zachod-small.webp",
+      "file": "places/community-zachod.webp",
       "position": "50% 50%"
     },
     "o-longwave/program-liderski/": {
-      "file": "places/lazy-nauka-small.webp",
+      "file": "transfer-20261207/liderzy-hero.jpg",
       "position": "50% 40%"
     },
     "blog/": {
-      "file": "places/rodos-zachod-small.webp",
+      "file": "transfer-20261207/blog-hero.jpg",
       "position": "50% 50%"
     },
     "o-longwave/opinie/": {
-      "file": "places/jastarnia-wspomnienia-small.webp",
+      "file": "transfer-20261207/opinie-hero.jpg",
       "position": "50% 50%"
     },
     "faq/": {
-      "file": "places/jastarnia-relaks-small.webp",
+      "file": "transfer-20261207/faq-hero.jpg",
       "position": "50% 40%"
     },
     "kontakt/": {
-      "file": "places/festiwal-kamper.webp",
+      "file": "transfer-20261207/kontakt-hero.jpg",
+      "position": "50% 50%"
+    },
+    "wyjazdy/obozy-dla-dzieci/": {
+      "file": "places/lazy-grupa.webp",
       "position": "50% 50%"
     }
   }

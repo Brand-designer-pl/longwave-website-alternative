@@ -162,3 +162,8 @@ body .brief-value-track > .why-slide h3 {
     max-height: min(800px, calc(100svh - 100px));
   }
 }
+
+.brief-program-steps { display: grid; gap: 12px; }
+.brief-program-steps details { padding: 16px 20px; border: 1px solid currentColor; border-radius: 14px; }
+.brief-program-steps summary { cursor: pointer; font-weight: 700; }
+.brief-program-steps details > p:first-of-type { margin-top: 12px; }

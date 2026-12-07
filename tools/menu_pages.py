@@ -10,7 +10,7 @@ APP_DEPTH_VERSION=hashlib.sha256((SITE/'app-depth.css').read_bytes()).hexdigest(
 EDITORIAL_VERSION='editorial-'+hashlib.sha256((SITE/'editorial.js').read_bytes()).hexdigest()[:12]
 MENU_PHOTOS=json.loads((ROOT/'sources/menu-photos.json').read_text())
 ARROW='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20C8 18 13 11 20 4M9 4C13 5 17 4 20 4C19 8 20 12 19 15"/></svg>'
-MENU=[('Obozy dla dzieci i młodzieży',[('Kalendarz','#wyjazdy'),('Łazy','wyjazdy/lazy/'),('Jastarnia','wyjazdy/jastarnia/'),('Dąbki','wyjazdy/dabki/'),('Grecja','wyjazdy/rodos/')]),('Wyjazdy dla każdego',[('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/'),('Grecja Rodos','wyjazdy/rodos-dla-kazdego/')]),('Eventy',[('Oferty dla grup','eventy/dla-firm/'),('Zielone szkoły','eventy/zielone-szkoly/'),('Wydarzenia','eventy/')]),('Noclegi Jastarnia',[('LONGWAVE Home Spot','noclegi/home-spot-jastarnia/'),('LONGWAVE Home Spot 2.0','noclegi/home-spot-2-0/')]),('Sklep i LONGWAVE Boards',[('Merch','https://sklep.longwaveboards.com/'),('Deski LONGWAVE','sklep-i-boards/boards/')]),('O LONGWAVE',[('Nasza historia','o-longwave/'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/'),('Community','o-longwave/club/'),('Program liderski','o-longwave/program-liderski/'),('Blog','blog/'),('Opinie','o-longwave/opinie/'),('FAQ','faq/'),('Kontakt','kontakt/')])]
+MENU=[('Obozy dla dzieci i młodzieży',[('Wszystkie obozy','wyjazdy/obozy-dla-dzieci/'),('Kalendarz','#wyjazdy'),('Łazy','wyjazdy/lazy/'),('Jastarnia','wyjazdy/jastarnia/'),('Dąbki','wyjazdy/dabki/'),('Grecja','wyjazdy/rodos/')]),('Wyjazdy dla dorosłych i rodzin',[('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/'),('Grecja Rodos','wyjazdy/rodos/')]),('Dla grup i organizatorów',[('Oferta dla grup','eventy/dla-firm/'),('Zielone szkoły','eventy/zielone-szkoly/')]),('Noclegi Jastarnia',[('LONGWAVE Home Spot','noclegi/home-spot-jastarnia/'),('LONGWAVE Home Spot 2.0','noclegi/home-spot-2-0/')]),('Sklep i LONGWAVE Boards',[('Merch','https://sklep.longwaveboards.com/'),('Deski LONGWAVE','sklep-i-boards/boards/')]),('O LONGWAVE',[('Nasza historia','o-longwave/'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/'),('Community','o-longwave/club/'),('Program liderski','o-longwave/program-liderski/'),('Blog','blog/'),('Opinie','o-longwave/opinie/'),('FAQ','faq/'),('Kontakt','kontakt/')])]
 ICONS=[ '<path d="M3 15c3-5 6 5 9 0s6 5 9 0M3 20c3-5 6 5 9 0s6 5 9 0M12 3v9m-5-5 5-4 5 4"/>', '<path d="m3 11 9-8 9 8v10H3Zm6 10v-8h6v8"/>', '<circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M20 4l-2 2M6 18l-2 2"/>', '<circle cx="9" cy="7" r="3"/><path d="M3 21v-4a6 6 0 0 1 12 0v4m2-17a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2"/>' ]
 def feature_icon(title,index):
  text=title.casefold()
@@ -69,7 +69,10 @@ def section(route,s,i):
    if b['type']=='h3':
     current={'title':b['text'],'blocks':[]};steps.append(current)
    elif current:current['blocks'].append(b)
-  content='<ol class="brief-steps">'+''.join('<li><h3>'+E(x['title'])+'</h3>'+copy(x['blocks'])+'</li>' for x in steps)+'</ol>'
+  if s.get('collapsibleSteps'):
+   content='<div class="brief-program-steps">'+''.join('<details><summary>'+E(step['title'])+'</summary>'+copy(step['blocks'])+'</details>' for step in steps)+'</div>'
+  else:
+   content='<ol class="brief-steps">'+''.join('<li><h3>'+E(x['title'])+'</h3>'+copy(x['blocks'])+'</li>' for x in steps)+'</ol>'
  if kind=='prices' and s.get('priceOptions'):
   content='<div class="brief-price-options">'+''.join('<article><p class="kicker">'+E(x['date'])+'</p><h3>'+E(x['label'])+'</h3><p>Cena regularna: '+E(x['regular'])+' zł / osoba</p><strong>'+E(x['promo'])+' zł</strong><p>Cena promocyjna za osobę</p></article>' for x in s['priceOptions'])+'</div>'
  if kind=='day':content='<div class="brief-day">'+content+'</div>'
@@ -144,6 +147,7 @@ def build():
    video=p['heroVideo'];base=prefix(r)+'../assets/signed-43679/'+video
    player=f'<video class="hero-film" data-desktop-src="{base}-desktop.mp4" data-mobile-src="{base}-mobile.mp4" data-start="{4 if video=="prasonisi" else 0}" poster="{base}-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video>'
    if video=='prasonisi':
+    player=player.replace('-poster.webp','-poster-hq.webp')
     player=player.replace('-desktop.mp4','-hq-desktop.mp4').replace('-mobile.mp4','-hq-mobile.mp4').replace('data-start="4"','data-start="0"')
     player=player.replace(' muted ',f' data-desktop-webm="{base}-hq-desktop.webm" data-mobile-webm="{base}-hq-mobile.webm" muted ')
    body=body.replace('<div class="brief-hero-veil">',player+'<div class="brief-hero-veil">')

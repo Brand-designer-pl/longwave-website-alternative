@@ -113,7 +113,6 @@ def hero(route,title,kicker,lead,img):
  if page.get('gallery') or page.get('design',{}).get('galleryAnchor') or len(post.get('images',[]))>1:jumps.append(('#galeria','Galeria'))
  if page.get('sections') and route!='kontakt':jumps.append(('#'+page['sections'][0]['id'],'Informacje'))
  if page.get('faq'):jumps.append(('#pytania','Pytania i odpowiedzi'))
- if route=='kontakt':jumps.append(('#wybierz-temat','Kontakt'))
  if page.get('offers'):jumps.append(('#terminy','Terminy wyjazdów'))
  if page.get('cta'):jumps.append(('#kontakt-strony','Kontakt' if page['cta'][1].startswith(('mailto:','kontakt')) else 'Aplikacja' if page['cta'][1].startswith(APP) else 'Przejdź do sklepu'))
  markup+='<nav class="content-jump" aria-label="Na tej stronie"><div class="wrap">'+''.join(f'<a href="{url}">{label}</a>' for url,label in jumps)+'</div></nav>'
@@ -150,8 +149,8 @@ def build():
   if p['offers']:body+='<section class="wrap section content-offers" id="terminy"><p class="kicker">Wybierz swój termin</p><h2>Najbliższe wyjazdy.</h2><div class="offers-grid" id="content-offers-track" data-offers-track role="region" aria-label="Terminy wyjazdów" data-offer-group="'+p['offers']+'"><!-- CONTENT_OFFERS_START -->'+offer_markup(r,p['offers'])+'<!-- CONTENT_OFFERS_END --></div>'+CONTROLS+'</section>'
   if p['cta']:body+='<section class="content-callout" id="kontakt-strony"><div class="wrap section"><p class="kicker">Zróbmy kolejny krok</p><h2>'+E(p['cta'][0])+'.</h2>'+pill(r,p['cta'][0],p['cta'][1])+'</div></section>'
   body+=related(r,p['related']);shell(r,p['kicker'],p['lead'],body)
- r='blog';body=hero(r,'Historie znad wody.','Blog i poradnik','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','transfer-20261207/blog-hero.jpg')
- body+='<section class="wrap section" id="szczegoly"><p class="kicker">Archiwum LONGWAVE</p><h2>Czytaj we własnym tempie.</h2><div class="content-cards blog-cards">'
+ r='blog';body=hero(r,'Blog LONGWAVE – obozy, podróże i sporty wodne','OFFLINE IS THE LUXURY','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','transfer-20261207/blog-hero.jpg')
+ body+='<section class="wrap section" id="szczegoly"><h2>Archiwum LONGWAVE</h2><div class="content-cards blog-cards">'
  for p in POSTS:
   body+=f'<a class="content-card" href="{p["slug"]}/">{photo(r,p["images"][0],p["title"])}<div><time datetime="{p["date"]}">{p["date"]}</time><h3>{E(p["title"])}</h3>{ARROW}</div></a>'
  body+='</div></section>';shell(r,'Blog i poradnik','Relacje z wyjazdów, historie LONGWAVE i poradniki dla uczestników oraz rodziców.',body)

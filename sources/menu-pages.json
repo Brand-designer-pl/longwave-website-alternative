@@ -1476,27 +1476,39 @@
             },
             {
               "type": "p",
-              "text": "Dla młodzieży 14+, dorosłych i rodzin, które lubią aktywnie spędzać czas."
+              "text": "Nie trzeba mieć dużego doświadczenia ani świetnie pływać na windsurfingu, żeby pojechać z nami do Grecji."
             },
             {
               "type": "p",
-              "text": "Nie musisz umieć pływać na windsurfingu ani wing foilu, żeby pojechać z nami do Grecji!"
+              "text": "To miejsce zarówno dla osób, które chcą rozpocząć swoją przygodę ze sportami wodnymi, jak i tych, którzy mają już za sobą wiele godzin na desce i marzą o kolejnym poziomie."
             },
             {
               "type": "p",
-              "text": "Zapraszamy zarówno osoby początkujące, które chcą rozpocząć swoją przygodę, jak i tych, którzy mają już doświadczenie i marzą o kolejnym poziomie."
+              "text": "Zapraszamy:"
             },
             {
               "type": "p",
-              "text": "Grupy dobieramy według umiejętności, dzięki czemu każdy może pracować nad własnymi celami."
+              "text": "Dorosłych którzy chcą zrobić progres i spędzić wakacje w świetnym towarzystwie."
+            },
+            {
+              "type": "li",
+              "text": "Pary i przyjaciół szukających aktywnego wyjazdu z czasem na relaks."
+            },
+            {
+              "type": "li",
+              "text": "Rodziny które chcą połączyć wspólne wakacje ze sportową zajawką."
+            },
+            {
+              "type": "li",
+              "text": "Młodzież od 14 lat chcącą rozwijać umiejętności na wodzie."
+            },
+            {
+              "type": "li",
+              "text": "Grupy szkoleniowe dobieramy do poziomu umiejętności uczestników."
             },
             {
               "type": "p",
-              "text": "Pierwszy ślizg? Start z wody? Pewniejsze starty? A może po prostu więcej swobody na wodzie?"
-            },
-            {
-              "type": "p",
-              "text": "Każdy progres się liczy!"
+              "text": "Nie każdy musi mieć takie same cele. Ważne, żeby wspólnie dobrze spędzić ten czas!"
             }
           ],
           "image": "signed-a5f9df9efdc4",
@@ -5098,7 +5110,7 @@
       "intro": [
         {
           "type": "p",
-          "text": "Od garażu do świata LONGWAVE!"
+          "text": "Poznajmy się"
         },
         {
           "type": "p",
@@ -5110,7 +5122,7 @@
         },
         {
           "type": "p",
-          "text": "A w tym wszystkim najlepsze jest to, że tę historię tworzymy razem z Wami!"
+          "text": "A w tym wszystkim najlepsze jest to, że tę historię tworzymy razem."
         }
       ],
       "hero": "historia-pasja",
@@ -5178,23 +5190,31 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Nie jesteśmy osobami, które tylko wymyślają projekt i obserwują jego realizację z daleka."
+              "text": "Za każdym naszym projektem kryje się naprawdę sporo pracy i przygotowań."
             },
             {
               "type": "p",
-              "text": "Jesteśmy w tym wszystkim całym sercem."
+              "text": "A my lubimy być w tym wszystkim od początku do końca!"
             },
             {
               "type": "p",
-              "text": "Rozmawiamy z Wami przez telefon, odpowiadamy na wiadomości, tworzymy treści, planujemy kolekcje, projektujemy nowe rzeczy, ustalamy programy i dopracowujemy kolejne pomysły."
+              "text": "To z nami rozmawiacie przez telefon, wymieniacie wiadomości i planujecie swoje wyjazdy."
             },
             {
               "type": "p",
-              "text": "A później jesteśmy fizycznie na naszych obozach i eventach."
+              "text": "Na co dzień tworzymy treści, projektujemy kolekcje, ustalamy programy obozów, organizujemy eventy i dopracowujemy kolejne pomysły."
             },
             {
               "type": "p",
-              "text": "Od pierwszej koncepcji, przez projektowanie i organizację, aż po ostatnie lampki zawieszone na miejscu."
+              "text": "Czasem mamy wrażenie, że doba mogłaby mieć trochę więcej godzin! ;)"
+            },
+            {
+              "type": "p",
+              "text": "A kiedy przychodzi czas realizacji? Jesteśmy na miejscu razem z Wami!"
+            },
+            {
+              "type": "p",
+              "text": "Od pierwszych szkiców i rozmów, przez miesiące przygotowań, aż po ostatnie lampki zawieszone przed wspólnym wieczorem."
             },
             {
               "type": "p",
@@ -5606,7 +5626,7 @@
     },
     {
       "route": "o-longwave/bezpieczenstwo",
-      "title": "Bezpieczeństwo",
+      "title": "Bezpieczeństwo przede wszystkim",
       "kicker": "BEZPIECZEŃSTWO Z LONGWAVE",
       "intro": [
         {
@@ -5659,7 +5679,7 @@
       ],
       "sections": [
         {
-          "title": "JESTEŚMY BIUREM PODRÓŻY  I TRAKTUJEMY TO POWAŻNIE",
+          "title": "JESTEŚMY BIUREM PODRÓŻY",
           "blocks": [
             {
               "type": "p",
@@ -6110,7 +6130,7 @@
       "intro": [
         {
           "type": "p",
-          "text": "Z obozowicza do KADRY LONGWAVE!"
+          "text": "Od uczestnika do kadry LONGWAVE"
         },
         {
           "type": "p",
@@ -6158,7 +6178,7 @@
       ],
       "sections": [
         {
-          "title": "O PROGRAMIE - CZAS NA KOLEJNY KROK!",
+          "title": "Czas na kolejny krok",
           "blocks": [
             {
               "type": "p",
@@ -6314,7 +6334,8 @@
             }
           ],
           "image": null,
-          "kind": "steps"
+          "kind": "steps",
+          "collapsibleSteps": true
         },
         {
           "title": "CO BĘDZIESZ ROBIĆ PODCZAS STAŻU?",
@@ -6568,7 +6589,8 @@
             }
           ],
           "image": null,
-          "kind": "steps"
+          "kind": "steps",
+          "collapsibleSteps": true
         },
         {
           "title": "TWOJA HISTORIA Z LONGWAVE MOŻE TRWAĆ DALEJ!",
