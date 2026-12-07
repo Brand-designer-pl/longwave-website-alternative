@@ -1,6 +1,7 @@
 const filters = document.querySelector('[data-trip-filters]');
 if (filters) {
   const place = filters.elements.namedItem('place');
+  const category = filters.elements.namedItem('category');
   const from = filters.elements.namedItem('from');
   const to = filters.elements.namedItem('to');
   const sort = filters.elements.namedItem('sort');
@@ -33,6 +34,7 @@ if (filters) {
     for (const term of terms) {
       const match = !invalid &&
         (!place.value || term.dataset.tripPlace === place.value) &&
+        (!category.value || term.dataset.tripCategoryKey === category.value) &&
         (!from.value || term.dataset.tripEnd >= from.value) &&
         (!to.value || term.dataset.tripStart <= to.value);
       term.hidden = !match;
