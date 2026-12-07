@@ -17,3 +17,11 @@ for vendor in ('gsap.min.js', 'ScrollTrigger.min.js'):
 s = s.replace('</head>', '<link rel="stylesheet" href="../../home-spot.css?v=20261126"><script defer src="../../home-spot.js?v=20261126"></script></head>')
 p.write_text(s)
 print('Built Home Spot 2.0')
+
+# Keep the location and approved lodging details after rebuilding the custom layout.
+import importlib
+import json
+content = importlib.import_module('build-content-pages')
+data = json.loads((ROOT/'sources/jastarnia-stays.json').read_text())
+base = next(item for item in data['bases'] if item['id']=='home-spot-2')
+content.add_stay_details('noclegi/home-spot-2-0',base,data)

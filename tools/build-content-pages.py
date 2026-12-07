@@ -97,7 +97,7 @@ def shell(route,title,desc,body):
  motion='' if route.startswith('blog/') or route=='sklep-i-boards/boards' else f'<script defer src="{prefix}content-motion.js?v=editorial-20261119"></script>'
  boards=f'<link rel="stylesheet" href="{prefix}boards.css?v=swipe-model-20261127"><script defer src="{prefix}../vendor/gsap.min.js"></script><script defer src="{prefix}boards.js?v=cursor-sway-20261127"></script>' if route=='sklep-i-boards/boards' else ''
  carousel=f'<script defer src="{prefix}offers-carousel.js?v=locations-20261116"></script>' if 'data-offers-track' in body else ''
- completion_css=f'<link rel="stylesheet" href="{prefix}completion.css">' if route in {'noclegi','blog','o-longwave/opinie','faq','kontakt'} else ''
+ completion_css=f'<link rel="stylesheet" href="{prefix}completion.css?v=stays-20261207">' if route in {'noclegi','blog','o-longwave/opinie','faq','kontakt'} else ''
  support_css=f'<link rel="stylesheet" href="{prefix}support-layouts.css?v=editorial-20261119">' if route in KINDS else ''
  s=f'''<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{E(title)} | LONGWAVE</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)} | LONGWAVE"><meta property="og:description" content="{E(desc)}"><link rel="icon" href="{asset(route,'favicon.webp')}"><link rel="stylesheet" href="{prefix}editorial.css?v=home-0471ef-20261123"><link rel="stylesheet" href="{prefix}content-pages.css?v=brief-20261119"><script defer src="{prefix}editorial.js?v=photos-20261124"></script>{carousel}{motion}{boards}{support_css}{completion_css}</head><body class="content-page content-layout-{layout(route)}{' content-article' if route.startswith('blog/') else ' boards-page' if route=='sklep-i-boards/boards' else ''}"><a class="skip" href="#main">Przejdź do treści</a>{header(route)}<main id="main">{body}</main>{footer(route)}</body></html>'''
  from menu_pages import patch_menu
@@ -158,35 +158,46 @@ def first_longwave(route):
 def paragraphs(items):
  return ''.join(f'<p>{E(item)}</p>' for item in items if item)
 
+STAY_ROUTES = {
+ 'home-spot': 'noclegi/home-spot-jastarnia',
+ 'home-spot-2': 'noclegi/home-spot-2-0',
+}
+
 def lodging_page():
  route='noclegi'
  data=json.loads((ROOT/'sources/jastarnia-stays.json').read_text())
  cards=''.join(
-  f'<article class="stay-choice">{photo(route,base["image"],base["title"])}<div><h2>{E(base["title"])}</h2>'
-  f'<a class="pill" href="#{base["id"]}">Poznaj bazę{ARROW}</a>{pill(route,"Rezerwuj",BOOKING)}</div></article>'
+  f'<a class="stay-choice" href="{rel(route,STAY_ROUTES[base["id"]])}">'
+  f'{photo(route,base["image"],"")}<div><h2>{E(base["title"])}</h2><span>Poznaj bazę{ARROW}</span></div></a>'
   for base in data['bases']
  )
- body=hero(route,'Dwa Home Spoty. Jeden vibe!','Noclegi Jastarnia',data['lead'],'home-spot-taras.webp')
- body+='<section class="wrap section stay-choices" id="szczegoly" aria-label="Wybierz bazę">'+cards+'</section>'
+ body='<section class="wrap section stay-picker"><p class="kicker">Jastarnia</p><h1>Noclegi</h1>'+paragraphs([data['lead']])+'</section>'
+ body+='<section class="wrap stay-choices" id="szczegoly" aria-label="Wybierz bazę">'+cards+'</section>'
+ shell(route,'Noclegi w Jastarni – LONGWAVE Home Spot','Wybierz jedną z dwóch baz LONGWAVE na kempingu Molo Surf w Jastarni.',body)
  for base in data['bases']:
-  sections=''.join(
-   f'<details><summary>{E(item["title"])}</summary><div>{paragraphs(item["paragraphs"])}</div></details>'
-   for item in base['sections'][1:]
-  )
-  body+=(
-   f'<section class="wrap section stay-description" id="{base["id"]}"><h2>{E(base["title"])}</h2>'
-   f'<h3>{E(base["sections"][0]["title"])}</h3>{paragraphs(base["sections"][0]["paragraphs"])}'
-   +sections+pill(route,'Sprawdź dostępność',BOOKING)+'</section>'
-  )
- body+='<section class="wrap section stay-description"><h2>Jastarnia. Your kind of summer.</h2>'+''.join(
-  '<h3>'+E(item['title'])+'</h3>'+paragraphs(item['paragraphs']) for item in data['shared']
- )+pill(route,'Zapytaj o pobyt grupowy','eventy/dla-firm#kontakt-strony')+'</section>'
- body+='<section class="wrap section stay-description" id="pytania"><h2>Warto wiedzieć przed rezerwacją</h2>'+''.join(
+  add_stay_details(STAY_ROUTES[base['id']],base,data)
+
+def add_stay_details(route,base,data):
+ file=SITE/route/'index.html'
+ if not file.exists():return
+ start='<!-- STAY_DETAILS_START -->'
+ end='<!-- STAY_DETAILS_END -->'
+ htmltext=re.sub(re.escape(start)+'.*?'+re.escape(end),'',file.read_text(),flags=re.S)
+ css='<link rel="stylesheet" href="../../completion.css?v=stays-20261207">'
+ if css not in htmltext:htmltext=htmltext.replace('</head>',css+'</head>',1)
+ details=''.join(
+  f'<details><summary>{E(item["title"])}</summary><div>{paragraphs(item["paragraphs"])}</div></details>'
+  for item in base['sections'][1:]+data['shared']
+ )
+ faq=''.join(
   f'<details><summary>{E(item["title"])}</summary><div>{paragraphs(item["paragraphs"])}</div></details>'
   for item in data['faq']
- )+'</section>'
- body+='<section class="content-callout"><div class="wrap section"><h2>Wybierz swój Home Spot!</h2>'+paragraphs(data['closing'])+pill(route,'Sprawdź dostępność i zarezerwuj',BOOKING)+'</div></section>'
- shell(route,'Noclegi w Jastarni – LONGWAVE Home Spot','Poznaj dwie bazy LONGWAVE na kempingu Molo Surf w Jastarni, porównaj domki i sprawdź terminy.',body)
+ )
+ section=(f'<section class="wrap section stay-description" id="informacje-o-bazie"><h2>Poznaj {E(base["title"])}</h2>'
+  '<p><strong>Kemping Molo Surf</strong>, ul. Rybacka 33, Jastarnia.</p>'
+  +paragraphs(base['sections'][0]['paragraphs'])+details+'<h3>Warto wiedzieć przed rezerwacją</h3>'+faq
+  +pill(route,'Sprawdź dostępność w Hotres',BOOKING)+pill(route,'Wróć do wyboru noclegu','noclegi')+'</section>')
+ file.write_text(htmltext.replace('</main>',start+section+end+'</main>',1))
 
 def build_completion_pages():
  r='blog';body=hero(r,'Blog LONGWAVE – obozy, podróże i sporty wodne','OFFLINE IS THE LUXURY','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','transfer-20261207/blog-hero.jpg')

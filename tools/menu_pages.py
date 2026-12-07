@@ -10,7 +10,7 @@ APP_DEPTH_VERSION=hashlib.sha256((SITE/'app-depth.css').read_bytes()).hexdigest(
 EDITORIAL_VERSION='editorial-'+hashlib.sha256((SITE/'editorial.js').read_bytes()).hexdigest()[:12]
 MENU_PHOTOS=json.loads((ROOT/'sources/menu-photos.json').read_text())
 ARROW='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20C8 18 13 11 20 4M9 4C13 5 17 4 20 4C19 8 20 12 19 15"/></svg>'
-MENU=[('Obozy dla dzieci i młodzieży',[('Wszystkie obozy','wyjazdy/obozy-dla-dzieci/'),('Kalendarz','#wyjazdy'),('Łazy','wyjazdy/lazy/'),('Jastarnia','wyjazdy/jastarnia/'),('Dąbki','wyjazdy/dabki/'),('Grecja','wyjazdy/rodos/')]),('Wyjazdy dla dorosłych i rodzin',[('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/'),('Grecja Rodos','wyjazdy/rodos/')]),('Dla grup i organizatorów',[('Oferta dla grup','eventy/dla-firm/'),('Zielone szkoły','eventy/zielone-szkoly/')]),('Noclegi Jastarnia',[('Rezerwuj','https://booking.hotres.pl/v4_step1?oid=5121&lang=pl'),('Poznaj noclegi','noclegi/')]),('Sklep i LONGWAVE Boards',[('Merch','https://sklep.longwaveboards.com/'),('Deski LONGWAVE','sklep-i-boards/boards/')]),('O LONGWAVE',[('Nasza historia','o-longwave/'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/'),('Community','o-longwave/club/'),('Program liderski','o-longwave/program-liderski/'),('Blog','blog/'),('Opinie','o-longwave/opinie/'),('FAQ','faq/'),('Kontakt','kontakt/')])]
+MENU=[('Obozy dla dzieci i młodzieży',[('Wszystkie obozy','wyjazdy/obozy-dla-dzieci/'),('Kalendarz','#wyjazdy'),('Łazy','wyjazdy/lazy/'),('Jastarnia','wyjazdy/jastarnia/'),('Dąbki','wyjazdy/dabki/'),('Grecja','wyjazdy/rodos/')]),('Wyjazdy dla dorosłych i rodzin',[('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/'),('Grecja Rodos','wyjazdy/rodos/')]),('Dla grup i organizatorów',[('Oferta dla grup','eventy/dla-firm/'),('Zielone szkoły','eventy/zielone-szkoly/')]),('Noclegi Jastarnia',[('LONGWAVE Home Spot','noclegi/home-spot-jastarnia/'),('LONGWAVE Home Spot 2.0','noclegi/home-spot-2-0/')]),('Sklep i LONGWAVE Boards',[('Merch','https://sklep.longwaveboards.com/'),('Deski LONGWAVE','sklep-i-boards/boards/')]),('O LONGWAVE',[('Nasza historia','o-longwave/'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/'),('Community','o-longwave/club/'),('Program liderski','o-longwave/program-liderski/'),('Blog','blog/'),('Opinie','o-longwave/opinie/'),('FAQ','faq/'),('Kontakt','kontakt/')])]
 FEATURE_ICONS = {
  'house': 'M3 11l9-8 9 8v10H3Zm6 10v-8h6v8',
  'pin': 'M19 9c0 5-7 12-7 12S5 14 5 9a7 7 0 1 1 14 0ZM12 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z',
@@ -243,6 +243,8 @@ def build():
    if p.get('sailingLayout') and s.get('id')=='ceny':
     body+=booking_markup(r,p,terms,phone);continue
    body+=section(r,s,i)
+   if r=='wyjazdy/jastarnia' and s.get('id')=='zakwaterowanie':
+    body+='<div class="wrap brief-stay-choice">'+button(r,'Porównaj oba noclegi w Jastarni','noclegi/')+'</div>'
    if s.get('id')=='atrakcje' and clips:body+=reels_markup(r,clips,reel_key,section_titles)
    if values_after and s.get('id')==values_after:body+=values_markup(r,values)
    if p.get('packing') and s.get('id')==p.get('reelsAfter'):body+=packing_markup(r)
