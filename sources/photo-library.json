@@ -3210,5 +3210,15 @@
     "alt": "",
     "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/Sand_Surf_03.jpg",
     "bytes": 107720
+  },
+  "obozy-hero-original": {
+    "src": "transfer-20261207/obozy-hero-original.webp",
+    "small": "transfer-20261207/obozy-hero-original-960.webp",
+    "width": 1536,
+    "height": 2048,
+    "smallWidth": 960,
+    "alt": "Uczestnicy LONGWAVE CAMP z deskami i wiosłami",
+    "source": "materialy/20261207-podpisane-zdjecia/menu.zip#ZDJECIA DO MENU/WSZYSTKIE OBOZY.jpg",
+    "bytes": 429910
   }
 }
