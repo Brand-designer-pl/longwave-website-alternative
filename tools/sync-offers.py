@@ -105,6 +105,8 @@ def sync():
     updated=datetime.now(timezone.utc).isoformat()
     (ROOT/'offers.json').write_text(json.dumps(dict(updatedAt=updated,items=public_terms),ensure_ascii=False))
     (ROOT/'amigos/location-offers.json').write_text(json.dumps(dict(updatedAt=updated,draftsExportedAt=snapshot['exportedAt'],items=[t for t in all_terms if t['location']]),ensure_ascii=False))
+    from trip_picker import render as render_trip_picker
+    replace(ROOT/'amigos/wyjazdy/index.html','TRIP_PICKER',render_trip_picker(public_terms))
     # Legacy preview and the homepage both use the public catalog.
     replace(ROOT/'index.html','OFFERS',homepage_cards(public_terms,''))
     # Homepage timeline and featured trips share this live catalog.
