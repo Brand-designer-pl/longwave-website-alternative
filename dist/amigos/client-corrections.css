@@ -59,6 +59,27 @@
   filter: grayscale(1);
   mix-blend-mode: multiply;
 }
+#media img {
+  filter: brightness(0);
+  opacity: .58;
+}
+#media a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+#media a:focus-visible img {
+  filter: none;
+  opacity: 1;
+}
+@media (hover: hover) {
+  #media a:hover img {
+    filter: none;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #media img { transition: filter .2s ease, opacity .2s ease; }
+}
 .logo-strip .logo-light-on-white {
   filter: brightness(0);
 }
