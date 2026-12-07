@@ -1,49 +1,49 @@
 {
   "groups": {
     "Obozy dla dzieci i młodzieży": {
-      "file": "places/lazy-grupa.webp",
+      "file": "menu/podpisane-20261207/obozy.webp",
       "position": "50% 50%"
     },
     "Noclegi Jastarnia": {
-      "file": "menu/home-spot-taras.webp",
+      "file": "menu/podpisane-20261207/noclegi.webp",
       "position": "50% 50%"
     },
     "Sklep i LONGWAVE Boards": {
-      "file": "world-collection.webp",
+      "file": "menu/podpisane-20261207/sklep.webp",
       "position": "50% 50%"
     },
     "O LONGWAVE": {
-      "file": "places/historia-razem.webp",
+      "file": "menu/podpisane-20261207/o-longwave.webp",
       "position": "50% 50%"
     },
     "Wyjazdy dla dorosłych i rodzin": {
-      "file": "places/rodos-ekipa.webp",
+      "file": "menu/podpisane-20261207/dla-doroslych.webp",
       "position": "50% 50%"
     },
     "Dla grup i organizatorów": {
-      "file": "places/festiwal-taniec.webp",
+      "file": "menu/podpisane-20261207/dla-grup.webp",
       "position": "50% 50%"
     }
   },
   "links": {
     "#wyjazdy": {
-      "file": "places/jastarnia-ekipa.webp",
+      "file": "menu/podpisane-20261207/kalendarz.webp",
       "position": "50% 50%"
     },
     "wyjazdy/lazy/": {
-      "file": "places/lazy-longboard.webp",
-      "position": "50% 42%"
+      "file": "menu/podpisane-20261207/lazy.webp",
+      "position": "50% 50%"
     },
     "wyjazdy/jastarnia/": {
-      "file": "places/jastarnia-zagle.webp",
+      "file": "menu/podpisane-20261207/jastarnia.webp",
       "position": "50% 50%"
     },
     "wyjazdy/dabki/": {
-      "file": "places/dabki-windsurf.webp",
-      "position": "55% 50%"
+      "file": "menu/podpisane-20261207/dabki.webp",
+      "position": "50% 50%"
     },
     "wyjazdy/rodos/": {
-      "file": "places/rodos-windsurf.webp",
+      "file": "menu/podpisane-20261207/grecja.webp",
       "position": "50% 50%"
     },
     "wyjazdy/festiwal-longwave/": {
@@ -55,15 +55,15 @@
       "position": "50% 50%"
     },
     "wyjazdy/rodos-dla-kazdego/": {
-      "file": "places/rodos-ekipa.webp",
+      "file": "menu/podpisane-20261207/grecja-rodzinna.webp",
       "position": "50% 50%"
     },
     "eventy/dla-firm/": {
-      "file": "places/festiwal-ruch.webp",
-      "position": "50% 38%"
+      "file": "menu/podpisane-20261207/oferta-dla-grup.webp",
+      "position": "50% 50%"
     },
     "eventy/zielone-szkoly/": {
-      "file": "places/lazy-ruch.webp",
+      "file": "menu/podpisane-20261207/zielone-szkoly.webp",
       "position": "50% 50%"
     },
     "eventy/": {
@@ -79,7 +79,7 @@
       "position": "50% 50%"
     },
     "https://sklep.longwaveboards.com/": {
-      "file": "world-collection.webp",
+      "file": "menu/podpisane-20261207/sklep.webp",
       "position": "50% 50%"
     },
     "sklep-i-boards/boards/": {
@@ -87,20 +87,20 @@
       "position": "50% 62%"
     },
     "o-longwave/": {
-      "file": "places/historia-razem.webp",
+      "file": "menu/podpisane-20261207/o-longwave.webp",
       "position": "50% 50%"
     },
     "o-longwave/bezpieczenstwo/": {
-      "file": "places/rodos-przygotowanie.webp",
-      "position": "40% 42%"
+      "file": "menu/podpisane-20261207/bezpieczenstwo.webp",
+      "position": "50% 50%"
     },
     "o-longwave/club/": {
-      "file": "places/community-zachod.webp",
+      "file": "menu/podpisane-20261207/community.webp",
       "position": "50% 50%"
     },
     "o-longwave/program-liderski/": {
-      "file": "transfer-20261207/liderzy-hero.jpg",
-      "position": "50% 40%"
+      "file": "menu/podpisane-20261207/program-liderski.webp",
+      "position": "50% 50%"
     },
     "blog/": {
       "file": "transfer-20261207/blog-hero.jpg",
@@ -111,23 +111,29 @@
       "position": "50% 50%"
     },
     "faq/": {
-      "file": "transfer-20261207/faq-hero.jpg",
-      "position": "50% 40%"
+      "file": "menu/podpisane-20261207/faq.webp",
+      "position": "50% 50%"
     },
     "kontakt/": {
-      "file": "transfer-20261207/kontakt-hero.jpg",
+      "file": "menu/podpisane-20261207/kontakt.webp",
       "position": "50% 50%"
     },
     "wyjazdy/obozy-dla-dzieci/": {
-      "file": "places/lazy-grupa.webp",
+      "file": "menu/podpisane-20261207/obozy.webp",
       "position": "50% 50%"
     },
     "https://booking.hotres.pl/v4_step1?oid=5121&lang=pl": {
-      "file": "menu/home-spot-taras.webp",
+      "file": "menu/podpisane-20261207/noclegi.webp",
       "position": "50% 50%"
     },
     "noclegi/": {
-      "file": "menu/home-spot-taras.webp",
+      "file": "menu/podpisane-20261207/noclegi.webp",
+      "position": "50% 50%"
+    }
+  },
+  "linkLabels": {
+    "Grecja Rodos": {
+      "file": "menu/podpisane-20261207/grecja-rodzinna.webp",
       "position": "50% 50%"
     }
   }

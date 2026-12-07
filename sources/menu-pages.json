@@ -5174,7 +5174,7 @@
           "text": "A w tym wszystkim najlepsze jest to, że tę historię tworzymy razem."
         }
       ],
-      "hero": "historia-pasja",
+      "hero": "o-nas-hero",
       "features": [
         {
           "title": "PASJA",
@@ -5234,7 +5234,7 @@
               "text": "Robimy to, co kochamy. I uwielbiamy dzielić się tym z innymi!"
             }
           ],
-          "image": "historia-deski",
+          "image": "o-nas-poczatek",
           "kind": "split",
           "id": "opis"
         },
@@ -5352,7 +5352,7 @@
               "text": "Chcemy pokazywać, ile radości może dawać aktywny styl życia, wspierać rozwój i tworzyć przestrzeń, w której ludzie dobrze się ze sobą czują."
             }
           ],
-          "image": "historia-pasja",
+          "image": "o-nas-praca",
           "kind": "split"
         },
         {
@@ -5387,17 +5387,31 @@
               "text": "Ściskamy! Zuzia i Tomek"
             }
           ],
-          "image": "historia-razem",
+          "image": "o-nas-historia",
           "kind": "split"
         }
       ],
       "gallery": [
-        "historia-gory",
-        "historia-kamper",
-        "historia-longboard",
-        "historia-deski",
-        "historia-oboz",
-        "historia-stoisko"
+        "o-nas-galeria-01",
+        "o-nas-galeria-02",
+        "o-nas-galeria-03",
+        "o-nas-galeria-04",
+        "o-nas-galeria-05",
+        "o-nas-galeria-06",
+        "o-nas-galeria-07",
+        "o-nas-galeria-08",
+        "o-nas-galeria-09",
+        "o-nas-galeria-10",
+        "o-nas-galeria-11",
+        "o-nas-galeria-12",
+        "o-nas-galeria-13",
+        "o-nas-galeria-14",
+        "o-nas-galeria-15",
+        "o-nas-galeria-16",
+        "o-nas-galeria-17",
+        "o-nas-galeria-18",
+        "o-nas-galeria-19",
+        "o-nas-galeria-20"
       ],
       "story": true
     },
@@ -5435,7 +5449,7 @@
           "text": "#longwavefamilyvibes"
         }
       ],
-      "hero": "community-ekipa",
+      "hero": "community-hero",
       "features": [
         {
           "title": "WSPÓLNA ZAJAWKA",
@@ -5527,7 +5541,7 @@
               "text": "I wtedy dzieje się coś naprawdę magicznego, a zarazem tak bardzo prawdziwego! <3"
             }
           ],
-          "image": "community-przyjazn",
+          "image": "community-byc-soba",
           "kind": "split"
         },
         {
@@ -5640,7 +5654,7 @@
               "text": "To ludzie, przyjaźnie i historie, które tworzymy razem."
             }
           ],
-          "image": "community-kamper",
+          "image": "community-po-wyjezdzie",
           "kind": "split"
         },
         {
@@ -5667,17 +5681,37 @@
               "text": "Super jest tworzyć to wszystko razem z Wami! 🧡🩵"
             }
           ],
-          "image": "community-spacer",
+          "image": "community-dziekujemy",
           "kind": "split"
         }
       ],
       "gallery": [
-        "community-marka",
-        "community-kamper",
-        "community-koncert",
-        "community-zachod",
-        "community-odpoczynek",
-        "community-pokolenia"
+        "community-galeria-01",
+        "community-galeria-02",
+        "community-galeria-03",
+        "community-galeria-04",
+        "community-galeria-05",
+        "community-galeria-06",
+        "community-galeria-07",
+        "community-galeria-08",
+        "community-galeria-09",
+        "community-galeria-10",
+        "community-galeria-11",
+        "community-galeria-12",
+        "community-galeria-13",
+        "community-galeria-14",
+        "community-galeria-15",
+        "community-galeria-16",
+        "community-galeria-17",
+        "community-galeria-18",
+        "community-galeria-19",
+        "community-galeria-20",
+        "community-galeria-21",
+        "community-galeria-22",
+        "community-galeria-23",
+        "community-galeria-24",
+        "community-galeria-25",
+        "community-galeria-26"
       ],
       "story": true
     },
@@ -5716,7 +5750,7 @@
           "text": "Dużo przygód, nowych wyzwań i dobrej zabawy. Ale zawsze z głową!"
         }
       ],
-      "hero": "lazy-grupa",
+      "hero": "bezpieczenstwo-hero",
       "features": [
         {
           "title": "BIURO PODRÓŻY I FORMALNOŚCI",
@@ -5768,7 +5802,7 @@
               "text": "W skrócie? Za naszymi wyjazdami stoi nie tylko pasja, ale również formalna odpowiedzialność za ich organizację."
             }
           ],
-          "image": null,
+          "image": "bezpieczenstwo-biuro",
           "kind": "split",
           "id": "opis"
         },
@@ -5824,7 +5858,7 @@
               "text": "Ale właśnie dzięki odpowiedniemu przygotowaniu możemy skupić się później na tym, co najważniejsze uczestnikach i ich wspólnej przygodzie."
             }
           ],
-          "image": null,
+          "image": "bezpieczenstwo-formalnosci",
           "kind": "split"
         },
         {
@@ -5867,7 +5901,7 @@
               "text": "Chcemy, żeby rodzice wiedzieli nie tylko, dokąd jedzie ich dziecko, ale również na jakich zasadach organizowany jest cały pobyt."
             }
           ],
-          "image": null,
+          "image": "bezpieczenstwo-gwarancja",
           "kind": "split"
         },
         {
@@ -5898,7 +5932,7 @@
               "text": "Bo dla nas liczy się nie tylko to, co robimy, ale przede wszystkim, jak czują się z nami ludzie."
             }
           ],
-          "image": "team.webp",
+          "image": "bezpieczenstwo-na-miejscu",
           "kind": "split"
         },
         {
@@ -5929,7 +5963,7 @@
               "text": "Zależy nam, żeby każdy uczestnik wiedział, do kogo może zwrócić się z problemem, pytaniem lub potrzebą pomocy."
             }
           ],
-          "image": "jastarnia-windsurfing",
+          "image": "bezpieczenstwo-kadra",
           "kind": "split"
         },
         {
@@ -5960,7 +5994,7 @@
               "text": "Każdy uczestnik jest inny. I właśnie dlatego tak ważne jest dla nas indywidualne podejście."
             }
           ],
-          "image": null,
+          "image": "bezpieczenstwo-grupy",
           "kind": "split"
         },
         {
@@ -6050,7 +6084,7 @@
               "text": "Dobra organizacja to również umiejętność reagowania na to, co dzieje się tu i teraz."
             }
           ],
-          "image": null,
+          "image": "bezpieczenstwo-program",
           "kind": "split"
         },
         {
@@ -6077,7 +6111,7 @@
               "text": "Bo bezpieczeństwo to także świadomość, odpowiedzialność i umiejętność pomagania sobie nawzajem."
             }
           ],
-          "image": null,
+          "image": "bezpieczenstwo-pierwsza-pomoc",
           "kind": "split"
         },
         {
@@ -6116,7 +6150,7 @@
               "text": "Jednocześnie zapewniamy możliwość kontaktu z kadrą w ważnych sprawach."
             }
           ],
-          "image": null,
+          "image": "bezpieczenstwo-kontakt",
           "kind": "split"
         },
         {

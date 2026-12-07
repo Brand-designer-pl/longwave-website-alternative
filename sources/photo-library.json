@@ -542,14 +542,12 @@
     "bytes": 133374
   },
   "community-pokolenia": {
-    "src": "places/community-pokolenia.webp",
-    "small": "places/community-pokolenia-small.webp",
-    "width": 960,
-    "height": 1280,
-    "smallWidth": 640,
-    "alt": "Rodzinne spotkanie przy wspólnym stole",
-    "source": "../strona-www/sources/wetransfer_community-piach_2026-11-27_1519/community piach/Sand_Surf_10.jpg",
-    "bytes": 148622
+    "src": "podpisane-20261207/community-pokolenia.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Spotkanie znajomych na wydarzeniu LONGWAVE",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/ŁĄCZYMY POKOLENIA.HEIC",
+    "bytes": 186340
   },
   "community-sport": {
     "src": "places/community-sport.webp",
@@ -2697,5 +2695,520 @@
     "source": "materialy/d428b64d7f023bc0/oryginaly.zip#W TLE LIDERSKI.HEIC",
     "bytes": 319916,
     "mobile": "brief-actual/program-liderski-hero-grupa-small.webp"
+  },
+  "o-nas-hero": {
+    "src": "podpisane-20261207/o-nas-hero.webp",
+    "width": 1536,
+    "height": 1024,
+    "alt": "Surferzy na fali",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/W TLE.JPEG",
+    "bytes": 94232,
+    "mobile": "podpisane-20261207/o-nas-hero-mobile.webp"
+  },
+  "o-nas-poczatek": {
+    "src": "podpisane-20261207/o-nas-poczatek.webp",
+    "width": 768,
+    "height": 1024,
+    "alt": "Zuzia i Tomek przy kamperze LONGWAVE",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/A ZACZELO SIE.jpeg",
+    "bytes": 110954
+  },
+  "o-nas-praca": {
+    "src": "podpisane-20261207/o-nas-praca.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Ekipa LONGWAVE z uczestnikami obozu",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/WIECEJ NIZ PRACA.JPG",
+    "bytes": 274656
+  },
+  "o-nas-historia": {
+    "src": "podpisane-20261207/o-nas-historia.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Zuzia i Tomek nad wodą",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/HISTORIA.HEIC",
+    "bytes": 88226
+  },
+  "community-hero": {
+    "src": "podpisane-20261207/community-hero.webp",
+    "width": 1920,
+    "height": 1280,
+    "alt": "Spotkanie społeczności przy stoisku LONGWAVE",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/W TLE.jpg",
+    "bytes": 222302,
+    "mobile": "podpisane-20261207/community-hero-mobile.webp"
+  },
+  "community-byc-soba": {
+    "src": "podpisane-20261207/community-byc-soba.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Uczestnicy siedzą na drewnianym tarasie",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/BYĆ SOBĄ.HEIC",
+    "bytes": 67718
+  },
+  "community-po-wyjezdzie": {
+    "src": "podpisane-20261207/community-po-wyjezdzie.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Uczestnicy w kamizelkach na wodzie",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/TO, CO ZOSTAJE PO WYJEŹDZIE.HEIC",
+    "bytes": 142770
+  },
+  "community-dziekujemy": {
+    "src": "podpisane-20261207/community-dziekujemy.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Uczestniczki pozują razem na plaży",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DZIEKUJEMY.HEIC",
+    "bytes": 119190
+  },
+  "bezpieczenstwo-hero": {
+    "src": "podpisane-20261207/bezpieczenstwo-hero.webp",
+    "width": 1536,
+    "height": 864,
+    "alt": "Windsurferzy w zatoce",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/W TLE.JPEG",
+    "bytes": 149634,
+    "mobile": "podpisane-20261207/bezpieczenstwo-hero-mobile.webp"
+  },
+  "bezpieczenstwo-biuro": {
+    "src": "podpisane-20261207/bezpieczenstwo-biuro.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Uczestniczka rejsu na pokładzie jachtu",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/BIURO PODROZY.jpg",
+    "bytes": 52812
+  },
+  "bezpieczenstwo-formalnosci": {
+    "src": "podpisane-20261207/bezpieczenstwo-formalnosci.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Członek ekipy LONGWAVE na plaży",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/FORMALNOSCI.HEIC",
+    "bytes": 39690
+  },
+  "bezpieczenstwo-gwarancja": {
+    "src": "podpisane-20261207/bezpieczenstwo-gwarancja.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Fotografia z wyjazdu na piasku",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/GWARANCJA.JPEG",
+    "bytes": 362028
+  },
+  "bezpieczenstwo-na-miejscu": {
+    "src": "podpisane-20261207/bezpieczenstwo-na-miejscu.webp",
+    "width": 675,
+    "height": 1200,
+    "alt": "Wspólne zdjęcia ekipy LONGWAVE",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/NA MIEJSCU.HEIC",
+    "bytes": 96680
+  },
+  "bezpieczenstwo-kadra": {
+    "src": "podpisane-20261207/bezpieczenstwo-kadra.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Instruktor z uczestnikiem w kamizelce",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/DOSWIADCZENIE.PNG",
+    "bytes": 118502
+  },
+  "bezpieczenstwo-grupy": {
+    "src": "podpisane-20261207/bezpieczenstwo-grupy.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Kameralna grupa przy wspólnym stole",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/KAMERALNE.JPEG",
+    "bytes": 119676
+  },
+  "bezpieczenstwo-program": {
+    "src": "podpisane-20261207/bezpieczenstwo-program.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Grupa z instruktorami przed zajęciami",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/ZAPLANOWANY PROGRAM.jpg",
+    "bytes": 302976
+  },
+  "bezpieczenstwo-pierwsza-pomoc": {
+    "src": "podpisane-20261207/bezpieczenstwo-pierwsza-pomoc.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Ćwiczenia z pierwszej pomocy",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/PIERWSZA POMOC.HEIC",
+    "bytes": 130468
+  },
+  "bezpieczenstwo-kontakt": {
+    "src": "podpisane-20261207/bezpieczenstwo-kontakt.webp",
+    "width": 900,
+    "height": 1200,
+    "alt": "Członek ekipy LONGWAVE na lotnisku",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#BEZPIECZEŃSTWO/KONTAKT Z RODZICAMI.JPEG",
+    "bytes": 79608
+  },
+  "o-nas-galeria-01": {
+    "src": "podpisane-20261207/o-nas-galeria-01.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/287A13A4-0ADF-4CC9-8CB3-19058D933082.JPEG",
+    "bytes": 62910
+  },
+  "o-nas-galeria-02": {
+    "src": "podpisane-20261207/o-nas-galeria-02.webp",
+    "width": 563,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/4B5E6AC2-52D0-42F1-9410-20B6F7C94E24.HEIC",
+    "bytes": 73920
+  },
+  "o-nas-galeria-03": {
+    "src": "podpisane-20261207/o-nas-galeria-03.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/68F07DF2-ACC6-435A-91FA-A543A0887CF2.JPEG",
+    "bytes": 120460
+  },
+  "o-nas-galeria-04": {
+    "src": "podpisane-20261207/o-nas-galeria-04.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/CDA7E5F4-FED5-40E9-8F22-1C878752FD57.JPEG",
+    "bytes": 205222
+  },
+  "o-nas-galeria-05": {
+    "src": "podpisane-20261207/o-nas-galeria-05.webp",
+    "width": 1100,
+    "height": 825,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/CF1B230A-B0D4-4BA1-B721-99BC316EE6C8.JPEG",
+    "bytes": 130758
+  },
+  "o-nas-galeria-06": {
+    "src": "podpisane-20261207/o-nas-galeria-06.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/D125808B-F340-4F78-83F8-81C8B47BFCA6.JPEG",
+    "bytes": 118446
+  },
+  "o-nas-galeria-07": {
+    "src": "podpisane-20261207/o-nas-galeria-07.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/D474CFAA-E916-40EC-A354-160A65FFE0A0_VSCO.JPG",
+    "bytes": 109630
+  },
+  "o-nas-galeria-08": {
+    "src": "podpisane-20261207/o-nas-galeria-08.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/E9CE20F2-6499-4E47-86DE-9ECF451B914B.JPEG",
+    "bytes": 120124
+  },
+  "o-nas-galeria-09": {
+    "src": "podpisane-20261207/o-nas-galeria-09.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/IMG_9840_VSCO 3.JPG",
+    "bytes": 94182
+  },
+  "o-nas-galeria-10": {
+    "src": "podpisane-20261207/o-nas-galeria-10.webp",
+    "width": 800,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/KULISY.jpg",
+    "bytes": 279974
+  },
+  "o-nas-galeria-11": {
+    "src": "podpisane-20261207/o-nas-galeria-11.webp",
+    "width": 800,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/KULISY1.jpg",
+    "bytes": 120962
+  },
+  "o-nas-galeria-12": {
+    "src": "podpisane-20261207/o-nas-galeria-12.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/KULISY2.jpg",
+    "bytes": 90080
+  },
+  "o-nas-galeria-13": {
+    "src": "podpisane-20261207/o-nas-galeria-13.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/SAND_SURF_38855B6A-AF80-485B-9392-4F3B02EDD097.jpg",
+    "bytes": 73212
+  },
+  "o-nas-galeria-14": {
+    "src": "podpisane-20261207/o-nas-galeria-14.webp",
+    "width": 997,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/SAND_SURF_392B9B21-FEC2-42C8-9BEE-6574AFF1F826.jpg",
+    "bytes": 162022
+  },
+  "o-nas-galeria-15": {
+    "src": "podpisane-20261207/o-nas-galeria-15.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/SAND_SURF_6319029C-63FD-4C0A-AAB2-6DFE97D696F1.jpg",
+    "bytes": 86012
+  },
+  "o-nas-galeria-16": {
+    "src": "podpisane-20261207/o-nas-galeria-16.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/SAND_SURF_AD437D69-28E6-4258-AB94-27ACAAFC5535.jpg",
+    "bytes": 194216
+  },
+  "o-nas-galeria-17": {
+    "src": "podpisane-20261207/o-nas-galeria-17.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/SAND_SURF_BF3A3486-B567-4B40-B4F5-410BADFB30C5 2.jpg",
+    "bytes": 72882
+  },
+  "o-nas-galeria-18": {
+    "src": "podpisane-20261207/o-nas-galeria-18.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/SAND_SURF_CCEF3C4D-B8FD-4F3D-87E3-08BA06DD150A.jpg",
+    "bytes": 105602
+  },
+  "o-nas-galeria-19": {
+    "src": "podpisane-20261207/o-nas-galeria-19.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/SAND_SURF_DSC_8393.jpg",
+    "bytes": 77074
+  },
+  "o-nas-galeria-20": {
+    "src": "podpisane-20261207/o-nas-galeria-20.webp",
+    "width": 563,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#O NAS/DO PRZEWIJANIA/SAND_SURF_E64B25D5-9C7B-46D9-B315-2615ABC372A5.jpg",
+    "bytes": 48150
+  },
+  "community-galeria-01": {
+    "src": "podpisane-20261207/community-galeria-01.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/0C3A95EA-02F7-40BE-B937-46D62AA576C6.JPEG",
+    "bytes": 128458
+  },
+  "community-galeria-02": {
+    "src": "podpisane-20261207/community-galeria-02.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/102-DSC04657.jpg",
+    "bytes": 94148
+  },
+  "community-galeria-03": {
+    "src": "podpisane-20261207/community-galeria-03.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/213-DSC05046.jpg",
+    "bytes": 61500
+  },
+  "community-galeria-04": {
+    "src": "podpisane-20261207/community-galeria-04.webp",
+    "width": 1100,
+    "height": 733,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/218-DSC05052.jpg",
+    "bytes": 153306
+  },
+  "community-galeria-05": {
+    "src": "podpisane-20261207/community-galeria-05.webp",
+    "width": 563,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/2D4F0442-CFBF-4ECB-B155-EB09AEFA2867.JPEG",
+    "bytes": 60760
+  },
+  "community-galeria-06": {
+    "src": "podpisane-20261207/community-galeria-06.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/41BDAE47-0CC2-434D-82BB-8379005ABE40.JPEG",
+    "bytes": 107064
+  },
+  "community-galeria-07": {
+    "src": "podpisane-20261207/community-galeria-07.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/48D0D67F-A0C8-4749-AC23-8F66FF41B24C.JPEG",
+    "bytes": 158096
+  },
+  "community-galeria-08": {
+    "src": "podpisane-20261207/community-galeria-08.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/5E4CC931-8822-4872-A0F3-20CFF34DBDF0.JPEG",
+    "bytes": 92604
+  },
+  "community-galeria-09": {
+    "src": "podpisane-20261207/community-galeria-09.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/6B8D1DF2-AFA4-4F22-9913-BBF915831E4A.HEIC",
+    "bytes": 55562
+  },
+  "community-galeria-10": {
+    "src": "podpisane-20261207/community-galeria-10.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/966CE46A-7934-4A82-8D6D-45857B016A01.HEIC",
+    "bytes": 91568
+  },
+  "community-galeria-11": {
+    "src": "podpisane-20261207/community-galeria-11.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/98-DSC04646.jpg",
+    "bytes": 194176
+  },
+  "community-galeria-12": {
+    "src": "podpisane-20261207/community-galeria-12.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/BYĆ SOBĄ.JPEG",
+    "bytes": 59282
+  },
+  "community-galeria-13": {
+    "src": "podpisane-20261207/community-galeria-13.webp",
+    "width": 1100,
+    "height": 733,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/DSC05129.jpg",
+    "bytes": 139176
+  },
+  "community-galeria-14": {
+    "src": "podpisane-20261207/community-galeria-14.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/DSC_0047.jpg",
+    "bytes": 51254
+  },
+  "community-galeria-15": {
+    "src": "podpisane-20261207/community-galeria-15.webp",
+    "width": 1100,
+    "height": 733,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/DSC_0064.jpg",
+    "bytes": 49444
+  },
+  "community-galeria-16": {
+    "src": "podpisane-20261207/community-galeria-16.webp",
+    "width": 667,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/DSC_5150.jpg",
+    "bytes": 94764
+  },
+  "community-galeria-17": {
+    "src": "podpisane-20261207/community-galeria-17.webp",
+    "width": 1100,
+    "height": 733,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/DSC_7637a.jpg",
+    "bytes": 116618
+  },
+  "community-galeria-18": {
+    "src": "podpisane-20261207/community-galeria-18.webp",
+    "width": 1100,
+    "height": 733,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/DSC_8774.jpg",
+    "bytes": 117146
+  },
+  "community-galeria-19": {
+    "src": "podpisane-20261207/community-galeria-19.webp",
+    "width": 1100,
+    "height": 733,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/DSC_9001.jpg",
+    "bytes": 76730
+  },
+  "community-galeria-20": {
+    "src": "podpisane-20261207/community-galeria-20.webp",
+    "width": 1100,
+    "height": 733,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/DSC_9963.jpg",
+    "bytes": 47004
+  },
+  "community-galeria-21": {
+    "src": "podpisane-20261207/community-galeria-21.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/IMG_6222.JPG",
+    "bytes": 254024
+  },
+  "community-galeria-22": {
+    "src": "podpisane-20261207/community-galeria-22.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/IMG_6233.JPG",
+    "bytes": 134952
+  },
+  "community-galeria-23": {
+    "src": "podpisane-20261207/community-galeria-23.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/IMG_6702.JPG",
+    "bytes": 129592
+  },
+  "community-galeria-24": {
+    "src": "podpisane-20261207/community-galeria-24.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/IMG_7084-piaskowy.jpg",
+    "bytes": 93022
+  },
+  "community-galeria-25": {
+    "src": "podpisane-20261207/community-galeria-25.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/ROZWIJAMY SIE.JPEG",
+    "bytes": 91254
+  },
+  "community-galeria-26": {
+    "src": "podpisane-20261207/community-galeria-26.webp",
+    "width": 750,
+    "height": 1000,
+    "alt": "",
+    "source": "materialy/20261207-podpisane-zdjecia/o-nas.zip#COMMUNITY/DO PRZEWIJANIA/Sand_Surf_03.jpg",
+    "bytes": 107720
   }
 }

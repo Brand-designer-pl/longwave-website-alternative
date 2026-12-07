@@ -73,11 +73,11 @@ def feature_icon(title,index):
 def prefix(route):return '../'*len(route.split('/')) if route else ''
 def href(route,target):return target if target.startswith(('https:','mailto:','tel:')) else prefix(route)+target
 
-def menu_photo_attrs(kind,key):
- photo=MENU_PHOTOS[kind][key]
+def menu_photo_attrs(kind,key,label=None):
+ photo=MENU_PHOTOS.get('linkLabels',{}).get(label) or MENU_PHOTOS[kind][key]
  return f' data-menu-photo="{E(photo["file"])}" data-menu-position="{E(photo["position"])}"'
 def nav(route):
- return '<nav aria-label="Menu główne">'+''.join('<details><summary'+menu_photo_attrs('groups',label)+'>'+E(label)+'</summary><div class="dropdown">'+''.join(f'<a href="{E(href(route,url))}"'+menu_photo_attrs('links',url)+'>'+E(name)+'</a>' for name,url in links)+'</div></details>' for label,links in MENU)+'</nav>'
+ return '<nav aria-label="Menu główne">'+''.join('<details><summary'+menu_photo_attrs('groups',label)+'>'+E(label)+'</summary><div class="dropdown">'+''.join(f'<a href="{E(href(route,url))}"'+menu_photo_attrs('links',url,name)+'>'+E(name)+'</a>' for name,url in links)+'</div></details>' for label,links in MENU)+'</nav>'
 def patch_menu(text,route):return re.sub(r'<nav aria-label="Menu główne">.*?</nav>',lambda _:nav(route),text,flags=re.S)
 LIB=json.loads((ROOT/'sources/photo-library.json').read_text())
 LIB.update({
