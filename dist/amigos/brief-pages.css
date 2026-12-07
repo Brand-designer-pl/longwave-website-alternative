@@ -167,3 +167,27 @@ body .brief-value-track > .why-slide h3 {
 .brief-program-steps details { padding: 16px 20px; border: 1px solid currentColor; border-radius: 14px; }
 .brief-program-steps summary { cursor: pointer; font-weight: 700; }
 .brief-program-steps details > p:first-of-type { margin-top: 12px; }
+
+/* Expandable safety topics. */
+.brief-topic-intro details { margin-top: 20px; }
+.brief-topic-intro summary { cursor: pointer; font-weight: 700; }
+.brief-topic-intro details > p:first-of-type { margin-top: 18px; }
+.brief-topic-section { padding-block: 0 clamp(56px, 8vw, 112px); }
+.brief-topic-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(14px,2vw,28px); align-items: start; }
+.brief-topic-card { min-width: 0; border-radius: 20px; background: #eeebdf; }
+.brief-topic-card summary { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; min-height: 176px; padding: 22px; cursor: pointer; list-style: none; }
+.brief-topic-card summary::-webkit-details-marker { display: none; }
+.brief-topic-card summary:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; border-radius: 20px; }
+.brief-topic-card summary > svg { width: 29px; height: 29px; flex: none; }
+.brief-topic-card summary h3 { margin: 0; font: 700 clamp(17px,2vw,22px)/1.25 var(--font-body, system-ui); }
+.brief-topic-card summary :is(.brief-topic-more,.brief-topic-less) { font-weight: 700; font-size: 13px; margin-top: auto; }
+.brief-topic-card:not([open]) .brief-topic-less, .brief-topic-card[open] .brief-topic-more { display: none; }
+.brief-topic-body { padding: 0 22px 22px; }
+.brief-topic-body figure { margin: 18px 0 0; }
+.brief-topic-body img { display: block; width: 100%; height: auto; border-radius: 12px; }
+@media (max-width: 1000px) { .brief-topic-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 600px) {
+  .brief-topic-grid { grid-template-columns: minmax(0,1fr); }
+  .brief-topic-card summary { min-height: 0; gap: 10px; padding: 16px 18px; }
+  .brief-topic-body { padding: 0 18px 18px; }
+}

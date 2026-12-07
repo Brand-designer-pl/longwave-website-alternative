@@ -80,6 +80,21 @@ def section(route,s,i):
  pic=f'<figure class="brief-section-photo{photo_class}">{image(route,s["image"])}</figure>' if s.get('image') else ''
  if kind=='note':heading='<span class="brief-tape">OFFLINE IS THE NEW LUXURY</span>'+heading
  return f'<section class="brief-section brief-section--{kind}'+(' brief-reverse' if s.get('photoSide')=='left' or (i%2 and not s.get('photoSide')) else '')+f'" id="{ident}"><div class="wrap brief-section-grid'+(' brief-section-grid--text' if not pic else '')+f'"><div class="brief-copy">{heading}{content}</div>{pic}</div></section>'
+def section_grid(route, sections):
+ cards=[]
+ for i, section in enumerate(sections):
+  title=section['title']
+  ident=section.get('id', 'sekcja-'+str(i))
+  photo='<figure>'+image(route,section['image'])+'</figure>' if section.get('image') else ''
+  cards.append(
+   f'<details class="brief-topic-card" id="{E(ident)}">'
+   f'<summary>{feature_icon(title,i)}<h3>{E(title)}</h3>'
+   '<span class="brief-topic-more">Czytaj więcej <span aria-hidden="true">+</span></span>'
+   '<span class="brief-topic-less">Zwiń opis <span aria-hidden="true">−</span></span></summary>'
+   f'<div class="brief-topic-body">{copy(section["blocks"])}{photo}</div></details>'
+  )
+ return '<section class="wrap brief-topic-section"><h2>Jak dbamy o bezpieczeństwo?</h2><div class="brief-topic-grid">'+''.join(cards)+'</div></section>'
+
 def contact(route):
  return '<section class="brief-contact" id="kontakt-strony"><div class="wrap"><h2>Masz pytanie?</h2><div class="brief-actions">'+button(route,'+48 882 334 889','tel:+48882334889')+button(route,'info@longwaveboards.com','mailto:info@longwaveboards.com')+'</div></div></section>'
 def values_markup(route,values):
@@ -158,14 +173,24 @@ def build():
   jumps.append(('#faq','FAQ') if p.get('destinationFaq') or p.get('faq') else ('#kontakt-strony','Kontakt'))
   if p.get('destinationLayout'):jumps=[('#opis','Opis wyjazdu'),('#zakwaterowanie','Zakwaterowanie'),('#atrakcje','Atrakcje'),('#faq','FAQ')]
   body+='<nav class="brief-jump" aria-label="Na tej stronie"><div class="wrap">'+''.join(f'<a href="{u}">{E(l)}</a>' for u,l in jumps)+'</div></nav>'
-  body+='<section class="wrap brief-intro"'+(' id="opis"' if p.get('faq') else '')+'>'+copy(p['intro'])+'</section>'
+  if p.get('sectionGrid'):
+   body+='<section class="wrap brief-intro brief-topic-intro">'+copy(p['intro'][:1])
+   if p['intro'][1:]:
+    body+='<details><summary>Więcej o naszym podejściu</summary>'+copy(p['intro'][1:])+'</details>'
+   body+='</section>'
+  else:
+   body+='<section class="wrap brief-intro"'+(' id="opis"' if p.get('faq') else '')+'>'+copy(p['intro'])+'</section>'
   if p['features']:body+='<section class="wrap brief-features" aria-label="Co nas wyróżnia">'+''.join(f'<article>{feature_icon(f["title"],i)}<h2>{E(f["title"])}</h2><p>{E(f["text"])}</p></article>' for i,f in enumerate(p['features']))+'</section>'
   if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
   values_after=p.get('valuesAfter')
   reel_key=p.get('reelsKey')
   clips=reels.get(reel_key,[])
   section_titles={s.get('id'):s['title'] for s in p['sections']}
-  for i,s in enumerate(p['sections']):
+  if p.get('sectionGrid'):
+   body+=section_grid(r,p['sections'])
+   if p.get('gallery'):
+    body+=gallery(r,p['gallery'],p.get('galleryLabel','#longwavefamilyvibes'))
+  for i,s in enumerate([] if p.get('sectionGrid') else p['sections']):
    if p.get('sailingLayout') and s.get('id')=='ceny':
     body+=booking_markup(r,p,terms,phone);continue
    body+=section(r,s,i)
