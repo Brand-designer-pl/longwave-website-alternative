@@ -224,7 +224,11 @@ def build_completion_pages():
  shell('kontakt',contact_page['kicker'],contact_page['lead'],body)
 
 def build():
+ # These landing pages are maintained directly in dist and have their own layout.
+ overview_routes = {'eventy', 'wyjazdy/obozy-dla-dzieci'}
  for p in PAGES:
+  if p['route'] in overview_routes and 'trip-overviews.css' in (SITE / p['route'] / 'index.html').read_text():
+   continue
   if p['route']=='sklep-i-boards/boards':
    shell(p['route'],'LONGWAVE Boards','Poznaj bambusowe deski LONGWAVE Board 140 i 100. Surferski ruch na lądzie i autorski system trucków.',(ROOT/'sources/boards-page.html').read_text());continue
   if p['route']=='kontakt':continue
