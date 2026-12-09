@@ -5,6 +5,7 @@ import html, json, re, os, importlib.util
 from urllib.parse import urlsplit, unquote
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/'dist/amigos'
+HIDDEN_UPCOMING={'wyjazdy/rodzinne','wyjazdy/zagraniczne'}
 PAGES=json.loads((ROOT/'sources/content-pages.json').read_text())
 POSTS=json.loads((ROOT/'sources/blog-posts.json').read_text())
 E=lambda s:html.escape(str(s),quote=True)
@@ -105,7 +106,7 @@ def shell(route,title,desc,body):
 def hero(route,title,kicker,lead,img):
  page=next((p for p in PAGES if p['route']==route),{})
  post=next((p for p in POSTS if 'blog/'+p['slug']==route),{})
- action=('Sprawdź terminy','#terminy') if page.get('offers') else page.get('cta') or ('Poznaj miejsce' if route.startswith('noclegi/') else 'Czytaj historię' if route.startswith('blog/') else 'Odkryj więcej','#szczegoly')
+ action=('Sprawdź terminy','wyjazdy/#terminy' if route in HIDDEN_UPCOMING else '#terminy') if page.get('offers') else page.get('cta') or ('Poznaj miejsce' if route.startswith('noclegi/') else 'Czytaj historię' if route.startswith('blog/') else 'Odkryj więcej','#szczegoly')
  focal=page.get('heroPosition','50% 50%'); mobile=page.get('heroPositionMobile','72% 50%' if route=='blog/szkolenia-surfingowe-nad-baltykiem' else focal)
  buttons=pill(route,action[0],action[1]) if not action[1].startswith('#') else f'<a class="pill" href="{action[1]}">{E(action[0])}{ARROW}</a>'
  if action[1]!='#szczegoly':buttons+='<a class="hero-detail" href="#szczegoly">Poznaj szczegóły<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>'
@@ -115,7 +116,7 @@ def hero(route,title,kicker,lead,img):
  if page.get('gallery') or page.get('design',{}).get('galleryAnchor') or len(post.get('images',[]))>1:jumps.append(('#galeria','Galeria'))
  if page.get('sections') and route!='kontakt':jumps.append(('#'+page['sections'][0]['id'],'Informacje'))
  if page.get('faq'):jumps.append(('#pytania','Pytania i odpowiedzi'))
- if page.get('offers'):jumps.append(('#terminy','Terminy wyjazdów'))
+ if page.get('offers') and route not in HIDDEN_UPCOMING:jumps.append(('#terminy','Terminy wyjazdów'))
  if page.get('cta'):jumps.append(('#kontakt-strony','Kontakt' if page['cta'][1].startswith(('mailto:','kontakt')) else 'Aplikacja' if page['cta'][1].startswith(APP) else 'Przejdź do sklepu'))
  markup+='<nav class="content-jump" aria-label="Na tej stronie"><div class="wrap">'+''.join(f'<a href="{url}">{label}</a>' for url,label in jumps)+'</div></nav>'
  return markup
@@ -239,7 +240,7 @@ def build():
   if p['facts']:body+='<section class="content-facts-band"><div class="wrap"><div class="content-facts">'+''.join('<div>'+WAVE+'<h3>'+E(x)+'</h3></div>' for x in p['facts'])+'</div></div></section>'
   body+=support_sections(r,p)
   body+=gallery(r,p['gallery'],p.get('galleryTitle','Tak wygląda nasz świat.'),p.get('galleryAlts'))
-  if p['offers']:body+='<section class="wrap section content-offers" id="terminy"><p class="kicker">Wybierz swój termin</p><h2>Najbliższe wyjazdy.</h2><div class="offers-grid" id="content-offers-track" data-offers-track role="region" aria-label="Terminy wyjazdów" data-offer-group="'+p['offers']+'"><!-- CONTENT_OFFERS_START -->'+offer_markup(r,p['offers'])+'<!-- CONTENT_OFFERS_END --></div>'+CONTROLS+'</section>'
+  if p['offers']:body+='<section class="wrap section content-offers" id="terminy"'+(' hidden' if r in HIDDEN_UPCOMING else '')+'><p class="kicker">Wybierz swój termin</p><h2>Najbliższe wyjazdy.</h2><div class="offers-grid" id="content-offers-track" data-offers-track role="region" aria-label="Terminy wyjazdów" data-offer-group="'+p['offers']+'"><!-- CONTENT_OFFERS_START -->'+offer_markup(r,p['offers'])+'<!-- CONTENT_OFFERS_END --></div>'+CONTROLS+'</section>'
   if p['cta']:body+='<section class="content-callout" id="kontakt-strony"><div class="wrap section"><p class="kicker">Zróbmy kolejny krok</p><h2>'+E(p['cta'][0])+'.</h2>'+pill(r,p['cta'][0],p['cta'][1])+'</div></section>'
   body+=related(r,p['related']);shell(r,p['kicker'],p['lead'],body)
  for p in POSTS:
