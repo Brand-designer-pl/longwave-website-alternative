@@ -98,7 +98,8 @@ def shell(route,title,desc,body):
  motion='' if route.startswith('blog/') or route=='sklep-i-boards/boards' else f'<script defer src="{prefix}content-motion.js?v=editorial-20261119"></script>'
  boards=f'<link rel="stylesheet" href="{prefix}boards.css?v=swipe-model-20261127"><script defer src="{prefix}../vendor/gsap.min.js"></script><script defer src="{prefix}boards.js?v=cursor-sway-20261127"></script>' if route=='sklep-i-boards/boards' else ''
  carousel=f'<script defer src="{prefix}offers-carousel.js?v=locations-20261116"></script>' if 'data-offers-track' in body else ''
- completion_css=f'<link rel="stylesheet" href="{prefix}completion.css?v=stays-20261207">' if route in {'noclegi','blog','o-longwave/opinie','faq','kontakt'} else ''
+ completion_version='stays-20261209-choice' if route=='noclegi' else 'stays-20261207'
+ completion_css=f'<link rel="stylesheet" href="{prefix}completion.css?v={completion_version}">' if route in {'noclegi','blog','o-longwave/opinie','faq','kontakt'} else ''
  support_css=f'<link rel="stylesheet" href="{prefix}support-layouts.css?v=editorial-20261119">' if route in KINDS else ''
  s=f'''<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{E(title)} | LONGWAVE</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)} | LONGWAVE"><meta property="og:description" content="{E(desc)}"><link rel="icon" href="{asset(route,'favicon.webp')}"><link rel="stylesheet" href="{prefix}editorial.css?v=home-0471ef-20261123"><link rel="stylesheet" href="{prefix}content-pages.css?v=brief-20261119"><script defer src="{prefix}editorial.js?v=photos-20261124"></script>{carousel}{motion}{boards}{support_css}{completion_css}</head><body class="content-page content-layout-{layout(route)}{' content-article' if route.startswith('blog/') else ' boards-page' if route=='sklep-i-boards/boards' else ''}"><a class="skip" href="#main">Przejdź do treści</a>{header(route)}<main id="main">{body}</main>{footer(route)}</body></html>'''
  from menu_pages import patch_menu
@@ -164,17 +165,32 @@ STAY_ROUTES = {
  'home-spot-2': 'noclegi/home-spot-2-0',
 }
 
+def lodging_picker(data):
+ route='noclegi'
+ summaries={
+  'home-spot': ('Home Spot Jastarnia', 'Obecna baza', 'Domki i surferski klimat na Półwyspie Helskim.', 'Poznaj bazę'),
+  'home-spot-2': ('Home Spot 2.0', 'Nowy projekt', 'Kolejny rozdział LONGWAVE. Druga baza LONGWAVE w Jastarni.', 'Odkryj projekt'),
+ }
+ cards=[]
+ for base in data['bases']:
+  title,label,description,action=summaries[base['id']]
+  url=rel(route,STAY_ROUTES[base['id']])
+  cards.append(
+   f'<a class="photo-card stay stay-choice" href="{url}">{photo(route,base["image"],"")}'
+   f'<div class="photo-card-body"><p class="kicker">{E(label)}</p><h2>{E(title)}</h2>'
+   f'<p class="stay-choice-description">{E(description)}</p>'
+   f'<span class="pill light">{E(action)}{ARROW}</span></div></a>'
+  )
+ return (
+  '<section class="wrap section stay-picker" aria-labelledby="stay-picker-heading">'
+  '<h1 id="stay-picker-heading">Noclegi</h1>'
+  '<div class="stay-choices" id="szczegoly">'+''.join(cards)+'</div></section>'
+ )
+
 def lodging_page():
  route='noclegi'
  data=json.loads((ROOT/'sources/jastarnia-stays.json').read_text())
- cards=''.join(
-  f'<a class="stay-choice" href="{rel(route,STAY_ROUTES[base["id"]])}">'
-  f'{photo(route,base["image"],"")}<div><h2>{E(base["title"])}</h2><span>Poznaj bazę{ARROW}</span></div></a>'
-  for base in data['bases']
- )
- body='<section class="wrap section stay-picker"><p class="kicker">Jastarnia</p><h1>Noclegi</h1>'+paragraphs([data['lead']])+'</section>'
- body+='<section class="wrap stay-choices" id="szczegoly" aria-label="Wybierz bazę">'+cards+'</section>'
- shell(route,'Noclegi w Jastarni – LONGWAVE Home Spot','Wybierz jedną z dwóch baz LONGWAVE na kempingu Molo Surf w Jastarni.',body)
+ shell(route,'Noclegi w Jastarni – LONGWAVE Home Spot','Wybierz jedną z dwóch baz LONGWAVE na kempingu Molo Surf w Jastarni.',lodging_picker(data))
  for base in data['bases']:
   add_stay_details(STAY_ROUTES[base['id']],base,data)
 

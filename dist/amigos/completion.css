@@ -1,8 +1,28 @@
-.stay-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
-.stay-choice{overflow:hidden;border-radius:22px;background:#eee9d9}
-.stay-choice>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-.stay-choice>div{padding:clamp(20px,4vw,36px);display:flex;align-items:flex-start;flex-wrap:wrap;gap:12px}
-.stay-choice h2{flex-basis:100%;font-size:clamp(1.35rem,3vw,2.4rem)}
+.stay-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 1.6vw, 1.5rem);
+}
+a.stay-choice {
+  min-height: clamp(22rem, 37vw, 37rem);
+  color: #fff;
+  text-decoration: none;
+}
+a.stay-choice:focus-visible { outline: 2px solid #103640; outline-offset: 4px; }
+.stay-choice h2 {
+  color: #fff;
+  font-size: clamp(1.55rem, 3.65vw, 3.8rem);
+  line-height: 1.04;
+  overflow-wrap: break-word;
+}
+.stay-choice-description { margin-top: .75rem; }
+.stay-choice .pill { margin-top: clamp(1rem, 3vw, 2rem); }
+a.stay-choice:hover .pill { background: #fff; color: #103640; }
+@media (max-width: 700px) {
+  .stay-choices { grid-template-columns: minmax(0, 1fr); }
+  a.stay-choice { min-height: clamp(19rem, 85vw, 23rem); }
+  .stay-choice h2 { font-size: clamp(1.55rem, 6vw, 2.4rem); }
+}
 .stay-description{max-width:980px}
 .stay-description h2,.first-longwave h2,.reviews-index h2{overflow-wrap:anywhere}
 .stay-description details,.brief-page .brief-faq-group details{border:1px solid #d5cfbd;border-radius:14px;background:#fffdf6;margin-block:10px;padding:0}
@@ -29,12 +49,6 @@
 @media(max-width:900px){.reviews-index .content-quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.stay-choices,.reviews-index .content-quotes{grid-template-columns:minmax(0,1fr)}}
 
-.stay-picker{padding-bottom:clamp(20px,4vw,48px)}
-.stay-picker h1{font-size:clamp(2.6rem,7vw,5.75rem);margin-block:12px}
-.stay-choices{padding-bottom:clamp(44px,9vw,120px)}
-a.stay-choice{display:block;color:inherit;text-decoration:none}
-a.stay-choice:focus-visible{outline:2px solid currentColor;outline-offset:4px}
-a.stay-choice span{display:inline-flex;align-items:center;gap:8px;font-weight:700}
-a.stay-choice span svg{width:1em;height:1em}
-a.stay-choice:hover span{text-decoration:underline}
+.stay-picker{padding-block:clamp(2rem,4vw,4rem) clamp(2.5rem,7vw,6rem)}
+.stay-picker h1{font-size:clamp(2.6rem,7vw,5.75rem);margin-block:0 clamp(1.25rem,3vw,2.5rem)}
 .stay-description>.pill+.pill{margin-inline-start:12px}
