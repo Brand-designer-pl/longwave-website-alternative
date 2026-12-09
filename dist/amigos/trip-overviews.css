@@ -143,3 +143,23 @@
   .overview-post { grid-template-columns: minmax(0, 1fr); }
   .overview-post > img { height: auto; min-height: 0; aspect-ratio: 3 / 2; }
 }
+
+.overview-team { align-items: start; }
+.overview-team-copy { min-width: 0; }
+.overview-team .overview-team-title {
+  position: relative;
+  z-index: 1;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.25rem, 6.2vw, 2.4rem);
+  line-height: 1.07;
+}
+.overview-team-claim { font-size: clamp(1.1rem, 1.6vw, 1.45rem); }
+@media (min-width: 1000px) {
+  .overview-team .overview-team-title {
+    max-width: none;
+    font-size: clamp(3.15rem, 5vw, 6.5rem);
+    text-shadow: 0 1px 3px #fbf8e9, 0 0 7px #fbf8e9;
+  }
+}
