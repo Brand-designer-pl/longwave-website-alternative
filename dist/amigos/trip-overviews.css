@@ -113,3 +113,33 @@
   .overview-hero .content-hero-actions { flex-wrap: wrap; }
 }
 .newsletter-frame { max-width: 100%; }
+.overview-post {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  margin-top: 2rem;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #eee8d8;
+}
+.overview-post > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 15rem;
+  object-fit: cover;
+}
+.overview-post-copy {
+  align-self: center;
+  min-width: 0;
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+}
+.overview-post h3 {
+  font-size: clamp(1.4rem, 3vw, 2.4rem);
+  line-height: 1.15;
+  margin: 0;
+}
+.overview-post .pill { margin-top: .5rem; }
+@media (max-width: 700px) {
+  .overview-post { grid-template-columns: minmax(0, 1fr); }
+  .overview-post > img { height: auto; min-height: 0; aspect-ratio: 3 / 2; }
+}
