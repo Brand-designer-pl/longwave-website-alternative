@@ -16,7 +16,7 @@
       "file": "menu/podpisane-20261207/o-longwave.webp",
       "position": "50% 50%"
     },
-    "Wyjazdy dla dorosłych i rodzin": {
+    "Wyjazdy dla każdego": {
       "file": "menu/podpisane-20261207/dla-doroslych.webp",
       "position": "50% 50%"
     },
@@ -26,6 +26,10 @@
     }
   },
   "links": {
+    "wyjazdy/": {
+      "file": "menu/podpisane-20261207/dla-doroslych.webp",
+      "position": "50% 50%"
+    },
     "#wyjazdy": {
       "file": "menu/podpisane-20261207/kalendarz.webp",
       "position": "50% 50%"
