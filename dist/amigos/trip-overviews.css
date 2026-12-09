@@ -61,7 +61,31 @@
 .overview-cards article > div { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 1.35rem; }
 .overview-cards img, .overview-group-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .overview-cards h3 { font: inherit; font-weight: 800; font-size: 1.35rem; margin: 0; }
-.overview-cards ul { padding-inline-start: 1.2rem; margin-block: 0 1rem; }
+.overview-cards ul {
+  align-self: stretch;
+  display: grid;
+  gap: 0.6rem;
+  list-style: none;
+  padding: 0.8rem 0;
+  margin: 0 0 1rem;
+  border-block: 1px solid #25251c26;
+}
+.overview-cards li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+.overview-cards li svg {
+  flex: 0 0 1em;
+  width: 1em;
+  height: 1em;
+  margin-top: 0.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .overview-cards .pill { margin-top: auto; }
 .overview-team { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.25rem, 4vw, 4rem); align-items: center; }
 .overview-team img { width: 100%; height: auto; border-radius: 20px; }
