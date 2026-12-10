@@ -1,6 +1,7 @@
 """Original LONGWAVE line art: matching static SVG and Lottie trim-path assets."""
 import json
 from pathlib import Path
+STROKE = '#795c38'
 ROOT = Path(__file__).resolve().parents[1] / 'dist/amigos/art'
 
 def path(start, curves, closed=False):
@@ -27,10 +28,10 @@ board = [path((72,15), [((44,21),(24,58),(28,82)),((48,78),(76,45),(72,15))],Tru
          path((55,75), [((67,68),(70,82),(83,75))])]
 for name, paths in [('wave',wave), ('sun',sun), ('board',board)]:
     shapes = [{'ty':'sh','ks':{'a':0,'k':shape},'nm':f'{name}-{i}'} for i,(_,shape) in enumerate(paths)]
-    shapes += [{'ty':'st','c':{'a':0,'k':[.157,.486,.514,1]},'o':{'a':0,'k':100},'w':{'a':0,'k':2.3},'lc':2,'lj':2},
+    shapes += [{'ty':'st','c':{'a':0,'k':[*(int(STROKE[i:i+2], 16) / 255 for i in (1, 3, 5)), 1]},'o':{'a':0,'k':100},'w':{'a':0,'k':2.3},'lc':2,'lj':2},
                {'ty':'tm','s':{'a':0,'k':0},'e':{'a':1,'k':[{'t':0,'s':[18],'e':[100],'o':{'x':[.3],'y':[0]},'i':{'x':[.6],'y':[1]}},{'t':89,'s':[100]}]},'o':{'a':0,'k':0},'m':1}]
     transform = {k:{'a':0,'k':v} for k,v in {'o':100,'r':0,'p':[0,0,0],'a':[0,0,0],'s':[100,100,100]}.items()}
     data = dict(v='5.13.0',fr=30,ip=0,op=90,w=100,h=100,nm='LONGWAVE '+name,ddd=0,assets=[],layers=[dict(ddd=0,ind=1,ty=4,nm=name,sr=1,ks=transform,ao=0,shapes=shapes,ip=0,op=90,st=0,bm=0)])
     (ROOT / f'{name}.json').write_text(json.dumps(data,separators=(',',':'))+'\n')
-    svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#287c83" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">' + ''.join(f'<path d="{d}"/>' for d,_ in paths) + '</svg>\n'
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="{STROKE}" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">' + ''.join(f'<path d="{d}"/>' for d,_ in paths) + '</svg>\n'
     (ROOT / f'{name}.svg').write_text(svg)

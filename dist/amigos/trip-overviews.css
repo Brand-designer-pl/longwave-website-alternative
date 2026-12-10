@@ -9,7 +9,7 @@
   background: #e6decb;
   color: #141412;
 }
-.overview-hero .content-hero-actions .pill:is(:hover, :focus-visible) { color: #fff; }
+.overview-hero .content-hero-actions .pill:is(:hover, :focus-visible) { color: var(--button-fill-ink); }
 .overview-section, .trip-picker[id] { scroll-margin-top: 7rem; }
 .overview-section h2, .overview-group-intro h1 {
   font-size: clamp(1.75rem, 4vw, 4rem);

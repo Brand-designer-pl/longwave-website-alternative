@@ -73,9 +73,11 @@ def prepare():
   text=re.sub(r'<link rel="stylesheet" href="[^"]*client-corrections.css[^"]*">','',text)
   version=hashlib.sha256((output/'amigos/client-corrections.css').read_bytes()).hexdigest()[:12]
   text=text.replace('</head>','<link rel="stylesheet" href="'+depth+'client-corrections.css?v='+version+'"></head>')
-  for asset in ('home-refresh.js','reviews.js','home-refresh.css','brief-pages.css','brief-pages.js'):
+  for asset in ('home-refresh.js','reviews.js','home-refresh.css','brief-pages.css','brief-pages.js',
+                'completion.css','content-pages.css','locations.css','support-layouts.css',
+                'trip-overviews.css','trip-picker.css'):
    v=hashlib.sha256((output/'amigos'/asset).read_bytes()).hexdigest()[:12]
-   text=re.sub(re.escape(asset)+r'\?v=[^\"\']+',asset+'?v='+v,text)
+   text=re.sub(re.escape(asset)+r'(?:\?v=[^\"\']+)?(?=["\'])',asset+'?v='+v,text)
   text=mark_long_headings(mark_action_arrows(text))
   text=re.sub(r'<link\b[^>]*rel=[\"\']canonical[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*(?:property|name)=[\"\']og:url[\"\'][^>]*>','',text)

@@ -36,7 +36,7 @@ a.stay-choice:hover .pill { background: #fff; color: #103640; }
 .blog-index input[type=radio]{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
 .blog-index label{display:inline-block;cursor:pointer;margin:0 7px 8px 0;padding:8px 15px;border:1px solid;border-radius:100px}
 .blog-index input:checked+label{background:#141414;color:#fff}
-.blog-index input:focus-visible+label{outline:2px solid #13697a;outline-offset:3px}
+.blog-index input:focus-visible+label{outline:2px solid var(--accent-sand-ink);outline-offset:3px}
 .blog-index .blog-cards{margin-top:20px}
 #blog-camps:checked~.blog-cards [data-category]:not([data-category=camps]),
 #blog-sport:checked~.blog-cards [data-category]:not([data-category=sport]),

@@ -173,16 +173,16 @@ main section > :where(.section-heading, header):where(:has(> h2):has(+ *)) {
 .newsletter-fields button {
   min-height: 48px;
   padding: 10px 18px;
-  border: 1px solid #fff3cc;
+  border: 1px solid var(--accent-sand);
   border-radius: 999px;
-  background: #fff3cc;
+  background: var(--accent-sand);
   color: #080808;
   font: 800 14px/1.35 Manrope, sans-serif;
   cursor: pointer;
 }
 .newsletter-fields button:hover { background: #fff; border-color: #fff; }
 .newsletter-subscribe :is(input, button, a):focus-visible {
-  outline: 2px solid #fff3cc;
+  outline: 2px solid var(--accent-sand);
   outline-offset: 3px;
 }
 .newsletter-subscribe .newsletter-consent {
@@ -199,7 +199,7 @@ main section > :where(.section-heading, header):where(:has(> h2):has(+ *)) {
   width: 17px;
   height: 17px;
   margin: 0;
-  accent-color: #fff3cc;
+  accent-color: var(--accent-sand);
 }
 .home-footer .newsletter-privacy {
   width: fit-content;
@@ -326,7 +326,7 @@ body > .footer.home-footer {
   color: #fff;
   padding: 0 0 30px;
 }
-body > .home-footer .home-footer-grid h3 { color: #84c7c4; }
+body > .home-footer .home-footer-grid h3 { color: var(--accent-sand); }
 body > .home-footer .home-footer-grid nav a,
 body > .home-footer .footer-socials a { color: #fff; }
 body > .home-footer .footer-shore {
@@ -373,7 +373,7 @@ body.home-refresh .nav-shell > .account-link {
   max-width: none;
 }
 body.home-refresh .launch-strip {
-  background: #fff3cc;
+  background: var(--accent-sand);
   color: #080808;
 }
 @media (max-width: 700px) {
