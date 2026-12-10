@@ -5,6 +5,7 @@ import html,json,re,hashlib,importlib.util
 from pathlib import Path
 from urllib.parse import urljoin
 from faq_layout import apply_faq_layout
+from disclosure_markup import add_disclosure_controls
 ROOT=Path(__file__).resolve().parents[1]
 # Tag only directional arrows inside actions; leave account/menu/section icons alone.
 ARROW_PATHS={
@@ -57,6 +58,7 @@ def prepare():
  base=settings['preview_url'].rstrip('/')+'/'
  spec=importlib.util.spec_from_file_location('content_builder',ROOT/'tools/build-content-pages.py')
  mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+ disclosure_version=hashlib.sha256((output/'amigos/disclosures.js').read_bytes()).hexdigest()[:12]
  urls=[]
  for file in sorted((output/'amigos').rglob('index.html')):
   route=file.parent.relative_to(output/'amigos').as_posix();route='' if route=='.' else route+'/'
@@ -79,7 +81,11 @@ def prepare():
                 'trip-overviews.css','trip-picker.css'):
    v=hashlib.sha256((output/'amigos'/asset).read_bytes()).hexdigest()[:12]
    text=re.sub(re.escape(asset)+r'(?:\?v=[^\"\']+)?(?=["\'])',asset+'?v='+v,text)
-  text=mark_long_headings(mark_action_arrows(apply_faq_layout(text, route)))
+  text=add_disclosure_controls(apply_faq_layout(text, route))
+  if ' data-disclosure>' in text:
+   text=re.sub(r'<script defer src="[^"]*disclosures\.js\?v=[^"]+"></script>','',text)
+   text=text.replace('</head>',f'<script defer src="{depth}disclosures.js?v={disclosure_version}"></script></head>')
+  text=mark_long_headings(mark_action_arrows(text))
   text=re.sub(r'<link\b[^>]*rel=[\"\']canonical[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*(?:property|name)=[\"\']og:url[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*name=[\"\']robots[\"\'][^>]*>','',text)
