@@ -63,6 +63,11 @@
   filter: brightness(0);
   opacity: .58;
 }
+/* Keep the contrast between the two tones in the Academy artwork. */
+#partnerzy .academy-logo {
+  filter: grayscale(1);
+  opacity: 1;
+}
 :is(#media, #partnerzy) a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 4px;
