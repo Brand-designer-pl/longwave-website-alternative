@@ -1,4 +1,4 @@
-.location-hero{position:relative;isolation:isolate;background:var(--ocean);color:white}
+.location-hero{position:relative;isolation:isolate;background:#101010;color:white}
 .location-hero>img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover}
 .location-hero.has-photo::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,#03151dc7 0px,#03151d99 110px,#03151d00 280px),linear-gradient(180deg,transparent 0%,#10374220 36%,#09232dea 100%)}
 .location-hero-inner{min-height:clamp(460px,78svh,850px);display:flex;flex-direction:column;justify-content:space-between;gap:80px;padding-block:28px 48px}
@@ -6,7 +6,7 @@
 .location-hero h1,.location-index-title{font-size:clamp(3.5rem,10vw,10rem);overflow-wrap:anywhere}
 .location-hero h1{color:white}
 .location-hero p:not(.kicker){margin-block:16px;font-size:clamp(1.2rem,3vw,2rem)}
-.location-hero .pill{color:var(--ocean);background:white}
+.location-hero .pill{color:#000;background:white}
 .location-tabs{display:flex;flex-wrap:wrap;gap:8px 24px;padding-block:12px;border-bottom:1px solid #10374226}
 .location-tabs a{display:inline-flex;align-items:center;min-height:44px;font-weight:800}
 .location-copy>p,.location-note{max-width:62ch;margin-block:22px;font-size:clamp(1rem,2vw,1.35rem)}
@@ -47,7 +47,7 @@
 }
 
 /* Destination sections: palette sampled from Amigos Spain, 13 November 2026. */
-.destination-page{--destination-ink:#101010;--destination-muted:#59616b;--destination-panel:#f2f4f7;--destination-coal:#2a2a2a;--destination-navy:#24304a;color:var(--destination-ink)}
+.destination-page{--destination-ink:#101010;--destination-muted:#59616b;--destination-panel:#f2f4f7;--destination-coal:#2a2a2a;color:var(--destination-ink)}
 .destination-page h2,.destination-page h3{color:inherit}
 .destination-page h2{font-size:clamp(2.2rem,4.5vw,4.6rem);line-height:1.05;letter-spacing:-.055em;text-wrap:balance}
 .destination-page .kicker{font:400 .72rem/1.5 Manrope,Arial,sans-serif;letter-spacing:.16em}
@@ -92,13 +92,14 @@
 .destination-page .location-card h3{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.1}
 .destination-page .location-card .kicker{margin-bottom:14px;font-size:.65rem}
 .destination-page .location-card p:not(.kicker){margin-top:12px;color:var(--destination-muted);font-size:.95rem}
-.destination-booking{background:var(--destination-navy);color:white}
+.destination-booking{background:var(--accent-sand);color:#000}
 .destination-booking-grid{display:grid;grid-template-columns:1fr .4fr;align-items:center;gap:40px}
+.destination-booking :is(h2,.kicker){color:#000}
 .destination-booking h2{font-size:clamp(2.6rem,6vw,6rem)}
-.destination-booking p:not(.kicker){color:#d8dde7;margin-block:24px 30px;max-width:44ch;font-size:1.1rem}
+.destination-booking p:not(.kicker){color:#000;margin-block:24px 30px;max-width:44ch;font-size:1.1rem}
 .destination-booking .pill{background:#ede9d0;color:#101010;padding:16px 24px;font-size:1rem;gap:12px}
 .destination-booking .pill .destination-icon{width:22px;height:22px}
-.destination-booking-symbol .destination-icon{width:clamp(140px,20vw,260px);height:auto;aspect-ratio:1;color:#ffffff38;stroke-width:.65;margin-inline:auto}
+.destination-booking-symbol .destination-icon{width:clamp(140px,20vw,260px);height:auto;aspect-ratio:1;color:#0004;stroke-width:.65;margin-inline:auto}
 .destination-page .footer{background:#0e1118;color:#dedee3;padding-block:34px}
 @media(max-width:900px){
   .destination-intro{grid-template-columns:1fr}
