@@ -27,17 +27,23 @@ ICONS = {
     'search': 'M15 10a5 5 0 1 1-10 0 5 5 0 0 1 10 0Zm-1 4 6 6',
 }
 
-# Each image illustrates the corresponding approved text. Home Spot 2.0 imagery is visualisation.
+# Home Spot 2.0 uses the supplied architectural visualisations.
 STORIES = {
     'home-spot': [
-        (0, 'Jak powstał Home Spot', 'places/jastarnia-relaks.webp', 'Strefa odpoczynku w Home Spot Jastarnia'),
-        (1, 'Domki i Tiny House', 'places/jastarnia-domek.webp', 'Drewniany domek Home Spot Jastarnia'),
-        (2, 'Wspólna kuchnia i strefa odpoczynku', 'places/jastarnia-kuchnia.webp', 'Wspólna kuchnia Home Spot Jastarnia'),
+        (0, 'Jak powstał Home Spot', 'Nasza pierwsza surferska baza nad Zatoką Pucką.',
+         'Historia bazy', 'places/jastarnia-relaks.webp', 'Strefa odpoczynku w Home Spot Jastarnia'),
+        (1, 'Domki i Tiny House', 'Cztery domki z lustrzanymi frontami i jeden Tiny House.',
+         'Szczegóły domków', 'places/jastarnia-domek.webp', 'Drewniany domek Home Spot Jastarnia'),
+        (2, 'Wspólna kuchnia i strefa odpoczynku', 'Miejsce na śniadanie, kawę i wieczór w dobrym towarzystwie.',
+         'Przestrzeń i udogodnienia', 'places/jastarnia-kuchnia.webp', 'Wspólna kuchnia Home Spot Jastarnia'),
     ],
     'home-spot-2': [
-        (0, 'Nowy rozdział w Jastarni', 'places/home-spot-2-front.webp', 'Wizualizacja wejścia do Home Spot 2.0'),
-        (2, 'Cztery domki, 24 miejsca', 'places/home-spot-2-aerial.webp', 'Wizualizacja układu domków Home Spot 2.0'),
-        (3, 'Pod wspólnym dachem', 'places/home-spot-2-lounge.webp', 'Wizualizacja wspólnej strefy Home Spot 2.0'),
+        (0, 'Nowy rozdział w Jastarni', 'Druga baza LONGWAVE na kempingu Molo Surf.',
+         'Historia bazy', 'places/home-spot-2-front.webp', 'Wizualizacja wejścia do Home Spot 2.0'),
+        (2, 'Cztery domki, 24 miejsca', 'Sześć miejsc noclegowych w każdym domku.',
+         'Szczegóły domków', 'places/home-spot-2-aerial.webp', 'Wizualizacja układu domków Home Spot 2.0'),
+        (3, 'Pod wspólnym dachem', 'Duża wspólna przestrzeń z aneksem kuchennym.',
+         'Przestrzeń i udogodnienia', 'places/home-spot-2-lounge.webp', 'Wizualizacja wspólnej strefy Home Spot 2.0'),
     ],
 }
 
@@ -83,21 +89,20 @@ def disclosure(item, symbol, list_ranges=()):
 def render_base(route, base, data, photo, pill, rel, booking):
     is_original = base['id'] == 'home-spot'
     story = []
-    story_links = []
-    for i, title, filename, alt in STORIES[base['id']]:
+    for i, title, lead, action, filename, alt in STORIES[base['id']]:
         lists = ((1, 3),) if is_original and i == 1 else ((1, 5),) if not is_original and i == 2 else ()
-        story_id = f'stay-story-{i}'
-        story_links.append(f'<a href="#{story_id}">{html.escape(title)}</a>')
-        story.append(f'<article class="stay-story-card" id="{story_id}">{photo(route,filename,alt)}'
-                     f'<div class="stay-story-copy"><h3>{title}</h3>{rich_copy(base["sections"][i]["paragraphs"],lists)}</div></article>')
+        copy = rich_copy(base['sections'][i]['paragraphs'], lists)
+        story.append(
+            f'<article class="stay-story-card" id="stay-story-{i}">{photo(route,filename,alt)}'
+            f'<div class="stay-story-copy"><h3>{html.escape(title)}</h3><p>{html.escape(lead)}</p>'
+            f'<details><summary>{html.escape(action)}</summary><div>{copy}</div></details></div></article>'
+        )
 
     cta = pill(route, 'Zaplanuj pobyt', booking)
     early = ('<section class="wrap section stay-stories" id="informacje-o-bazie">'
              f'<div class="stay-story-heading" id="dostepnosc"><div><h2>Poznaj {html.escape(base["title"])}</h2>'
              '<p><strong>Kemping Molo Surf</strong>, ul. Rybacka 33, Jastarnia.</p></div>'
-             f'{cta}</div><nav class="stay-story-links" aria-label="O bazie">'
-             + ''.join(story_links) + '</nav>'
-             '<div class="stay-story-track" role="region" aria-label="Historie i zdjęcia bazy" tabindex="0">'
+             f'{cta}</div><div class="stay-story-grid">'
              + ''.join(story) + '</div></section>')
 
     topics = ''.join(disclosure(base['sections'][index], icon, ranges)
