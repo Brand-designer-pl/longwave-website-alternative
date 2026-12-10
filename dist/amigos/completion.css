@@ -188,3 +188,8 @@ body main .stay-booking h2 {
   color: #000;
   --button-fill: #fff9e6;
 }
+
+/* Below the shared .wrap maximum, the reservation panel reaches both edges. */
+@media (max-width: 1560px) {
+  .stay-booking { border-radius: 0; }
+}
