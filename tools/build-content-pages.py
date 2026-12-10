@@ -107,7 +107,7 @@ def shell(route,title,desc,body):
 def hero(route,title,kicker,lead,img):
  page=next((p for p in PAGES if p['route']==route),{})
  post=next((p for p in POSTS if 'blog/'+p['slug']==route),{})
- action=('Sprawdź terminy','wyjazdy/#terminy' if route in HIDDEN_UPCOMING else '#terminy') if page.get('offers') else page.get('cta') or ('Poznaj miejsce' if route.startswith('noclegi/') else 'Czytaj historię' if route.startswith('blog/') else 'Odkryj więcej','#szczegoly')
+ action=('Sprawdź terminy',APP+'#oferty' if route in HIDDEN_UPCOMING else '#terminy') if page.get('offers') else page.get('cta') or ('Poznaj miejsce' if route.startswith('noclegi/') else 'Czytaj historię' if route.startswith('blog/') else 'Odkryj więcej','#szczegoly')
  focal=page.get('heroPosition','50% 50%'); mobile=page.get('heroPositionMobile','72% 50%' if route=='blog/szkolenia-surfingowe-nad-baltykiem' else focal)
  buttons=pill(route,action[0],action[1]) if not action[1].startswith('#') else f'<a class="pill" href="{action[1]}">{E(action[0])}{ARROW}</a>'
  if action[1]!='#szczegoly':buttons+='<a class="hero-detail" href="#szczegoly">Poznaj szczegóły<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>'
