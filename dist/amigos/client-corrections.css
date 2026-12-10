@@ -373,11 +373,8 @@ body.home-refresh .nav-shell > .account-link {
   max-width: none;
 }
 body.home-refresh .launch-strip {
-  color: #fff;
-  text-shadow: 0 1px 3px #442a17;
-}
-body.home-refresh .launch-strip .icon {
-  filter: drop-shadow(0 1px 1px #442a17);
+  background: #fff3cc;
+  color: #080808;
 }
 @media (max-width: 700px) {
   body.home-refresh .nav-shell > .account-link { padding-inline-start: 31px; width: 98px; }
