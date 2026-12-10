@@ -74,12 +74,14 @@
   opacity: 1;
   --logo-backdrop: #222;
 }
+#partnerzy a:focus-visible .zasada-logo { filter: brightness(0); }
 @media (hover: hover) {
   :is(#media, #partnerzy) a:hover img {
     filter: none;
     opacity: 1;
     --logo-backdrop: #222;
   }
+  #partnerzy a:hover .zasada-logo { filter: brightness(0); }
 }
 @media (prefers-reduced-motion: no-preference) {
   :is(#media, #partnerzy) img { transition: filter .2s ease, opacity .2s ease; }
