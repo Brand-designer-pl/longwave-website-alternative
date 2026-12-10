@@ -49,6 +49,11 @@ a.stay-choice:hover .pill { background: #fff; color: #000; }
 @media(max-width:900px){.reviews-index .content-quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.stay-choices,.reviews-index .content-quotes{grid-template-columns:minmax(0,1fr)}}
 
+/* This page starts with its title, so reserve the menu’s height above it. */
+body.content-page:has(main > .stay-picker) > .interior-head {
+  position: relative;
+  inset: auto;
+}
 .stay-picker{padding-block:clamp(2rem,4vw,4rem) clamp(2.5rem,7vw,6rem)}
 .stay-picker h1{font-size:clamp(2.6rem,7vw,5.75rem);margin-block:0 clamp(1.25rem,3vw,2.5rem)}
 .stay-description>.pill+.pill{margin-inline-start:12px}
