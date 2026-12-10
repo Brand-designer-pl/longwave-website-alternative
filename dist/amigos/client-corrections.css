@@ -407,6 +407,7 @@ body main .faq-layout {
   margin: 0 0 1rem;
 }
 body main details[data-disclosure] {
+  --disclosure-inset: clamp(14px, 2.4vw, 36px);
   margin: 0;
   padding: 0;
   border: 0;
@@ -420,7 +421,8 @@ body main details[data-disclosure] > summary {
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
-  padding: 1rem 0;
+  padding-block: 1rem;
+  padding-inline: var(--disclosure-inset);
   min-height: 54px;
   cursor: pointer;
   list-style: none;
@@ -429,7 +431,7 @@ body main details[data-disclosure] > summary {
 }
 body main details[data-disclosure] > summary::-webkit-details-marker { display: none; }
 body main details[data-disclosure] > summary::after { content: none; }
-.faq-questions .faq-question { min-width: 0; overflow-wrap: anywhere; }
+details[data-disclosure] > summary > :is(h3,span) { min-width: 0; overflow-wrap: anywhere; }
 details[data-disclosure] > summary .faq-toggle {
   flex: 0 0 20px;
   width: 20px;
@@ -440,11 +442,10 @@ details[data-disclosure] > summary .faq-toggle {
   stroke-linecap: round;
 }
 details[data-disclosure][open]:not([data-disclosure-closing]) > summary .faq-toggle-vertical { visibility: hidden; }
-body main details[data-disclosure] > :not(summary) { padding: 0 2.25rem 1rem 0; }
+body main details[data-disclosure] > :not(summary) { padding: 0 var(--disclosure-inset) 1rem; }
 body main details[data-disclosure] > summary,
 body main details[data-disclosure] > summary :is(h3,span) { text-decoration: none; }
 body main details[data-disclosure] > summary > .faq-toggle { margin-inline-start: auto; }
-body main .brief-topic-card[data-disclosure] > summary { padding-inline: 1rem; }
 body main .brief-topic-card[data-disclosure] > summary > svg:not(.faq-toggle) { flex-shrink: 0; }
 body main .community-details[data-disclosure] { width: 100%; }
 @media (hover: hover) {

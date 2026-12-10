@@ -109,7 +109,6 @@ body main .stay-story-card details[data-disclosure] {
 }
 body main .stay-story-card details[data-disclosure] > summary { padding-block: .75rem; min-height: 44px; }
 body main .stay-story-card details[data-disclosure] > summary:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
-body main .stay-story-card details[data-disclosure] > :not(summary) { padding-inline: 0; }
 @media (min-width: 841px) {
   .stay-story-copy h3 { min-height: 2.3em; }
   .stay-story-copy > p { min-height: 3.3em; }
@@ -134,7 +133,6 @@ body main .stay-story-card details[data-disclosure] > :not(summary) { padding-in
   stroke-linecap: round;
 }
 .stay-topic-copy > * { max-width: 72ch; }
-body main details[data-disclosure] > .stay-topic-copy { padding-inline-start: 2.5rem; }
 .stay-faq { margin-block-start: 0; }
 .stay-other .location-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 36px); }
 .stay-other .location-card { display: flex; flex-direction: column; min-height: 10rem; overflow: hidden; border-radius: 18px; background: #f0ebdc; }
@@ -142,7 +140,6 @@ body main details[data-disclosure] > .stay-topic-copy { padding-inline-start: 2.
 .stay-other .location-card > div { margin-block-start: auto; padding: 22px; }
 @media (max-width: 740px) {
   .stay-other .location-grid { grid-template-columns: minmax(0, 1fr); }
-  body main details[data-disclosure] > .stay-topic-copy { padding-inline: 0; }
 }
 .stay-story-heading > div { flex: 1 1 34rem; min-width: 0; }
 body main .stay-story-heading h2 {
@@ -192,20 +189,4 @@ body main .stay-booking h2 {
 /* Below the shared .wrap maximum, the reservation panel reaches both edges. */
 @media (max-width: 1560px) {
   .stay-booking { border-radius: 0; }
-}
-
-/* Keep both accordion icons away from the outer edges of each row. */
-body main :is(.stay-topics,.stay-faq) details[data-disclosure] {
-  --stay-topic-inset: clamp(14px, 2.4vw, 36px);
-}
-body main :is(.stay-topics,.stay-faq) details[data-disclosure] > summary {
-  padding-inline: var(--stay-topic-inset);
-}
-body main :is(.stay-topics,.stay-faq) details[data-disclosure] > .stay-topic-copy {
-  padding-inline: calc(var(--stay-topic-inset) + 2.5rem) var(--stay-topic-inset);
-}
-@media (max-width: 740px) {
-  body main :is(.stay-topics,.stay-faq) details[data-disclosure] > .stay-topic-copy {
-    padding-inline: var(--stay-topic-inset);
-  }
 }
