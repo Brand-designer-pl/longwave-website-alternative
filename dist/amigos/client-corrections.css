@@ -465,3 +465,18 @@ body:has(> .home-footer .footer-shore) main >
 .faq-layout:nth-last-child(1 of :is(section,article,.section,.support-next):not([hidden])) {
   padding-block-end: clamp(36px, 5vw, 72px);
 }
+
+/* Keep the closing camp invitation readable and leave space above its action. */
+body main .first-longwave > .wrap {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: clamp(16px, 2vw, 28px);
+  text-align: start;
+}
+body main .first-longwave > .wrap > :is(h2,p) {
+  color: #000;
+  margin: 0;
+}
+body main .first-longwave > .wrap > .pill {
+  margin-block-start: clamp(12px, 1.8vw, 24px);
+}
