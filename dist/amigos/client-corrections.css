@@ -383,3 +383,71 @@ body.home-refresh .launch-strip {
 @media (max-width: 700px) {
   body.home-refresh .nav-shell > .account-link { padding-inline-start: 31px; width: 98px; }
 }
+
+/* FAQ sections share one responsive layout and native accordion controls. */
+body main .faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+}
+.faq-layout > * { min-width: 0; }
+.faq-layout .faq-intro :is(h2,h3) {
+  font-size: clamp(1.7rem, 3.25vw, 3.5rem);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.faq-intro > p { margin-block: 1rem 0; }
+.faq-intro > .pill { margin: 1.5rem 0 0; }
+.faq-intro > .pill + .pill { margin: .75rem 0 0; }
+.stay-faq { margin-block-start: clamp(40px, 6vw, 72px); }
+.faq-questions > .faq-topic { padding: 0; }
+.faq-questions > .faq-topic + .faq-topic { margin-block-start: clamp(32px, 5vw, 56px); }
+.faq-questions .faq-topic > h2 {
+  font-size: clamp(1.2rem, 2vw, 1.75rem);
+  margin: 0 0 1rem;
+}
+body main .faq-questions details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  border-bottom-color: color-mix(in srgb, currentColor 28%, transparent);
+  border-radius: 0;
+  background: transparent;
+}
+body main .faq-questions details > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  min-height: 54px;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 800;
+  line-height: 1.4;
+}
+body main .faq-questions summary::-webkit-details-marker { display: none; }
+body main .faq-questions details > summary::after { content: none; }
+.faq-questions .faq-question { min-width: 0; overflow-wrap: anywhere; }
+.faq-questions .faq-toggle {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+.faq-questions details[open] > summary .faq-toggle-vertical { visibility: hidden; }
+body main .faq-questions details > :not(summary) { padding: 0 2.25rem 1rem 0; }
+@media (hover: hover) {
+  body main .faq-questions details > summary:hover .faq-question {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+}
+@media (max-width: 740px) {
+  body main .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+}

@@ -4,6 +4,7 @@ Production indexing, canonical URLs and sitemap require an approved final domain
 import html,json,re,hashlib,importlib.util
 from pathlib import Path
 from urllib.parse import urljoin
+from faq_layout import apply_faq_layout
 ROOT=Path(__file__).resolve().parents[1]
 # Tag only directional arrows inside actions; leave account/menu/section icons alone.
 ARROW_PATHS={
@@ -78,7 +79,7 @@ def prepare():
                 'trip-overviews.css','trip-picker.css'):
    v=hashlib.sha256((output/'amigos'/asset).read_bytes()).hexdigest()[:12]
    text=re.sub(re.escape(asset)+r'(?:\?v=[^\"\']+)?(?=["\'])',asset+'?v='+v,text)
-  text=mark_long_headings(mark_action_arrows(text))
+  text=mark_long_headings(mark_action_arrows(apply_faq_layout(text, route)))
   text=re.sub(r'<link\b[^>]*rel=[\"\']canonical[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*(?:property|name)=[\"\']og:url[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*name=[\"\']robots[\"\'][^>]*>','',text)
