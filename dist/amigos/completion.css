@@ -159,7 +159,7 @@ body main .stay-story-heading h2 {
   margin-block: clamp(24px, 4vw, 56px);
   padding: clamp(24px, 4vw, 56px);
   border-radius: clamp(16px, 2.5vw, 28px);
-  background: var(--accent-sand);
+  background: #f0ebdc;
   color: #000;
 }
 .stay-booking > div:first-child { flex: 1 1 24rem; min-width: 0; }
@@ -192,4 +192,20 @@ body main .stay-booking h2 {
 /* Below the shared .wrap maximum, the reservation panel reaches both edges. */
 @media (max-width: 1560px) {
   .stay-booking { border-radius: 0; }
+}
+
+/* Keep both accordion icons away from the outer edges of each row. */
+body main :is(.stay-topics,.stay-faq) details[data-disclosure] {
+  --stay-topic-inset: clamp(14px, 2.4vw, 36px);
+}
+body main :is(.stay-topics,.stay-faq) details[data-disclosure] > summary {
+  padding-inline: var(--stay-topic-inset);
+}
+body main :is(.stay-topics,.stay-faq) details[data-disclosure] > .stay-topic-copy {
+  padding-inline: calc(var(--stay-topic-inset) + 2.5rem) var(--stay-topic-inset);
+}
+@media (max-width: 740px) {
+  body main :is(.stay-topics,.stay-faq) details[data-disclosure] > .stay-topic-copy {
+    padding-inline: var(--stay-topic-inset);
+  }
 }
