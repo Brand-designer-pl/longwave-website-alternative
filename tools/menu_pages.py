@@ -120,6 +120,21 @@ def section(route,s,i):
  pic=f'<figure class="brief-section-photo{photo_class}">{image(route,s["image"])}</figure>' if s.get('image') else ''
  if kind=='note':heading='<span class="brief-tape">OFFLINE IS THE NEW LUXURY</span>'+heading
  return f'<section class="brief-section brief-section--{kind}'+(' brief-reverse' if s.get('photoSide')=='left' or (i%2 and not s.get('photoSide')) else '')+f'" id="{ident}"><div class="wrap brief-section-grid'+(' brief-section-grid--text' if not pic else '')+f'"><div class="brief-copy">{heading}{content}</div>{pic}</div></section>'
+# These two symbols pair the subject of the safety topic with a recognizable outline.
+SAFETY_TOPIC_ICONS = {
+ 'calendar': (
+  'M12 19H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3'
+  'M3 8h14M7 2v4m6-4v4M7 12h3m-3 3h3'
+  'M22 14c0 3-4 7-4 7s-4-4-4-7a4 4 0 0 1 8 0Z'
+  'M19 14a1 1 0 1 0-2 0 1 1 0 0 0 2 0Z'
+ ),
+ 'first-aid': (
+  'M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2'
+  'M5 7h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z'
+  'M11 10h2v3h3v2h-3v3h-2v-3H8v-2h3Z'
+ ),
+}
+
 def section_grid(route, sections):
  keys=[section['icon'] for section in sections]
  if len(keys) != len(set(keys)):
@@ -128,10 +143,12 @@ def section_grid(route, sections):
  for i, section in enumerate(sections):
   title=section['title']
   ident=section.get('id', 'sekcja-'+str(i))
+  icon=section['icon']
+  outline=SAFETY_TOPIC_ICONS.get(icon, FEATURE_ICONS[icon])
   photo='<figure>'+image(route,section['image'])+'</figure>' if section.get('image') else ''
   cards.append(
    f'<details class="brief-topic-card" id="{E(ident)}">'
-   f'<summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{FEATURE_ICONS[section["icon"]]}"/></svg><h3>{E(title)}</h3>'
+   f'<summary><svg class="brief-topic-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="{outline}"/></svg><h3>{E(title)}</h3>'
    '<svg class="brief-topic-toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>'
    f'<div class="brief-topic-body">{copy(section["blocks"])}{photo}</div></details>'
   )
