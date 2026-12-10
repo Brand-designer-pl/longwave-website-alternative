@@ -191,30 +191,20 @@ def lodging_page():
  route='noclegi'
  data=json.loads((ROOT/'sources/jastarnia-stays.json').read_text())
  shell(route,'Noclegi w Jastarni – LONGWAVE Home Spot','Wybierz jedną z dwóch baz LONGWAVE na kempingu Molo Surf w Jastarni.',lodging_picker(data))
- for base in data['bases']:
-  add_stay_details(STAY_ROUTES[base['id']],base,data)
+ refresh_stay_details(data)
 
-def add_stay_details(route,base,data):
- file=SITE/route/'index.html'
- if not file.exists():return
- start='<!-- STAY_DETAILS_START -->'
- end='<!-- STAY_DETAILS_END -->'
- htmltext=re.sub(re.escape(start)+'.*?'+re.escape(end),'',file.read_text(),flags=re.S)
- css='<link rel="stylesheet" href="../../completion.css?v=stays-20261207">'
- if css not in htmltext:htmltext=htmltext.replace('</head>',css+'</head>',1)
- details=''.join(
-  f'<details><summary>{E(item["title"])}</summary><div>{paragraphs(item["paragraphs"])}</div></details>'
-  for item in base['sections'][1:]+data['shared']
- )
- faq=''.join(
-  f'<details><summary>{E(item["title"])}</summary><div>{paragraphs(item["paragraphs"])}</div></details>'
-  for item in data['faq']
- )
- section=(f'<section class="wrap section stay-description" id="informacje-o-bazie"><h2>Poznaj {E(base["title"])}</h2>'
-  '<p><strong>Kemping Molo Surf</strong>, ul. Rybacka 33, Jastarnia.</p>'
-  +paragraphs(base['sections'][0]['paragraphs'])+details+'<h3>Warto wiedzieć przed rezerwacją</h3>'+faq
-  +pill(route,'Sprawdź dostępność w Hotres',BOOKING)+pill(route,'Wróć do wyboru noclegu','noclegi')+'</section>')
- file.write_text(htmltext.replace('</main>',start+section+end+'</main>',1))
+def refresh_stay_details(data=None):
+ from stay_content import install_sections, render_base
+ if data is None: data=json.loads((ROOT/'sources/jastarnia-stays.json').read_text())
+ for base in data['bases']:
+  route=STAY_ROUTES[base['id']]
+  file=SITE/route/'index.html'
+  if not file.exists(): continue
+  htmltext=file.read_text()
+  if 'completion.css' not in htmltext:
+   htmltext=htmltext.replace('</head>','<link rel="stylesheet" href="../../completion.css"></head>',1)
+  early,end=render_base(route,base,data,photo,pill,rel,BOOKING)
+  file.write_text(install_sections(htmltext,early,end,base['id']=='home-spot'))
 
 def build_completion_pages():
  r='blog';body=hero(r,'Blog LONGWAVE – obozy, podróże i sporty wodne','Blog','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','transfer-20261207/blog-hero.jpg')

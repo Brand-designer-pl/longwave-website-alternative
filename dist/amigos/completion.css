@@ -64,3 +64,93 @@ a.stay-choice:hover .pill { background: #fff; color: #000; }
   font: 700 clamp(1rem, 2vw, 1.65rem)/1.25 var(--font-body, sans-serif);
   letter-spacing: 0;
 }
+
+/* Lodging stories and practical information share the page's full content width. */
+.stay-stories, .stay-topics, .stay-faq, .stay-booking, .stay-other {
+  padding-block: clamp(42px, 6vw, 88px);
+}
+.stay-story-heading, .stay-booking {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: clamp(20px, 4vw, 52px);
+}
+.stay-story-heading .pill, .stay-booking .pill { flex-shrink: 0; }
+.stay-story-heading p, .stay-booking p { margin-block: 1rem 0; }
+.stay-stories .stay-story-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-block: 28px 16px;
+}
+.stay-story-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.stay-story-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 88%;
+  align-items: start;
+  gap: clamp(16px, 2.5vw, 36px);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 14px;
+}
+.stay-story-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  overflow: hidden;
+  border-radius: 20px;
+  background: #f0ebdc;
+  color: #000;
+  scroll-snap-align: start;
+}
+.stay-story-card > img { width: 100%; height: 100%; min-height: 340px; object-fit: cover; }
+.stay-story-copy { padding: clamp(22px, 3.6vw, 48px); }
+.stay-story-copy h3 { font: 800 clamp(1.25rem, 2.4vw, 2rem)/1.15 Manrope, sans-serif; letter-spacing: -.035em; }
+.stay-story-copy :is(p,ul), .stay-topic-copy :is(p,ul) { line-height: 1.65; }
+.stay-story-copy :is(p,ul) + :is(p,ul), .stay-topic-copy :is(p,ul) + :is(p,ul) { margin-top: .75rem; }
+.stay-story-copy h3 + p { margin-top: 1.1rem; }
+.stay-story-copy li + li, .stay-topic-copy li + li { margin-top: .4rem; }
+.stay-story-copy ul, .stay-topic-copy ul { padding-inline-start: 1.25rem; }
+.stay-topic-label { min-width: 0; overflow-wrap: anywhere; }
+.stay-topic-icon {
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.stay-topic-copy > * { max-width: 72ch; }
+body main details[data-disclosure] > .stay-topic-copy { padding-inline-start: 2.5rem; }
+.stay-faq { margin-block-start: 0; }
+.stay-other .location-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 3vw, 36px); }
+.stay-other .location-card { display: flex; flex-direction: column; min-height: 10rem; overflow: hidden; border-radius: 18px; background: #f0ebdc; }
+.stay-other .location-card img { width: 100%; aspect-ratio: 16/8; object-fit: cover; }
+.stay-other .location-card > div { margin-block-start: auto; padding: 22px; }
+@media (max-width: 740px) {
+  .stay-story-track { grid-auto-columns: 94%; }
+  .stay-story-card, .stay-other .location-grid { grid-template-columns: minmax(0, 1fr); }
+  .stay-story-card > img { height: auto; min-height: 0; aspect-ratio: 16/10; }
+  body main details[data-disclosure] > .stay-topic-copy { padding-inline: 0; }
+}
+.stay-story-heading > div { flex: 1 1 34rem; min-width: 0; }
+body main .stay-story-heading h2 {
+  font-size: clamp(1.8rem, 4vw, 4.25rem);
+  line-height: 1.08;
+  max-width: 19ch;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.stay-story-track:focus-visible, .stay-story-links a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

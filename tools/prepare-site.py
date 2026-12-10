@@ -58,6 +58,7 @@ def prepare():
  base=settings['preview_url'].rstrip('/')+'/'
  spec=importlib.util.spec_from_file_location('content_builder',ROOT/'tools/build-content-pages.py')
  mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+ mod.refresh_stay_details()
  disclosure_version=hashlib.sha256((output/'amigos/disclosures.js').read_bytes()).hexdigest()[:12]
  urls=[]
  for file in sorted((output/'amigos').rglob('index.html')):
