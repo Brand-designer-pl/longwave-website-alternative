@@ -79,6 +79,7 @@ def decoration(route,kind='wave'):
  return f'<div class="surf-mark content-decoration" data-content-mark="{kind}" aria-hidden="true"><img src="{prefix}art/{kind}.svg" alt="" width="100" height="100" loading="lazy"><span class="surf-mark-player"></span></div>'
 def footer(route):
  text=re.search(r'<footer class="footer home-footer">.*?</footer>',HEADER_SOURCE.read_text(),re.S).group()
+ if not route:return text
  def shift(m):
   url=m[2]
   return m[0] if url.startswith(('https:','mailto:','tel:')) else m[1]+'="'+'../'*len(route.split('/'))+url+'"'

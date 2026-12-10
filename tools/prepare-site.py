@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 from faq_layout import apply_faq_layout
 from disclosure_markup import add_disclosure_controls
+from link_icons import add_link_icons
 ROOT=Path(__file__).resolve().parents[1]
 # Tag only directional arrows inside actions; leave account/menu/section icons alone.
 ARROW_PATHS={
@@ -64,7 +65,7 @@ def prepare():
  for file in sorted((output/'amigos').rglob('index.html')):
   route=file.parent.relative_to(output/'amigos').as_posix();route='' if route=='.' else route+'/'
   url=urljoin(base,route);text=file.read_text()
-  if route:text=re.sub(r'<footer\b.*?</footer>',lambda _:mod.footer(route.rstrip('/')),text,flags=re.S)
+  text=re.sub(r'<footer\b.*?</footer>',lambda _:mod.footer(route.rstrip('/')),text,flags=re.S)
   text=text.replace('<span>Panel uczestnika<small>Aplikacja LONGWAVE</small></span>','<span class="account-label-full">Panel uczestnika<small>Aplikacja LONGWAVE</small></span><svg class="icon account-user" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg><span class="account-label-short">Panel</span>')
   text=re.sub(r'editorial\.css\?v=[^\"\']+','editorial.css?v='+editorial_css_version,text)
   text=text.replace('M5 19 19 5M5 5h14v14','M4 20C8 18 13 11 20 4M9 4C13 5 17 4 20 4C19 8 20 12 19 15')
@@ -86,7 +87,12 @@ def prepare():
   if ' data-disclosure>' in text:
    text=re.sub(r'<script defer src="[^"]*disclosures\.js\?v=[^"]+"></script>','',text)
    text=text.replace('</head>',f'<script defer src="{depth}disclosures.js?v={disclosure_version}"></script></head>')
-  text=mark_long_headings(mark_action_arrows(text))
+  if not route:
+   pattern=r'<a class="pill(?: social-icon-only)?" href="https://www.instagram.com/longwave_boards/"[^>]*>.*?</a>'
+   profile_link=re.search(pattern, mod.HEADER_SOURCE.read_text())
+   if profile_link:
+    text=re.sub(pattern, lambda _:profile_link[0], text, count=1)
+  text=add_link_icons(mark_long_headings(mark_action_arrows(text)))
   text=re.sub(r'<link\b[^>]*rel=[\"\']canonical[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*(?:property|name)=[\"\']og:url[\"\'][^>]*>','',text)
   text=re.sub(r'<meta\b[^>]*name=[\"\']robots[\"\'][^>]*>','',text)
