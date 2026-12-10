@@ -453,3 +453,15 @@ body main .community-details[data-disclosure] { width: 100%; }
 @media (max-width: 740px) {
   body main .faq-layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
 }
+
+/* Carry the last visible content area's white background to the footer illustration. */
+body:has(> .home-footer .footer-shore) main >
+:nth-last-child(1 of :is(section,article,.section,.support-next):not([hidden])) {
+  background-color: #fff;
+  border-image: linear-gradient(#fff, #fff) fill 0 / 0 / 0 100vw;
+}
+
+body:has(> .home-footer .footer-shore) main >
+.faq-layout:nth-last-child(1 of :is(section,article,.section,.support-next):not([hidden])) {
+  padding-block-end: clamp(36px, 5vw, 72px);
+}
