@@ -43,6 +43,7 @@ FEATURE_ICONS = {
  'flash': 'm13 2-8 12h6l-1 8 9-12h-6Z',
  'equals': 'M5 9h14M5 15h14',
  'link': 'm10 13 4-4m-7 2-3 3a4 4 0 0 0 6 6l3-3m-2-10 3-3a4 4 0 0 1 6 6l-3 3',
+ 'first-aid': 'M3 7h18v14H3Zm5 0V3h8v4M12 10v8m-4-4h8',
  'briefcase': 'M3 7h18v14H3Zm5 0V3h8v4M3 12h18m-11 0v3h4v-3',
  'shield': 'm12 2 8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5Zm-4 9 3 3 5-6',
  'care': 'M3 15h4l3 3h4l6-5c2-1 3 1 2 2l-7 6H8l-5-3Zm9-2-4-4c-2-3 2-5 4-2 2-3 6-1 4 2Z',
@@ -60,16 +61,6 @@ def feature_cards(features, route):
  )
  return '<section class="wrap brief-features" aria-label="Co nas wyróżnia">'+cards+'</section>'
 
-ICONS=[ '<path d="M3 15c3-5 6 5 9 0s6 5 9 0M3 20c3-5 6 5 9 0s6 5 9 0M12 3v9m-5-5 5-4 5 4"/>', '<path d="m3 11 9-8 9 8v10H3Zm6 10v-8h6v8"/>', '<circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M20 4l-2 2M6 18l-2 2"/>', '<circle cx="9" cy="7" r="3"/><path d="M3 21v-4a6 6 0 0 1 12 0v4m2-17a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2"/>' ]
-def feature_icon(title,index):
- text=title.casefold()
- if any(x in text for x in ('bezpie','ubezpie','formal','opieka','organizator','profesjonal')): shape='<path d="m12 2 8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5Zm-4 9 3 3 5-6"/>'
- elif any(x in text for x in ('ludz','kadra','grup','rodzin','pokole','zesp','przyja','ekip','razem')): shape=ICONS[3]
- elif any(x in text for x in ('baza','spot','dom','ośro','miejsce','wyłączność','komfort','zakwater')): shape=ICONS[1]
- elif any(x in text for x in ('rejs','żagl','katamaran','jacht')): shape='<path d="M12 2v15H3Zm3 3 6 12h-6M2 19h20l-3 3H5Z"/>'
- elif any(x in text for x in ('wod','surf','basen','aquapark','sport')): shape=ICONS[0]
- else: shape=ICONS[index%4]
- return '<svg viewBox="0 0 24 24" aria-hidden="true">'+shape+'</svg>'
 def prefix(route):return '../'*len(route.split('/')) if route else ''
 def href(route,target):return target if target.startswith(('https:','mailto:','tel:')) else prefix(route)+target
 
@@ -130,6 +121,9 @@ def section(route,s,i):
  if kind=='note':heading='<span class="brief-tape">OFFLINE IS THE NEW LUXURY</span>'+heading
  return f'<section class="brief-section brief-section--{kind}'+(' brief-reverse' if s.get('photoSide')=='left' or (i%2 and not s.get('photoSide')) else '')+f'" id="{ident}"><div class="wrap brief-section-grid'+(' brief-section-grid--text' if not pic else '')+f'"><div class="brief-copy">{heading}{content}</div>{pic}</div></section>'
 def section_grid(route, sections):
+ keys=[section['icon'] for section in sections]
+ if len(keys) != len(set(keys)):
+  raise ValueError(f'Duplicate section icons on {route}')
  cards=[]
  for i, section in enumerate(sections):
   title=section['title']
@@ -137,9 +131,8 @@ def section_grid(route, sections):
   photo='<figure>'+image(route,section['image'])+'</figure>' if section.get('image') else ''
   cards.append(
    f'<details class="brief-topic-card" id="{E(ident)}">'
-   f'<summary>{feature_icon(title,i)}<h3>{E(title)}</h3>'
-   '<span class="brief-topic-more">Czytaj więcej <span aria-hidden="true">+</span></span>'
-   '<span class="brief-topic-less">Zwiń opis <span aria-hidden="true">−</span></span></summary>'
+   f'<summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{FEATURE_ICONS[section["icon"]]}"/></svg><h3>{E(title)}</h3>'
+   '<svg class="brief-topic-toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>'
    f'<div class="brief-topic-body">{copy(section["blocks"])}{photo}</div></details>'
   )
  return '<section class="wrap brief-topic-section"><h2>Jak dbamy o bezpieczeństwo?</h2><div class="brief-topic-grid">'+''.join(cards)+'</div></section>'
@@ -168,14 +161,22 @@ def booking_markup(route,p,terms,phone):
   markup+='<div class="brief-term-group"><h3>'+E(title)+'</h3>'
   for t in items:
    action='<span class="term-pending">Zapisy wkrótce</span>' if t.get('draft') else '<a class="pill" href="'+link(t)+'">Zarezerwuj'+ARROW+'</a>'
-   markup+='<div class="brief-term-row"><strong>'+E(t['dates'])+'</strong>'+action+'</div>'
+   date_and_price='<strong>'+E(t['dates'])+'</strong>'
+   if p.get('sailingLayout'):
+    date_and_price+='<p>'+E(t['priceLabel'])+' / osoba</p>'
+   markup+='<div class="brief-term-row"><div>'+date_and_price+'</div>'+action+'</div>'
   markup+='</div>'
  if p.get('location')=='jastarnia' and not any('2.0' in t['title'] for t in terms):markup+='<div class="brief-term-group"><h3>LONGWAVE Home Spot 2.0</h3><p>Terminy drugiej bazy nie są jeszcze opublikowane w aplikacji.</p></div>'
  if not markup:
   planned=p.get('plannedDates',[])
   prices=next((s.get('priceOptions',[]) for s in p.get('sections',[]) if s.get('id')=='ceny'),[]) if p.get('sailingLayout') else []
   markup=''.join('<div class="brief-term-row"><div><strong>'+E(x)+'</strong>'+''.join('<p>'+E(o['label'])+' · cena regularna '+E(o['regular'])+' zł / osoba; cena promocyjna '+E(o['promo'])+' zł / osoba.</p>' for o in prices if o['date']==x)+'</div><span class="term-pending">Zapowiedź wyjazdu</span></div>' for x in planned)+'<p>Zapisy na ten wyjazd nie są jeszcze otwarte w aplikacji. Sprawdź aktualną dostępność lub skontaktuj się z nami.</p>'
- return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main"><p class="kicker">Twój kolejny wyjazd</p><h2>Terminy i rezerwacja</h2><div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app">'+phone.replace('src="../assets/', 'src="'+prefix(route)+'../assets/')+'<p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji','https://app.longwaveboards.com/#oferty')+'</aside></section>'
+ booking_url='https://app.longwaveboards.com/#oferty'
+ if p.get('sailingLayout'):
+  active=next((term for term in terms if not term.get('draft')),None)
+  if active:
+   booking_url=html.unescape(link(active))
+ return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main"><p class="kicker">Twój kolejny wyjazd</p><h2>Terminy i rezerwacja</h2><div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app">'+phone.replace('src="../assets/', 'src="'+prefix(route)+'../assets/')+'<p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji',booking_url)+'</aside></section>'
 def faq_markup(groups):
  return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join('<details><summary>'+E(q['title'])+'</summary><div class="brief-details-body">'+copy(q['blocks'])+'</div></details>' for q in g['questions'])+'</section>' for g in groups)
 def build():
@@ -195,7 +196,7 @@ def build():
   r=p['route'];loc=p.get('location');booking=bool(loc or p.get('offerId') or p.get('inquiry'))
   cta=('#dostepnosc' if loc or p.get('offerId') else '#ceny' if '/rejsy-chorwacja/' in r else '#kontakt-strony' if p.get('contact') or p.get('inquiry') else '#opis')
   label='Zarezerwuj wyjazd' if loc or p.get('offerId') else 'Terminy i ceny' if '#ceny'==cta else 'Porozmawiajmy' if cta=='#kontakt-strony' else 'Poznaj nas'
-  terms=[t for t in catalog if t['location']==loc and t['category'].casefold()=='camp'] if loc else [t for t in live if (p.get('offerId') and t['offerId']==p['offerId']) or (p.get('sailingLayout') and 'rejs' in t['title'].casefold() and ('maj' in t['title'].casefold())==r.endswith('majowka'))]
+  terms=[t for t in catalog if t['location']==loc and t['category'].casefold()=='camp'] if loc else [t for t in live if t['offerId']==p.get('offerId')]
   from home_offers import link
   active=next((t for t in terms if not t.get('draft')),None)
   hero_target=link(active) if active else 'https://app.longwaveboards.com/#oferty'
@@ -248,9 +249,9 @@ def build():
    if s.get('id')=='atrakcje' and clips:body+=reels_markup(r,clips,reel_key,section_titles)
    if values_after and s.get('id')==values_after:body+=values_markup(r,values)
    if p.get('packing') and s.get('id')==p.get('reelsAfter'):body+=packing_markup(r)
+   if s.get('id')=='zakwaterowanie' and p.get('rooms'):body+=gallery(r,p['rooms'],p.get('roomsLabel','Zajrzyj do środka.'),'baza-galeria')
    if (s.get('id')==p.get('galleryAfter') if p.get('galleryAfter') else i==1) and p.get('gallery'):body+=gallery(r,p['gallery'],p.get('galleryLabel','#longwavefamilyvibes'))
    if s['kind']=='packages':body+='<div class="wrap brief-packages">'+''.join('<article><h3>'+E(x['label'])+'</h3><strong>'+E(x['price'])+'</strong><span>za osobę</span></article>' for x in p.get('packages',[]))+'</div>'
-   if s.get('id')=='zakwaterowanie' and p.get('rooms'):body+=gallery(r,p['rooms'],p.get('roomsLabel','Zajrzyj do środka.'),'baza-galeria')
   if p.get('map'):
    query=quote(p['map'])
    if p.get('distance'):body+='<section class="wrap brief-distance"><svg viewBox="0 0 320 100" aria-hidden="true"><path d="M12 75h60V40L42 15 12 40Zm100 0c30-45 60 45 90 0s60 45 90 0M100 40h180m-12-10 12 10-12 10"/></svg><h2>'+E(p['distance'])+'</h2></section>'

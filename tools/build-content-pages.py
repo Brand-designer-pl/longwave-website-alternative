@@ -98,7 +98,7 @@ def shell(route,title,desc,body):
  motion='' if route.startswith('blog/') or route=='sklep-i-boards/boards' else f'<script defer src="{prefix}content-motion.js?v=editorial-20261119"></script>'
  boards=f'<link rel="stylesheet" href="{prefix}boards.css?v=swipe-model-20261127"><script defer src="{prefix}../vendor/gsap.min.js"></script><script defer src="{prefix}boards.js?v=cursor-sway-20261127"></script>' if route=='sklep-i-boards/boards' else ''
  carousel=f'<script defer src="{prefix}offers-carousel.js?v=locations-20261116"></script>' if 'data-offers-track' in body else ''
- completion_version='stays-20261209-choice' if route=='noclegi' else 'stays-20261207'
+ completion_version={'noclegi':'stays-20261209-choice','blog':'blog-20261210'}.get(route,'stays-20261207')
  completion_css=f'<link rel="stylesheet" href="{prefix}completion.css?v={completion_version}">' if route in {'noclegi','blog','o-longwave/opinie','faq','kontakt'} else ''
  support_css=f'<link rel="stylesheet" href="{prefix}support-layouts.css?v=editorial-20261119">' if route in KINDS else ''
  s=f'''<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{E(title)} | LONGWAVE</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)} | LONGWAVE"><meta property="og:description" content="{E(desc)}"><link rel="icon" href="{asset(route,'favicon.webp')}"><link rel="stylesheet" href="{prefix}editorial.css?v=home-0471ef-20261123"><link rel="stylesheet" href="{prefix}content-pages.css?v=brief-20261119"><script defer src="{prefix}editorial.js?v=photos-20261124"></script>{carousel}{motion}{boards}{support_css}{completion_css}</head><body class="content-page content-layout-{layout(route)}{' content-article' if route.startswith('blog/') else ' boards-page' if route=='sklep-i-boards/boards' else ''}"><a class="skip" href="#main">Przejdź do treści</a>{header(route)}<main id="main">{body}</main>{footer(route)}</body></html>'''
@@ -217,7 +217,8 @@ def add_stay_details(route,base,data):
  file.write_text(htmltext.replace('</main>',start+section+end+'</main>',1))
 
 def build_completion_pages():
- r='blog';body=hero(r,'Blog LONGWAVE – obozy, podróże i sporty wodne','OFFLINE IS THE LUXURY','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','transfer-20261207/blog-hero.jpg')
+ r='blog';body=hero(r,'Blog LONGWAVE – obozy, podróże i sporty wodne','Blog','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','transfer-20261207/blog-hero.jpg')
+ body=body.replace('<h1>', '<p class="blog-hero-claim">OFFLINE IS THE LUXURY</p><h1>', 1)
  body+='<section class="wrap section blog-index" id="szczegoly"><h2>Archiwum LONGWAVE</h2><fieldset><legend>Kategorie wpisów</legend>'
  for category,label in {'all':'Wszystkie wpisy',**BLOG_CATEGORIES}.items():
   body+=f'<input type="radio" name="blog-category" id="blog-{category}"'+(' checked' if category=='all' else '')+f'><label for="blog-{category}">{E(label)}</label>'

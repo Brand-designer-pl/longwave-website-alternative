@@ -3583,6 +3583,7 @@
         "sailing-wrzesien-kuchnia"
       ],
       "sailingLayout": true,
+      "offerId": 11,
       "destinationFaq": true,
       "galleryLabel": "#adriaticstateofmind",
       "galleryAfter": "zakwaterowanie",
@@ -4137,6 +4138,7 @@
         "sailing-maj-stol"
       ],
       "sailingLayout": true,
+      "offerId": 8,
       "destinationFaq": true,
       "galleryLabel": "#adriaticstateofmind",
       "galleryAfter": "zakwaterowanie",
@@ -5134,7 +5136,7 @@
         "zielone-szkoly-atrakcje-13"
       ],
       "contact": true,
-      "galleryAfter": "atrakcje",
+      "galleryAfter": "zakwaterowanie",
       "galleryLabel": "#zieloneszkoly",
       "rooms": [
         "zielone-szkoly-zakwaterowanie-01",
@@ -5154,7 +5156,7 @@
     },
     {
       "route": "o-longwave",
-      "title": "Nasza historia",
+      "title": "Poznajmy się",
       "kicker": "NASZA HISTORIA",
       "intro": [
         {
@@ -5803,6 +5805,7 @@
             }
           ],
           "image": "bezpieczenstwo-biuro",
+          "icon": "briefcase",
           "kind": "split",
           "id": "opis"
         },
@@ -5859,6 +5862,7 @@
             }
           ],
           "image": "bezpieczenstwo-formalnosci",
+          "icon": "checklist",
           "kind": "split"
         },
         {
@@ -5902,6 +5906,7 @@
             }
           ],
           "image": "bezpieczenstwo-gwarancja",
+          "icon": "shield",
           "kind": "split"
         },
         {
@@ -5933,6 +5938,7 @@
             }
           ],
           "image": "bezpieczenstwo-na-miejscu",
+          "icon": "pin",
           "kind": "split"
         },
         {
@@ -5964,6 +5970,7 @@
             }
           ],
           "image": "bezpieczenstwo-kadra",
+          "icon": "badge",
           "kind": "split"
         },
         {
@@ -5995,6 +6002,7 @@
             }
           ],
           "image": "bezpieczenstwo-grupy",
+          "icon": "people",
           "kind": "split"
         },
         {
@@ -6050,6 +6058,7 @@
             }
           ],
           "image": "dabki-windsurf",
+          "icon": "surf",
           "kind": "split"
         },
         {
@@ -6085,6 +6094,7 @@
             }
           ],
           "image": "bezpieczenstwo-program",
+          "icon": "calendar",
           "kind": "split"
         },
         {
@@ -6112,6 +6122,7 @@
             }
           ],
           "image": "bezpieczenstwo-pierwsza-pomoc",
+          "icon": "first-aid",
           "kind": "split"
         },
         {
@@ -6151,6 +6162,7 @@
             }
           ],
           "image": "bezpieczenstwo-kontakt",
+          "icon": "chat",
           "kind": "split"
         },
         {
@@ -6178,6 +6190,7 @@
             }
           ],
           "image": null,
+          "icon": "care",
           "kind": "split"
         },
         {
@@ -6209,6 +6222,7 @@
             }
           ],
           "image": null,
+          "icon": "heart",
           "kind": "split"
         }
       ],
