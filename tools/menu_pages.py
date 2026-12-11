@@ -249,6 +249,15 @@ def build():
  values=re.findall(r'<article class="home-slide why-slide">.*?</article>',source.read_text(),re.S)
  for p in pages:
   r=p['route'];loc=p.get('location');booking=bool(loc or p.get('offerId') or p.get('inquiry'))
+  from about_pages import ROUTES, render
+  if r in ROUTES:
+   body=render(p)
+   mod.shell(r,p['title'],p['intro'][1]['text'][:165],body)
+   file=SITE/r/'index.html'
+   version=hashlib.sha256((SITE/'about-pages.css').read_bytes()).hexdigest()[:12]
+   styles=f'<link rel="stylesheet" href="{prefix(r)}brief-pages.css?v={VERSION}"><link rel="stylesheet" href="{prefix(r)}about-pages.css?v={version}"><script defer src="{prefix(r)}brief-pages.js?v={VERSION}"></script>'
+   file.write_text(file.read_text().replace('</head>',styles+'</head>'))
+   continue
   cta=('#dostepnosc' if loc or p.get('offerId') else '#ceny' if '/rejsy-chorwacja/' in r else '#kontakt-strony' if p.get('contact') or p.get('inquiry') else '#opis')
   label='Zarezerwuj wyjazd' if loc or p.get('offerId') else 'Terminy i ceny' if '#ceny'==cta else 'Porozmawiajmy' if cta=='#kontakt-strony' else 'Poznaj nas'
   terms=[t for t in catalog if t['location']==loc and t['category'].casefold()=='camp'] if loc else [t for t in live if t['offerId']==p.get('offerId')]
