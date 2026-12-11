@@ -61,6 +61,24 @@ def community(p):
     return ''.join(pieces)
 
 
+
+SKILL_ICONS = {
+    'KOMUNIKACJA': '<path d="M3 4h13v9H8l-4 3v-3H3z M9 16v2h7l4 3v-3h1V9h-2"/>',
+    'SAMODZIELNOŚĆ': '<circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/>',
+    'ODPOWIEDZIALNOŚĆ': '<path d="m12 2 8 3v6c0 5-4 8.5-8 11-4-2.5-8-6-8-11V5z M8.5 11.5l2.5 2.5 4.5-5"/>',
+    'KREATYWNOŚĆ': '<path d="M9 16c0-3-3.5-3.5-3.5-7.5a6.5 6.5 0 1 1 13 0c0 4-3.5 4.5-3.5 7.5z M9 19h6m-5 3h4m-2-6v-5l-2-2m2 2 2-2"/>',
+    'ORGANIZACJA CZASU': '<circle cx="12" cy="13.5" r="8"/><path d="M12 5.5V2m-3 0h6m3 5.5 2-2M12 9v5l3 2"/>',
+    'EMPATIA I PRACA W ZESPOLE': '<path d="M12 11 8.8 7.8C5.7 4.6 9.5 1.5 12 4.5c2.5-3 6.3.1 3.2 3.3z M2 11v5l5 5h3v-4l-4-4a1.4 1.4 0 0 0-2 2l2 2m16-6v5l-5 5h-3v-4l4-4a1.4 1.4 0 0 1 2 2l-2 2"/>',
+}
+
+
+def skill_card(blocks):
+    title = blocks[0]['text']
+    icon = SKILL_ICONS[' '.join(title.upper().split())]
+    svg = f'<svg class="leader-skill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">{icon}</svg>'
+    return f'<div><h3>{svg}<span>{E(title)}</span></h3>{copy(blocks[1:])}</div>'
+
+
 def leader(p):
     next_step, path, duties, audience, skills, who, why, join, closing = p['sections']
     groups = []
@@ -74,7 +92,7 @@ def leader(p):
               photo(p, p['hero'], lead=True), '</header><section class="about-split wrap">',
               chapter(duties), photo(p, duties['image']), '</section><section class="about-band"><div class="wrap">',
               '<h2>', E(skills['title']), '</h2>', copy(skills['blocks'][:1]), '<div class="leader-skills">']
-    pieces += ['<div>'+copy(g)+'</div>' for g in groups]
+    pieces += [skill_card(group) for group in groups]
     pieces += ['</div></div></section><section class="about-reading"><h2>Twoja droga w LONGWAVE</h2>']
     for section, blocks in [(next_step, p['intro'][1:]+next_step['blocks']), (path, path['blocks']),
                             (audience, audience['blocks'][2:]), (who, who['blocks']), (why, why['blocks'])]:
