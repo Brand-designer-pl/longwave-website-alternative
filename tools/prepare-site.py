@@ -51,6 +51,21 @@ def header_logo(text):
  pattern=r'(<a class="wordmark"[^>]*><img src="[^"]*/)logo\.webp" width="1920" height="1357"'
  return re.sub(pattern,r'\1logo-header.webp" width="384" height="211"',text)
 
+def blog_card_photos(text):
+ # Use photos from each article when its opening shot also illustrates another post.
+ covers = {
+  'oboz-sportowy-co-zabrac-nad-morze-lista-rzeczy': 'media-eafa862b40e8.webp',
+  'kitesurfing-jastarnia': 'media-6c253ba1f0c4.webp',
+  'obozy-windsurfingowe-oferta-2026': 'media-dbbb0cb43dae.webp',
+ }
+ for slug, filename in covers.items():
+  pattern = rf'(<a\b[^>]* href="(?:blog/)?{re.escape(slug)}/"[^>]*>\s*<img src="[^"]*/pages/)[^"]+("[^>]*>)'
+  def replace(match):
+   tag = match[1] + filename + match[2]
+   return re.sub(r'width="\d+" height="\d+"', 'width="768" height="1024"', tag)
+  text = re.sub(pattern, replace, text)
+ return text
+
 def prepare():
  output=ROOT/'dist'
  editorial_css_version='editorial-'+hashlib.sha256((output/'amigos/editorial.css').read_bytes()).hexdigest()[:12]
@@ -72,6 +87,8 @@ def prepare():
   text=re.sub(r'editorial\.js\?v=[^\"\']+','editorial.js?v='+editorial_version,text)
   text=text.replace('M19 12H5m7-7-7 7 7 7','M20 12C15 11 10 13 4 12M10 5C8 8 6 10 4 12C6 14 8 16 10 19')
   text=text.replace('M5 12h14m-7-7 7 7-7 7','M4 12C8 11 14 13 20 12M14 5C16 8 18 10 20 12C18 14 16 16 14 19')
+  if route in ("", "blog/"):
+   text=blog_card_photos(text)
   text=header_logo(text)
   text=text.replace('account-label-short">Panel</span>','account-label-short">Panel uczestnika</span>')
   depth='../'*len([x for x in route.split('/') if x])
