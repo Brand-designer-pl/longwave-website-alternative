@@ -28,20 +28,20 @@
 .leader-skills > div { border-top: 1px solid #aaa391; padding-top: 1rem; }
 .leader-apply .about-copy h3 { margin-top: 1.5rem; }
 .about-page .brief-gallery { background: #fff; }
-.history .about-pair { grid-template-columns: minmax(0, 1fr); }
+:is(.history, .album) .about-pair { grid-template-columns: minmax(0, 1fr); }
 
 @media (min-width: 741px) {
-  .history .about-band > .wrap {
+  :is(.history, .album) .about-band > .wrap {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
     gap: clamp(1.5rem, 5vw, 5rem);
   }
-  .history .about-band .about-copy {
+  :is(.history, .album) .about-band .about-copy {
     position: sticky;
     top: 96px;
   }
-  .history .about-band .about-pair { margin-top: 0; }
+  :is(.history, .album) .about-band .about-pair { margin-top: 0; }
 }
 
 @media(max-width:740px) {
