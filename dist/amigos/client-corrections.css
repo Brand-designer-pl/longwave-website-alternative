@@ -662,3 +662,7 @@ body main .brief-topic-card[data-disclosure] .brief-topic-body {
   .brief-topic-body > figure { margin: 0; }
   .brief-topic-body > figure img { width: 100%; max-height: 65vh; object-fit: cover; }
 }
+
+#community-slides .community-slide > div { min-height: 0; }
+#community-slides .community-details + .pill { margin-top: 12px !important; }
+#community-slides:not(:has(details[open])) .community-slide { align-self: stretch; }
