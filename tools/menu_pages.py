@@ -10,7 +10,34 @@ APP_DEPTH_VERSION=hashlib.sha256((SITE/'app-depth.css').read_bytes()).hexdigest(
 EDITORIAL_VERSION='editorial-'+hashlib.sha256((SITE/'editorial.js').read_bytes()).hexdigest()[:12]
 MENU_PHOTOS=json.loads((ROOT/'sources/menu-photos.json').read_text())
 ARROW='<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20C8 18 13 11 20 4M9 4C13 5 17 4 20 4C19 8 20 12 19 15"/></svg>'
-MENU=[('Obozy dla dzieci i młodzieży',[('Wszystkie obozy','wyjazdy/obozy-dla-dzieci/'),('Kalendarz','#wyjazdy'),('Łazy','wyjazdy/lazy/'),('Jastarnia','wyjazdy/jastarnia/'),('Dąbki','wyjazdy/dabki/'),('Grecja','wyjazdy/rodos/')]),('Wyjazdy dla każdego',[('Wszystkie wyjazdy','wyjazdy/'),('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/'),('Grecja Rodos','wyjazdy/rodos-dla-kazdego/')]),('Dla grup i organizatorów',[('Oferta dla grup','eventy/dla-firm/'),('Zielone szkoły','eventy/zielone-szkoly/')]),('Noclegi Jastarnia',[('Wybierz nocleg','noclegi/'),('LONGWAVE Home Spot','noclegi/home-spot-jastarnia/'),('LONGWAVE Home Spot 2.0','noclegi/home-spot-2-0/')]),('Sklep i LONGWAVE Boards',[('Merch','https://sklep.longwaveboards.com/'),('Deski LONGWAVE','sklep-i-boards/boards/')]),('O LONGWAVE',[('Nasza historia','o-longwave/'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/'),('Community','o-longwave/club/'),('Program liderski','o-longwave/program-liderski/'),('Blog','blog/'),('Opinie','o-longwave/opinie/'),('FAQ','faq/'),('Kontakt','kontakt/')])]
+GREECE = 'wyjazdy/rodos/'
+MENU = [
+ ('Obozy dla dzieci i młodzieży', [
+  ('Wszystkie obozy dla dzieci i młodzieży', 'wyjazdy/obozy-dla-dzieci/'),
+  ('Jastarnia', 'wyjazdy/jastarnia/'), ('Łazy', 'wyjazdy/lazy/'),
+  ('Dąbki', 'wyjazdy/dabki/'), ('Grecja', GREECE), ('Kalendarz 2027', '#wyjazdy'),
+ ]),
+ ('Wyjazdy dla każdego', [
+  ('Wszystkie wyjazdy', 'wyjazdy/'), ('Festiwal LONGWAVE', 'wyjazdy/festiwal-longwave/'),
+  ('Grecja Rodos', GREECE), ('Rejsy w Chorwacji', 'wyjazdy/rejsy-chorwacja/'),
+ ]),
+ ('Dla grup i organizatorów', [
+  ('Oferta dla grup', 'eventy/dla-firm/'), ('Zielone szkoły', 'eventy/zielone-szkoly/'),
+ ]),
+ ('Noclegi Jastarnia', [
+  ('Rezerwuj', 'https://booking.hotres.pl/v4_step1?oid=5121&lang=pl'),
+  ('Poznaj noclegi', 'noclegi/'),
+ ]),
+ ('O LONGWAVE', [
+  ('Nasza historia', 'o-longwave/'), ('Kadra i bezpieczeństwo', 'o-longwave/bezpieczenstwo/'),
+  ('Opinie o LONGWAVE', 'o-longwave/opinie/'), ('LONGWAVE Community', 'o-longwave/club/'),
+  ('Program liderski', 'o-longwave/program-liderski/'), ('FAQ – najczęściej zadawane pytania', 'faq/'),
+ ]),
+ ('Blog', 'blog/'),
+ ('Sklep', [('Merch', 'https://sklep.longwaveboards.com/'), ('Deski LONGWAVE', 'sklep-i-boards/boards/')]),
+ ('Kontakt', 'kontakt/'),
+]
+
 FEATURE_ICONS = {
  'house': 'M3 11l9-8 9 8v10H3Zm6 10v-8h6v8',
  'pin': 'M19 9c0 5-7 12-7 12S5 14 5 9a7 7 0 1 1 14 0ZM12 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z',
@@ -68,7 +95,18 @@ def menu_photo_attrs(kind,key,label=None):
  photo=MENU_PHOTOS.get('linkLabels',{}).get(label) or MENU_PHOTOS[kind][key]
  return f' data-menu-photo="{E(photo["file"])}" data-menu-position="{E(photo["position"])}"'
 def nav(route):
- return '<nav aria-label="Menu główne">'+''.join('<details><summary'+menu_photo_attrs('groups',label)+'>'+E(label)+'</summary><div class="dropdown">'+''.join(f'<a href="{E(href(route,url))}"'+menu_photo_attrs('links',url,name)+'>'+E(name)+'</a>' for name,url in links)+'</div></details>' for label,links in MENU)+'</nav>'
+ def link(label,target,top=False):
+  css=' class="menu-direct-link"' if top else ''
+  return f'<a{css} href="{E(href(route,target))}"{menu_photo_attrs("links",target,label)}>{E(label)}</a>'
+ items=[]
+ for label,target in MENU:
+  if isinstance(target,str):
+   items.append(link(label,target,top=True))
+  else:
+   links=''.join(link(name,url) for name,url in target)
+   items.append(f'<details><summary{menu_photo_attrs("groups",label)}>{E(label)}</summary><div class="dropdown">{links}</div></details>')
+ return '<nav aria-label="Menu główne">'+''.join(items)+'</nav>'
+
 def patch_menu(text,route):return re.sub(r'<nav aria-label="Menu główne">.*?</nav>',lambda _:nav(route),text,flags=re.S)
 LIB=json.loads((ROOT/'sources/photo-library.json').read_text())
 LIB.update({

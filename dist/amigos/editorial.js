@@ -102,7 +102,7 @@ if (fullscreenMenu) {
     {file: 'world-boards.webp', position: '50% 50%'},
     {file: 'team.webp', position: '50% 50%'}
   ];
-  const menuGroups = [...navigation.querySelectorAll(':scope > details')];
+  const menuItems = [...navigation.children];
   let previewRequest = 0;
   let previewKey = '';
   let pendingPreviewKey = '';
@@ -168,8 +168,9 @@ if (fullscreenMenu) {
       outgoing.finished.then(() => previous.remove(), () => {});
     }
   }
-  menuGroups.forEach((group, index) => {
-    group.querySelectorAll('summary, a').forEach(element => {
+  menuItems.forEach((item, index) => {
+    const links = item.matches('a') ? [item] : item.querySelectorAll('summary, a');
+    links.forEach(element => {
       const update = () => showPreview(photoFor(element, index));
       // React to deliberate pointer movement, not items shifting under a still cursor.
       element.addEventListener('pointermove', event => {
@@ -248,7 +249,8 @@ if (fullscreenMenu) {
     close.focus({preventScroll: true});
     layout.scrollTop = 0;
     navigation.scrollTop = 0;
-    showPreview(photoFor(menuGroups[0].querySelector('summary'), 0));
+    const first = menuItems[0];
+    showPreview(photoFor(first.matches('a') ? first : first.querySelector('summary'), 0));
     if (!motionPreference.matches && dialog.animate) {
       animations.push(dialog.animate([
         {opacity: 0, transform: 'translateY(-28px)'},
