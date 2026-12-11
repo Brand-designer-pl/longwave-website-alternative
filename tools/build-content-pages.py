@@ -221,7 +221,7 @@ def build_completion_pages():
  r='o-longwave/opinie';reviews=json.loads((ROOT/'sources/reviews.json').read_text())['reviews']
  body=hero(r,'Opinie o LONGWAVE – obozy, wyjazdy i noclegi','Wracacie. Polecacie. Tworzycie LONGWAVE.','Prawdziwe historie, emocje i doświadczenia naszej społeczności. Poznaj opinie rodziców i uczestników LONGWAVE.','transfer-20261207/opinie-hero.jpg')
  body+='<section class="wrap section reviews-index" id="szczegoly"><h2>Wracacie. Polecacie. Tworzycie LONGWAVE.</h2>'
- body+=f'<p><strong><a href="{E(GOOGLE_REVIEWS)}">5,0/5 w Google · 132 opinie</a></strong><br><small>Stan na <time datetime="2026-12-11">11 grudnia 2026</time></small></p>'
+ body+=f'<p data-google-summary><strong><a href="{E(GOOGLE_REVIEWS)}">5,0/5 w Google · 132 opinie</a></strong><br><small>Stan na <time datetime="2026-12-11">11 grudnia 2026</time></small></p>'
  body+='<div class="review-actions">'+pill(r,'Przeczytaj opinie','#opinie')+pill(r,'Dodaj swoją opinię w Google',GOOGLE_REVIEWS)+'</div>'
  body+='<p>Wybór opinii rodziców i uczestników z archiwum LONGWAVE.</p><div class="content-quotes" id="opinie">'+''.join(
   '<figure><blockquote>'+E(x['text'])+'</blockquote><figcaption>'+E(x['author'])+' · '+str(x['rating'])+'/5</figcaption></figure>'
