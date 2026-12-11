@@ -646,3 +646,19 @@ body > .home-footer .footer-legal a {
     align-self: start;
   }
 }
+
+body main .brief-topic-card[data-disclosure] .brief-topic-body {
+  padding: clamp(24px, 3vw, 48px) clamp(24px, 4vw, 64px);
+}
+.brief-topic-body .brief-topic-copy > * + * { margin-top: .75em; }
+.brief-topic-body .brief-topic-copy { min-width: 0; }
+@media (min-width: 800px) {
+  .brief-topic-body:has(> figure) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    gap: clamp(32px, 5vw, 80px);
+    align-items: start;
+  }
+  .brief-topic-body > figure { margin: 0; }
+  .brief-topic-body > figure img { width: 100%; max-height: 65vh; object-fit: cover; }
+}

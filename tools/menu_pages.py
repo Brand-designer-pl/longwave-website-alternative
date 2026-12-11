@@ -188,7 +188,7 @@ def section_grid(route, sections):
    f'<details class="brief-topic-card" id="{E(ident)}">'
    f'<summary><svg class="brief-topic-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="{outline}"/></svg><h3>{E(title)}</h3>'
    '<svg class="brief-topic-toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>'
-   f'<div class="brief-topic-body">{copy(section["blocks"])}{photo}</div></details>'
+   f'<div class="brief-topic-body"><div class="brief-topic-copy">{copy(section["blocks"])}</div>{photo}</div></details>'
   )
  return '<section class="wrap brief-topic-section"><h2>Jak dbamy o bezpieczeństwo?</h2><div class="brief-topic-grid">'+''.join(cards)+'</div></section>'
 
