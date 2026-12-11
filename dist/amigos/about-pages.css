@@ -36,3 +36,11 @@
   .album-cover figure img { height: auto; aspect-ratio: 4/3; }
   .about-page .about-wide img, .about-page .album-panorama img { aspect-ratio: 4/3; }
 }
+
+.about-page .leader-skills h3 {
+  font-family: "Druk Wide", Manrope, Arial, sans-serif !important;
+  font-size: clamp(1.05rem, 1.65vw, 1.5rem);
+  letter-spacing: -.035em !important;
+  line-height: 1.2;
+  margin: 0 0 .65rem;
+}
