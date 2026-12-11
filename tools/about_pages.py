@@ -42,10 +42,9 @@ def history(p):
 
 def community(p):
     intro, belonging, generations, growth, after, thanks = p['sections']
-    opening = p['gallery'][:2]
-    pieces = ['<article class="about-page album"><header class="wrap" id="opis"><h1>LONGWAVE Community</h1>',
-              copy(p['intro'][:1]), '<div class="album-cover">', photo(p, p['hero'], lead=True),
-              photo(p, opening[0]), photo(p, opening[1]), '</div></header>',
+    pieces = ['<article class="about-page album"><header class="about-split wrap" id="opis"><div>',
+              '<h1>LONGWAVE Community</h1>', f'<h2>{E(p["intro"][0]["text"])}</h2></div>',
+              photo(p, p['hero'], lead=True), '</header>',
               '<div class="about-reading">', copy(p['intro'][1:]), '</div>']
     for section in (intro, belonging):
         pieces += ['<section class="album-note wrap">', photo(p, section['image']), chapter(section), '</section>']
@@ -54,7 +53,7 @@ def community(p):
                chapter(growth), '<div class="about-pair">', photo(p, growth['image']),
                photo(p, p['gallery'][2]), '</div></div></section>',
                '<section class="album-note wrap">', photo(p, after['image']), chapter(after), '</section>',
-               album(p, set(p['gallery'][:3])), '<section class="about-ending about-split wrap">',
+               album(p, {p['gallery'][2]}), '<section class="about-ending about-split wrap">',
                photo(p, thanks['image']), '<div>', chapter(thanks),
                button(p['route'], 'Poznaj Festiwal LONGWAVE', 'wyjazdy/festiwal-longwave/'),
                '</div></section></article>']

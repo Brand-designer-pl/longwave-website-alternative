@@ -17,10 +17,6 @@
 .about-page .about-wide img, .about-page .album-panorama img { aspect-ratio: 2.3; object-fit: cover; }
 .about-page .about-ending, .about-page .album-note, .about-page .album-panorama, .leader > section.about-split { padding-block: clamp(3rem,6vw,6rem); }
 .about-page .pill { margin-top: 1.6rem; }
-.album-cover { display: grid; grid-template-columns: 2fr 1fr; gap: .8rem; margin-top: 2rem; }
-.album-cover figure:first-child { grid-row: span 2; }
-.album-cover figure img { height: 100%; object-fit: cover; }
-.album-cover { height: clamp(22rem,49vw,48rem); grid-template-rows: repeat(2,minmax(0,1fr)); }
 .album-note:nth-of-type(even) figure { order: 2; }
 .album-panorama .about-copy { margin: 2rem auto 0; }
 .leader > header figure img { aspect-ratio: 4/5; max-height: 70vh; object-fit: cover; }
@@ -47,9 +43,6 @@
 @media(max-width:740px) {
   .about-page .about-split, .about-page .album-note, .leader-skills { grid-template-columns: 1fr; }
   .album-note:nth-of-type(even) figure { order: 0; }
-  .album-cover { height: auto; grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: auto auto; }
-  .album-cover figure:first-child { grid-column: span 2; grid-row: auto; }
-  .album-cover figure img { height: auto; aspect-ratio: 4/3; }
   .about-page .about-wide img, .about-page .album-panorama img { aspect-ratio: 4/3; }
 }
 
@@ -81,7 +74,7 @@
   .leader > header + section.about-split > figure { order: -1; }
 }
 
-.history > header.about-split {
+:is(.history, .album) > header.about-split {
   position: relative;
   isolation: isolate;
   display: grid;
@@ -97,34 +90,34 @@
   background: #171714;
   color: white;
 }
-.history > header.about-split figure {
+:is(.history, .album) > header.about-split figure {
   position: absolute;
   inset: 0;
   z-index: -2;
 }
-.history > header.about-split img {
+:is(.history, .album) > header.about-split img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 70%;
   border-radius: 0;
 }
-.history > header.about-split::before {
+:is(.history, .album) > header.about-split::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
   background: linear-gradient(0deg, rgb(0 0 0 / 82%), transparent 75%);
 }
-.history > header.about-split :is(h1, h2, p) { color: white; }
-.history > header.about-split h1 {
+:is(.history, .album) > header.about-split :is(h1, h2, p) { color: white; }
+:is(.history, .album) > header.about-split h1 {
   font: 700 .88rem/1.4 Manrope, sans-serif;
   letter-spacing: .08em;
   text-transform: uppercase;
   margin: 0 0 .8rem;
 }
-.history > header.about-split h2 {
+:is(.history, .album) > header.about-split h2 {
   font-size: clamp(2rem, 4.5vw, 4.75rem);
   margin: 0 0 .65rem;
 }
-.history > header.about-split p { max-width: 46ch; margin: 0; }
+:is(.history, .album) > header.about-split p { max-width: 46ch; margin: 0; }
