@@ -199,7 +199,7 @@ def values_markup(route,values):
  return '<section class="brief-values wrap" id="wartosci"><p class="kicker">Nasze wartości</p><h2>Dlaczego LONGWAVE?</h2><div class="brief-value-track" tabindex="0" role="region" aria-label="Osiem wartości LONGWAVE">'+cards+'</div></section>'
 def reels_markup(route,items,key,sections):
  if not items:return ''
- title={'lazy':'Łazy Vibes','jastarnia':'Jastarnia Vibes','dabki':'Dąbki Vibes','rodos':'Prasonisi Vibes','festiwal':'Festiwal Longwave Vibes'}[key]
+ title={'lazy':'LONGWAVE CAMP ŁAZY VIBES','jastarnia':'LONGWAVE CAMP JASTARNIA VIBES','dabki':'LONGWAVE CAMP DĄBKI VIBES','rodos':'LONGWAVE CAMP GRECJA VIBES','festiwal':'Festiwal Longwave Vibes'}[key]
  base=prefix(route)+'../assets/'
  clips=''.join('<video muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(sections.get(x.get('section'),title)+' · nagranie '+str(i))+'"></video>' for i,x in enumerate(items,1))
  track='<div class="brief-reel-track" tabindex="0" role="region" aria-labelledby="vibes-heading">'+clips+'</div>' if len(items)>1 else '<div class="brief-reel-track">'+clips+'</div>'

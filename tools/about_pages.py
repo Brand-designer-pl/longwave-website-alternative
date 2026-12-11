@@ -25,7 +25,7 @@ def history(p):
     route = p['route']
     return ''.join([
         '<article class="about-page history"><header class="about-split wrap" id="opis"><div>',
-        '<h1>Nasza historia</h1>', chapter(start, start['blocks'][:1]), '</div>',
+        '<h1>Poznajmy się</h1>', chapter(start, start['blocks'][:1]), '</div>',
         photo(p, start['image'], lead=True), '</header>',
         '<section class="about-reading">', copy(start['blocks'][1:]), copy(p['intro'][1:]), '</section>',
         '<section class="about-band"><div class="wrap">', chapter(backstage),
