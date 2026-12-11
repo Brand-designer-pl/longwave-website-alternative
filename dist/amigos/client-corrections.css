@@ -638,3 +638,11 @@ body > .home-footer .footer-legal a {
 @media (max-width: 380px) {
   body > .home-footer .newsletter-fields button { justify-self: stretch; }
 }
+
+@media (min-width: 741px) {
+  #faq.faq-layout > .faq-intro {
+    position: sticky;
+    top: 96px;
+    align-self: start;
+  }
+}
