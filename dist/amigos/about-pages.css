@@ -29,6 +29,7 @@
 .leader-apply .about-copy h3 { margin-top: 1.5rem; }
 .about-page .brief-gallery { background: #fff; }
 @media(max-width:740px) {
+  .history .about-pair { grid-template-columns: minmax(0, 1fr); }
   .about-page .about-split, .about-page .album-note, .leader-skills { grid-template-columns: 1fr; }
   .album-note:nth-of-type(even) figure { order: 0; }
   .album-cover { height: auto; grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: auto auto; }
