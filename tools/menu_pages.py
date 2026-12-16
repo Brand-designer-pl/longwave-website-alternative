@@ -210,6 +210,14 @@ def reels_markup(route,items,key,sections):
  clips=''.join('<video '+reel_source(x)+'muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(sections.get(x.get('section'),title)+' · nagranie '+str(i))+'"></video>' for i,x in enumerate(items,1))
  track='<div class="brief-reel-track" tabindex="0" role="region" aria-labelledby="vibes-heading">'+clips+'</div>' if len(items)>1 else '<div class="brief-reel-track">'+clips+'</div>'
  return '<section class="brief-reels wrap" id="vibes"><h2 id="vibes-heading">'+E(title)+'</h2>'+track+'</section>'
+def distance_markup(label):
+ return f"""<section class="wrap brief-distance">
+ <div class="distance-route" aria-hidden="true">
+  <svg viewBox="0 0 44 44"><path d="M3 21 22 5l19 16M8 17v22h28V17M18 39V28h8v11"/></svg>
+  <svg class="distance-path" viewBox="0 0 800 44" preserveAspectRatio="none"><path d="M2 22C82 8 130 38 216 22S345 11 410 22S545 36 620 22S730 10 798 22"/></svg>
+  <svg viewBox="0 0 44 44"><path d="M13 21C13 8 26 1 36 10C29 8 26 14 29 20M2 28c5 0 5-4 10-4s5 4 10 4 5-4 10-4 5 4 10 4M2 37c5 0 5-4 10-4s5 4 10 4 5-4 10-4 5 4 10 4"/></svg>
+ </div>
+ <h2>{E(label)}</h2></section>"""
 def packing_markup(route):
  items=[
   ('Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','M3 15v-3a8 8 0 0 1 16 0v3H3Zm0 0 5 4h13q2 0 0-2l-2-2M11 4V2m0 2q-4 3-4 11'),
@@ -338,7 +346,7 @@ def build():
    if s['kind']=='packages':body+='<div class="wrap brief-packages">'+''.join('<article><h3>'+E(x['label'])+'</h3><strong>'+E(x['price'])+'</strong><span>za osobę</span></article>' for x in p.get('packages',[]))+'</div>'
   if p.get('map'):
    query=quote(p['map'])
-   if p.get('distance'):body+='<section class="wrap brief-distance"><svg viewBox="0 0 320 100" aria-hidden="true"><path d="M12 75h60V40L42 15 12 40Zm100 0c30-45 60 45 90 0s60 45 90 0M100 40h180m-12-10 12 10-12 10"/></svg><h2>'+E(p['distance'])+'</h2></section>'
+   if p.get('distance'):body+=distance_markup(p['distance'])
    body+='<section class="brief-map"><div class="wrap"><h2>Tutaj się spotykamy.</h2><p>'+E(p['map'])+'</p></div><iframe title="Mapa: '+E(p['map'])+'" src="https://maps.google.com/maps?q='+query+'&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query='+query+'">Otwórz trasę w Mapach Google '+ARROW+'</a></div></section>'
   from datetime import date
   if p.get('promo') and date.today()<=date(2027,3,31):
