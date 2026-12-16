@@ -314,3 +314,15 @@ body.brief-page main > .brief-hero .camp-headline h1 {
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
+
+/* Keep the Google Maps link in the upper left and attribution at the bottom clear. */
+.brief-map iframe {
+  --map-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 480' preserveAspectRatio='none'%3E%3Cpath d='M0 0H170C310 0 360 62 545 62S800 5 960 5S1210 84 1440 22V480H0Z'/%3E%3C/svg%3E");
+  -webkit-mask: var(--map-wave) center / 100% 100% no-repeat;
+  mask: var(--map-wave) center / 100% 100% no-repeat;
+}
+@media (max-width: 700px) {
+  .brief-map iframe {
+    --map-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 350' preserveAspectRatio='none'%3E%3Cpath d='M0 0H185C243 0 251 37 310 37S367 13 390 9V350H0Z'/%3E%3C/svg%3E");
+  }
+}

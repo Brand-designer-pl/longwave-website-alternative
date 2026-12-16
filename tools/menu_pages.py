@@ -347,7 +347,7 @@ def build():
   if p.get('map'):
    query=quote(p['map'])
    if p.get('distance'):body+=distance_markup(p['distance'])
-   body+='<section class="brief-map"><div class="wrap"><h2>Tutaj się spotykamy.</h2><p>'+E(p['map'])+'</p></div><iframe title="Mapa: '+E(p['map'])+'" src="https://maps.google.com/maps?q='+query+'&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query='+query+'">Otwórz trasę w Mapach Google '+ARROW+'</a></div></section>'
+   body+='<section class="brief-map" id="mapa" aria-label="Mapa dojazdu"><iframe title="Mapa: '+E(p['map'])+'" src="https://maps.google.com/maps?q='+query+'&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query='+query+'">Otwórz trasę w Mapach Google '+ARROW+'</a></div></section>'
   from datetime import date
   if p.get('promo') and date.today()<=date(2027,3,31):
    message='DO KOŃCA MARCA ZNIŻKA NA WYJAZDY. SPRAWDŹ I ZAPISZ SIĘ W APLIKACJI LONGWAVE'
