@@ -243,3 +243,8 @@ body.home-refresh .hero .pill:focus-visible{color:#fffbea}
  #home-spot .stay-actions .pill{padding-inline:13px;font-size:13px;gap:7px}
 }
 @media(max-width:359px){#home-spot .stay-actions .pill{padding-inline:9px;gap:5px}}
+
+#reviews-title{text-wrap:balance}
+@media(min-width:701px) and (max-width:900px){
+ #opinie .reviews-intro{max-width:42%}
+}
