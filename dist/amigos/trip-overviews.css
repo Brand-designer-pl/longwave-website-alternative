@@ -183,3 +183,27 @@ body.content-page main > .overview-hero.camp-hero h1 {
   .camp-hero .content-hero-actions { margin-top: 22px; gap: 12px; }
   .content-page .camp-hero .content-hero-actions .pill { padding-inline: 14px; }
 }
+
+#lokalizacje .camp-card {
+  display: flex;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 20px;
+}
+@media (min-width: 1001px) and (max-width: 1180px) {
+  #lokalizacje .overview-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.camp-card article { width: 100%; }
+.camp-card .camp-photo { display: block; overflow: hidden; }
+.camp-card h3 { line-height: 1.18; margin-bottom: .65rem; }
+.camp-card article > div > p:last-of-type { margin-bottom: 1.25rem; }
+.camp-card:focus-visible { outline: 3px solid #111; outline-offset: 4px; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .camp-card img { transition: transform .48s cubic-bezier(.22,.61,.36,1); }
+  .camp-card:is(:hover,:focus-visible) img { transform: scale(1.055); }
+}
+@media (hover: hover) {
+  #lokalizacje .camp-card:hover .pill { background: #111; color: white; }
+}
+#lokalizacje .camp-card:is(:focus-visible,:active) .pill { background: #111; color: white; }
