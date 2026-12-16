@@ -165,18 +165,26 @@
           "id": "wyzywienie"
         },
         {
-          "title": "Przykładowy dzień obozu",
+          "title": "JAK WYGLĄDA DZIEŃ NA LONGWAVE CAMP ŁAZY?",
           "kind": "split",
           "id": "dzien",
           "image": "signed-4041f7b7946e",
           "blocks": [
             {
               "type": "p",
-              "text": "Poranny rozruch, wspólne posiłki, aktywności sportowe i kreatywne warsztaty. W ciągu dnia korzystamy z atrakcji Holiday Golden Resort, spędzamy czas na plaży i próbujemy nowych rzeczy razem z ekipą."
+              "text": "Zaczynamy od porannego rozruchu i wspólnego śniadania. Później ruszamy po kolejną porcję wakacyjnych przygód!"
             },
             {
               "type": "p",
-              "text": "Wieczorem spotykamy się na wspólnych aktywnościach. Program dopasowujemy do pogody, wieku i możliwości uczestników."
+              "text": "Sport, kreatywne warsztaty, aquapark, baseny, plaża i wspólne aktywności – każdy dzień przynosi coś nowego."
+            },
+            {
+              "type": "p",
+              "text": "Wieczorami spotykamy się na integracji, wspólnych zabawach i aktywnościach z ekipą LONGWAVE."
+            },
+            {
+              "type": "p",
+              "text": "Program dopasowujemy do pogody, wieku i możliwości uczestników. Nie chodzi o odhaczanie kolejnych atrakcji, ale o wspólne przeżywanie wyjątkowych chwil."
             }
           ]
         },
