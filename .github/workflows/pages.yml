@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17,47 * * * *'
 permissions:
   contents: read
   pages: write
@@ -22,6 +22,24 @@ jobs:
       - uses: actions/checkout@v4
       - name: Refresh public offers
         run: python3 tools/sync-offers.py
+      - name: Restore last Instagram gallery
+        uses: actions/cache/restore@v4
+        continue-on-error: true
+        with:
+          path: .instagram-cache
+          key: instagram-v1-${{ github.run_id }}
+          restore-keys: instagram-v1-
+      - name: Refresh Instagram gallery
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        run: python3 tools/sync-instagram.py
+      - name: Save updated gallery
+        if: hashFiles('.instagram-cache/posts.json') != ''
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: .instagram-cache
+          key: instagram-v1-${{ hashFiles('.instagram-cache/posts.json') }}
       - name: Prepare preview metadata
         run: python3 tools/prepare-site.py
       - uses: actions/configure-pages@v5
