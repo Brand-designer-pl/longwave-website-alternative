@@ -248,3 +248,7 @@ body.home-refresh .hero .pill:focus-visible{color:#fffbea}
 @media(min-width:701px) and (max-width:900px){
  #opinie .reviews-intro{max-width:42%}
 }
+
+.app-copy > p + p:not(.kicker){margin-top:12px}
+.app-copy .app-features li{display:flex;align-items:center;gap:14px}
+.app-features svg{flex:none}
