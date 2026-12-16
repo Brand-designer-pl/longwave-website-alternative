@@ -119,6 +119,16 @@
     "source": "../strona-www/sources/wetransfer_zakwaterowanie-foto_2026-11-24_1821/zakwaterowanie chorwacja katamaran/SAND_SURF_IMG_1900.jpg",
     "bytes": 105356
   },
+  "lazy-pokoj-dwa-lozka": {
+    "src": "places/lazy-pokoj-dwa-lozka.webp",
+    "small": "places/lazy-pokoj-dwa-lozka-small.webp",
+    "width": 990,
+    "height": 660,
+    "smallWidth": 640,
+    "alt": "Pokój z dwoma pojedynczymi łóżkami w domku w Łazach",
+    "source": "sources/lazy-pokoj-dwa-lozka.png",
+    "bytes": 63848
+  },
   "lazy-domki": {
     "src": "places/lazy-domki.webp",
     "small": "places/lazy-domki-small.webp",
