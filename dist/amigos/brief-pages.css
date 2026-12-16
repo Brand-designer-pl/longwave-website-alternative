@@ -242,3 +242,11 @@ body.brief-page main > .brief-hero .camp-headline h1 {
   .brief-gallery:has(img[src*="/rejs-44415/adriatyk-"]) .brief-gallery-controls { display: none; }
   .brief-photo-track:has(img[src*="/rejs-44415/adriatyk-"]) { justify-content: center; }
 }
+
+
+.brief-reel-track.camp-strip{scroll-snap-type:none;scrollbar-width:none;scroll-behavior:auto}
+.camp-strip-controls{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,24px);flex-wrap:wrap}
+.camp-strip-controls button{display:grid;place-items:center;min-width:46px;height:46px;border:1px solid currentColor;border-radius:50%;background:transparent;color:inherit;cursor:pointer}
+.camp-strip-controls button:disabled{opacity:.35;cursor:default}
+.camp-strip-controls svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.camp-strip-controls span{font:.8rem ui-monospace,monospace}
