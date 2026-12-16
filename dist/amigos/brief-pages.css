@@ -206,3 +206,30 @@ body .brief-value-track > .why-slide h3 {
 .brief-topic-body { padding: 0 clamp(18px, 3vw, 32px) clamp(18px, 3vw, 32px); }
 .brief-topic-body figure { margin: 18px 0 0; }
 .brief-topic-body img { display: block; width: min(100%, 680px); height: auto; border-radius: 12px; }
+
+.brief-hero:has(.camp-headline) { height: auto; }
+.brief-hero:has(.camp-headline) .brief-hero-copy {
+  height: auto;
+  min-height: max(500px, min(820px, 82svh));
+  padding-block: 74px;
+}
+.brief-hero:has(.camp-headline) .brief-hero-veil { background: rgba(0,0,0,.42); }
+.camp-headline {
+  display: grid;
+  justify-items: center;
+  gap: clamp(12px, 1.4vw, 22px);
+  text-wrap: balance;
+}
+.camp-headline > span {
+  font: 700 clamp(42px, 6vw, 76px)/1.1 "Druk Wide", Manrope, sans-serif;
+  letter-spacing: -.035em;
+}
+body.brief-page main > .brief-hero .camp-headline h1 {
+  font-size: clamp(21px, 2.45vw, 38px);
+  line-height: 1.15;
+  max-width: 32ch;
+}
+.camp-headline p { margin: 0; line-height: 1.45; }
+@media (max-width: 700px) {
+  .brief-hero:has(.camp-headline) .brief-hero-copy { min-height: max(460px, 72svh); }
+}

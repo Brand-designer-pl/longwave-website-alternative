@@ -257,7 +257,11 @@ def build():
   hero_target=link(active) if active else 'https://app.longwaveboards.com/#oferty'
   if p.get('destinationLayout') or p.get('sailingLayout'):label='Zarezerwuj wyjazd';cta='#dostepnosc'
   herocta='<a class="pill" href="'+(hero_target if p.get('destinationLayout') or p.get('sailingLayout') else cta)+'">'+label+ARROW+'</a>'
-  body=f'<section class="brief-hero'+(' brief-hero--short' if p.get('faq') else '')+'">'+image(r,p['hero'],True)+'<div class="brief-hero-veil"></div><div class="wrap brief-hero-copy"><p class="kicker">'+E(p['kicker'])+'</p><h1>'+E(p['title'])+'</h1>'+herocta+'</div></section>'
+  heading='<h1>'+E(p['title'])+'</h1>'
+  if p.get('heroHeading'):
+   heading=('<div class="camp-headline"><span>'+E(p['title'].upper())+'</span>'
+            '<h1>'+E(p['heroHeading'])+'</h1><p>'+E(p['heroLead'])+'</p></div>')
+  body=f'<section class="brief-hero'+(' brief-hero--short' if p.get('faq') else '')+'">'+image(r,p['hero'],True)+'<div class="brief-hero-veil"></div><div class="wrap brief-hero-copy"><p class="kicker">'+E(p['kicker'])+'</p>'+heading+herocta+'</div></section>'
   if p.get('heroYouTube'):
    body=body.replace('"><',f'" data-hero-youtube="{E(p["heroYouTube"])}"><',1)
    poster=image(r,p['hero'],True)
