@@ -251,3 +251,29 @@ body.brief-page main > .brief-hero .camp-headline h1 {
 .camp-strip-controls button:disabled{opacity:.35;cursor:default}
 .camp-strip-controls svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
 .camp-strip-controls span{font:.8rem ui-monospace,monospace}
+
+#nie-zapomnij .brief-copy p strong { font: inherit; font-weight: 800; }
+.brief-copy .packing-list { list-style: none; padding: 0; margin: 24px 0 0; }
+.brief-copy .packing-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  line-height: 1.45;
+  margin: 0;
+  padding: 8px 0;
+}
+.packing-list svg {
+  flex: none;
+  box-sizing: border-box;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border-radius: 50%;
+  background: #efeada;
+  color: #000;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}

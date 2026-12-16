@@ -129,9 +129,11 @@ def image(route,key,hero=False):
 def copy(blocks):
  out='';inlist=False
  for b in blocks:
-  if b['type']=='li' and not inlist:out+='<ul>';inlist=True
+  if b['type']=='li' and not inlist:out+='<ul class="packing-list" role="list">' if b.get('packingIcon') else '<ul>';inlist=True
   if b['type']!='li' and inlist:out+='</ul>';inlist=False
   tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
+  if tag=='li' and b.get('packingIcon'):
+   text=f'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="{E(b["packingIcon"])}"/></svg><span>{text}</span>'
   if tag=='strong':out+=f'<p><strong>{text}</strong></p>'
   else:out+=f'<{tag}>{text}</{tag}>'
  return out+('</ul>' if inlist else '')
@@ -209,9 +211,24 @@ def reels_markup(route,items,key,sections):
  track='<div class="brief-reel-track" tabindex="0" role="region" aria-labelledby="vibes-heading">'+clips+'</div>' if len(items)>1 else '<div class="brief-reel-track">'+clips+'</div>'
  return '<section class="brief-reels wrap" id="vibes"><h2 id="vibes-heading">'+E(title)+'</h2>'+track+'</section>'
 def packing_markup(route):
- items=['Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','Legitymacja szkolna','Kieszonkowe — około 100 zł','Mały plecak','Krem z filtrem UV','Strój kąpielowy na przebranie','Kurtka przeciwdeszczowa','Dwa ręczniki: pod prysznic i na plażę','Dres i wygodne ubrania do aktywności']
+ items=[
+  ('Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','M3 15v-3a8 8 0 0 1 16 0v3H3Zm0 0 5 4h13q2 0 0-2l-2-2M11 4V2m0 2q-4 3-4 11'),
+  ('Legitymacja szkolna','M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM6 10a2 2 0 1 0 4 0 2 2 0 1 0-4 0ZM5 16a3 3 0 0 1 6 0m3-6h5m-5 4h4'),
+  ('Kieszonkowe — około 100 zł','M3 8a2 2 0 0 1 2-2l12-3v4M3 8v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5q-2 0-2 1Zm18 3h-5a2.5 2.5 0 0 0 0 5h5m-4-2.5h.1'),
+  ('Mały plecak','M9 5V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1M4 12a8 8 0 0 1 16 0v7a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3ZM7 22v-6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v6M7 17h10m-7-8h4'),
+  ('Krem z filtrem UV','M5 3h14l-2 15H7ZM7 18v3h10v-3M5 6h14m-9 6a2 2 0 1 0 4 0 2 2 0 1 0-4 0Zm2-4v.5m0 7v.5m-4-4h.5m7 0h.5'),
+  ('Strój kąpielowy na przebranie','M4 5h16l2 14h-8l-2-6-2 6H2ZM4 8h16m-8 0-2 3m2-3 2 3M3 13q4 0 4-5m14 5q-4 0-4-5'),
+  ('Kurtka przeciwdeszczowa','M7 7q0-5 5-5t5 5l3 2 2 10-4 1-1-6v8H7v-8l-1 6-4-1L4 9Zm0 0 5 4 5-4m-5 4v11m-5-3 3-3m7 3-3-3'),
+  ('Dwa ręczniki: pod prysznic i na plażę','M2 5h20M5 5v16h10V5M5 17h10M15 14h4V5m-4 6h4'),
+  ('Dres i wygodne ubrania do aktywności','M8 3Q12 9 16 3l6 4-3 5-2-1v10H7V11l-2 1-3-5ZM7 18h10')
+ ]
  lazy=route=='wyjazdy/lazy'
- return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'lazy-nie-zapomnij.webp' if lazy else 'packing.webp','portraitPhoto':lazy,'blocks':[{'type':'li','text':x} for x in items]},0)
+ blocks=[]
+ if lazy:
+  blocks=[{'type':'strong','text':'Co spakować dziecku na kolonie nad morzem w Łazach?'},
+          {'type':'p','text':'Przygotuj się na wodne szaleństwo, sport i wakacyjne przygody z LONGWAVE'}]
+ blocks.extend({'type':'li','text':label,'packingIcon':path if lazy else None} for label,path in items)
+ return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'lazy-nie-zapomnij.webp' if lazy else 'packing.webp','portraitPhoto':lazy,'blocks':blocks},0)
 def booking_markup(route,p,terms,phone):
  from home_offers import link
  groups={}
