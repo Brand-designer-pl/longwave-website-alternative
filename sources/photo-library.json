@@ -3248,5 +3248,59 @@
     "width": 1920,
     "height": 1440,
     "alt": ""
+  },
+  "wrzesien-atrakcje": {
+    "src": "rejs-44415/atrakcje.webp",
+    "width": 798,
+    "height": 1200,
+    "alt": "Jacht pod białymi żaglami na spokojnym morzu"
+  },
+  "wrzesien-wnetrze-1": {
+    "src": "rejs-44415/wnetrze-1.webp",
+    "width": 678,
+    "height": 452,
+    "alt": "Kambuz jachtu przy zejściu pod pokład"
+  },
+  "wrzesien-wnetrze-2": {
+    "src": "rejs-44415/wnetrze-2.webp",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Jasna mesa ze stołem i kanapami"
+  },
+  "wrzesien-wnetrze-3": {
+    "src": "rejs-44415/wnetrze-3.webp",
+    "width": 1050,
+    "height": 630,
+    "alt": "Mesa i przejście do kabin jachtu"
+  },
+  "wrzesien-wnetrze-4": {
+    "src": "rejs-44415/wnetrze-4.webp",
+    "width": 1000,
+    "height": 667,
+    "alt": "Koja i drewniane szafki w kabinie jachtu"
+  },
+  "wrzesien-trasa": {
+    "src": "rejs-44415/trasa.webp",
+    "width": 736,
+    "height": 1104,
+    "alt": "Jacht i ponton na turkusowej wodzie z lotu ptaka"
+  },
+  "wrzesien-adriatyk-1": {
+    "src": "rejs-44415/adriatyk-1.webp",
+    "width": 533,
+    "height": 800,
+    "alt": "Żaglówka widziana z góry na tle granatowej wody"
+  },
+  "wrzesien-adriatyk-2": {
+    "src": "rejs-44415/adriatyk-2.webp",
+    "width": 533,
+    "height": 800,
+    "alt": "Jacht przy zalesionym brzegu zatoki"
+  },
+  "wrzesien-dzien": {
+    "src": "rejs-44415/dzien.webp",
+    "width": 1000,
+    "height": 1500,
+    "alt": "Jacht pod żaglami o zachodzie słońca"
   }
 }

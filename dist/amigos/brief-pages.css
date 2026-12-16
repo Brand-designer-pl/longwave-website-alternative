@@ -235,3 +235,10 @@ body.brief-page main > .brief-hero .camp-headline h1 {
 @media (max-width: 700px) {
   .brief-hero:has(.camp-headline) .brief-hero-copy { min-height: max(460px, 72svh); }
 }
+
+.brief-photo-track img[src*="/rejs-44415/wnetrze-"] { aspect-ratio: 3 / 2; }
+.brief-photo-track img[src*="/rejs-44415/adriatyk-"] { aspect-ratio: 2 / 3; }
+@media (min-width: 701px) {
+  .brief-gallery:has(img[src*="/rejs-44415/adriatyk-"]) .brief-gallery-controls { display: none; }
+  .brief-photo-track:has(img[src*="/rejs-44415/adriatyk-"]) { justify-content: center; }
+}

@@ -3213,7 +3213,8 @@
         {
           "title": "DOKĄD POPŁYNIEMY?",
           "blocks": [],
-          "image": "sailing-wrzesien-zatoka",
+          "image": "wrzesien-trasa",
+          "portraitPhoto": true,
           "kind": "split"
         },
         {
@@ -3284,7 +3285,8 @@
               "text": "Odpoczynek w kameralnym gronie."
             }
           ],
-          "image": "sailing-wrzesien-jacht",
+          "image": "wrzesien-atrakcje",
+          "portraitPhoto": true,
           "kind": "split"
         },
         {
@@ -3548,7 +3550,8 @@
               "text": "Harmonogram jest przykładowy. Godziny, postoje i przebieg rejsu zależą od pogody oraz decyzji skippera."
             }
           ],
-          "image": "sailing-wrzesien-salon",
+          "image": "wrzesien-dzien",
+          "portraitPhoto": true,
           "kind": "day",
           "id": "dzien"
         },
@@ -3577,16 +3580,15 @@
         }
       ],
       "gallery": [
-        "sailing-wrzesien-zatoka",
-        "sailing-wrzesien-jacht",
-        "sailing-wrzesien-kokpit"
+        "wrzesien-adriatyk-1",
+        "wrzesien-adriatyk-2"
       ],
       "inquiry": true,
       "rooms": [
-        "sailing-wrzesien-kabina",
-        "sailing-wrzesien-koje",
-        "sailing-wrzesien-salon",
-        "sailing-wrzesien-kuchnia"
+        "wrzesien-wnetrze-1",
+        "wrzesien-wnetrze-2",
+        "wrzesien-wnetrze-3",
+        "wrzesien-wnetrze-4"
       ],
       "sailingLayout": true,
       "offerId": 11,
