@@ -217,17 +217,19 @@ body .brief-value-track > .why-slide h3 {
 .camp-headline {
   display: grid;
   justify-items: center;
-  gap: clamp(12px, 1.4vw, 22px);
+  gap: .25rem;
   text-wrap: balance;
 }
 .camp-headline > span {
+  margin-bottom: clamp(8px, 1vw, 18px);
   font: 700 clamp(42px, 6vw, 76px)/1.1 "Druk Wide", Manrope, sans-serif;
   letter-spacing: -.035em;
 }
 body.brief-page main > .brief-hero .camp-headline h1 {
-  font-size: clamp(21px, 2.45vw, 38px);
-  line-height: 1.15;
-  max-width: 32ch;
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.45;
+  letter-spacing: inherit;
+  max-width: 100%;
 }
 .camp-headline p { margin: 0; line-height: 1.45; }
 @media (max-width: 700px) {
