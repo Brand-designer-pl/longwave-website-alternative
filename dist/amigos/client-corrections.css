@@ -640,7 +640,7 @@ body > .home-footer .footer-legal a {
 }
 
 @media (min-width: 741px) {
-  #faq.faq-layout > .faq-intro {
+  body main .faq-layout > .faq-intro {
     position: sticky;
     top: 96px;
     align-self: start;

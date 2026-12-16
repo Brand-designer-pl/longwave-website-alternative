@@ -36,8 +36,8 @@ def apply_faq_layout(text, route):
                   contact_section, text, flags=re.S)
 
     # Trip overviews keep their existing link to the full FAQ.
-    text = re.sub(rf'<section (class="wrap section overview-section" id="pytania")>({HEADING})'
-                  rf'<div class="overview-faq">({DETAILS})</div>({LINK})</section>',
+    text = re.sub(rf'<section (class="wrap section overview-section" id="pytania")>({HEADING}(?:<p\b[^>]*>.*?</p>)?)'
+                  rf'<div class="overview-faq">\s*({DETAILS})</div>({LINK})</section>',
                   lambda m: columns(m[2] + m[4], m[3], 'section',
                                     m[1].replace('overview-section"', 'overview-section faq-layout"')),
                   text, flags=re.S)
