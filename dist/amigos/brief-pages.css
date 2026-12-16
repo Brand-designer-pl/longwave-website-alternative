@@ -375,3 +375,9 @@ body.brief-page main > .brief-hero .camp-headline h1 {
   .brief-promo span { white-space: normal; gap: .6em; padding: 0; text-align: left; }
   .brief-promo span[aria-hidden] { display: none; }
 }
+
+#polacz-turnusy .kicker{margin:0 auto 18px}
+#polacz-turnusy p:not(.kicker){max-width:680px;margin:16px auto;text-wrap:pretty}
+#polacz-turnusy .pill{max-width:100%;margin-top:20px;white-space:normal;height:auto;min-height:48px;padding-block:14px;line-height:1.35}
+#kontakt-strony.brief-contact .pill,#polacz-turnusy .pill{background:#000;color:#fff}
+#kontakt-strony.brief-contact .pill::before,#polacz-turnusy .pill::before{background:#303030}
