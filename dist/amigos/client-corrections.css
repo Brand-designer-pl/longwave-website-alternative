@@ -680,3 +680,14 @@ body main .brief-topic-card[data-disclosure] .brief-topic-body {
 @media(max-width:700px){
  :is(#why-slides .why-slide, #community-slides .community-slide, .brief-value-track > .why-slide) > div{padding:20px clamp(16px,5vw,24px) 26px}
 }
+
+/* Stack split sections photo-first regardless of desktop column order. */
+@media (max-width: 700px) {
+  .brief-section .brief-section-grid > .brief-section-photo,
+  .brand-story > figure {
+    order: -1;
+  }
+  .brief-section .brief-section-photo--portrait img {
+    aspect-ratio: auto 1348 / 1820;
+  }
+}
