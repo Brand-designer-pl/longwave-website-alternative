@@ -165,7 +165,7 @@
 }
 
 body.content-page main > .overview-hero.camp-hero h1 {
-  font-family: "Druk Wide", Manrope, Arial, sans-serif;
+  font-family: "Druk Wide", Manrope, Arial, sans-serif !important;
   font-weight: 700;
   font-size: clamp(1.5rem, 3.8vw, 3.8rem);
   line-height: 1.08;
