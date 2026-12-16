@@ -131,7 +131,8 @@ def copy(blocks):
   if b['type']=='li' and not inlist:out+='<ul>';inlist=True
   if b['type']!='li' and inlist:out+='</ul>';inlist=False
   tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
-  out+=f'<{tag}>{text}</{tag}>'
+  if tag=='strong':out+=f'<p><strong>{text}</strong></p>'
+  else:out+=f'<{tag}>{text}</{tag}>'
  return out+('</ul>' if inlist else '')
 def button(route,label,target,extra=''):return f'<a class="pill" href="{E(href(route,target))}" {extra}>{E(label)}{ARROW}</a>'
 def gallery(route,keys,label='#longwavefamilyvibes',ident='galeria'):
