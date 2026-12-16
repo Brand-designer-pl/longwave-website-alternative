@@ -3220,5 +3220,33 @@
     "alt": "Uczestnicy LONGWAVE CAMP z deskami i wiosłami",
     "source": "materialy/20261207-podpisane-zdjecia/menu.zip#ZDJECIA DO MENU/WSZYSTKIE OBOZY.jpg",
     "bytes": 429910
+  },
+  "film-poster-rodos": {
+    "src": "places/film-posters/rodos-20261216.webp",
+    "mobile": "places/film-posters/rodos-20261216-mobile.webp",
+    "width": 1246,
+    "height": 1440,
+    "alt": ""
+  },
+  "film-poster-dabki": {
+    "src": "places/film-posters/dabki-20261216.webp",
+    "mobile": "places/film-posters/dabki-20261216-mobile.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": ""
+  },
+  "film-poster-jastarnia": {
+    "src": "places/film-posters/jastarnia-20261216.webp",
+    "mobile": "places/film-posters/jastarnia-20261216-mobile.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": ""
+  },
+  "film-poster-lazy": {
+    "src": "places/film-posters/lazy-20261216.webp",
+    "mobile": "places/film-posters/lazy-20261216-mobile.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": ""
   }
 }

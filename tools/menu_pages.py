@@ -274,6 +274,9 @@ def build():
     player=player.replace('-poster.webp','-poster-hq.webp')
     player=player.replace('-desktop.mp4','-hq-desktop.mp4').replace('-mobile.mp4','-hq-mobile.mp4').replace('data-start="4"','data-start="0"')
     player=player.replace(' muted ',f' data-desktop-webm="{base}-hq-desktop.webm" data-mobile-webm="{base}-hq-mobile.webm" muted ')
+   if p['hero'].startswith('film-poster-'):
+    poster_url=prefix(r)+'../assets/'+LIB[p['hero']]['src']
+    player=re.sub(r' poster="[^"]+"',f' poster="{E(poster_url)}"',player,count=1)
    body=body.replace('<div class="brief-hero-veil">',player+'<div class="brief-hero-veil">')
    body=body.replace('</section>','<button type="button" class="film-control" hidden aria-pressed="true">Wyłącz film w tle</button></section>',1)
   jumps=[('#opis','Opis campu' if p.get('camp') or loc=='rodos' else 'Poznaj szczegóły')]
