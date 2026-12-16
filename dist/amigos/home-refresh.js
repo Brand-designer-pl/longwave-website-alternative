@@ -103,11 +103,26 @@
     last=now;frame=requestAnimationFrame(step);
   };
   const run=()=>{cancelAnimationFrame(frame);last=0;position=track.scrollLeft;if(motionOK()&&visible&&active&&!document.hidden&&!menu?.open&&!interaction)frame=requestAnimationFrame(step);};
-  track.addEventListener('pointerenter',()=>{interaction=true;run();});
-  track.addEventListener('pointerleave',()=>{interaction=false;run();});
-  track.addEventListener('focusin',()=>{interaction=true;run();});
-  track.addEventListener('focusout',()=>{interaction=false;run();});
-  track.addEventListener('touchstart',()=>{paused=true;update();},{passive:true});
+  // Suspend only the photo track while navigating. Only the pause button
+  // should stop the whole section, including the text and videos.
+  let resumeTimer, touching=false;
+  const releaseTrack=()=>{
+    clearTimeout(resumeTimer);
+    interaction=false;
+    run();
+  };
+  const holdTrack=()=>{
+    if(!interaction){interaction=true;run();}
+    clearTimeout(resumeTimer);
+    if(!touching)resumeTimer=setTimeout(releaseTrack,1200);
+  };
+  const onTouchEnd=event=>{touching=event.touches.length>0;holdTrack();};
+  track.addEventListener('touchstart',()=>{touching=true;holdTrack();},{passive:true});
+  track.addEventListener('touchend',onTouchEnd,{passive:true});
+  track.addEventListener('touchcancel',onTouchEnd,{passive:true});
+  track.addEventListener('wheel',event=>{if(event.deltaX||event.shiftKey)holdTrack();},{passive:true});
+  // Wait for inertial scrolling and smooth arrow navigation to settle.
+  track.addEventListener('scroll',()=>{if(interaction)holdTrack();},{passive:true});
   const update = () => {
     run();
     const play = motionOK() && visible && active && !document.hidden && !menu?.open;
@@ -133,9 +148,7 @@
     const cards=[...track.children];
     const updateControls=()=>{previous.disabled=track.scrollLeft<2;next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-2;status.textContent=`${Math.min(cards.length,Math.round(track.scrollLeft/cards[0].getBoundingClientRect().width)+1)} / ${cards.length}`;};
     const go=direction=>{
-      // Stop the autoplay frame from overwriting manual smooth scrolling.
-      paused=true;
-      update();
+      holdTrack();
       track.scrollBy({left:direction*cards[0].getBoundingClientRect().width,behavior:reduced.matches?'instant':'smooth'});
     };
     previous.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));
@@ -143,7 +156,11 @@
     track.addEventListener('scroll',updateControls,{passive:true});new ResizeObserver(updateControls).observe(track);controls.hidden=false;updateControls();
   }
   button?.addEventListener('click',()=>{paused=!paused;update();});
-  new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;update();}).observe(social);
+  new IntersectionObserver(entries=>{
+    visible=entries[entries.length-1].isIntersecting;
+    if(!visible){touching=false;releaseTrack();}
+    update();
+  }).observe(social);
   const observer = new IntersectionObserver(entries=>{
     entries.forEach(entry=>entry.isIntersecting ? visibleVideos.add(entry.target) : visibleVideos.delete(entry.target));update();
   }, {threshold:0.1});
