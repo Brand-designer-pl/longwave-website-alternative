@@ -124,12 +124,20 @@
           "title": "KADRA I BEZPIECZEŃSTWO",
           "blocks": [
             {
-              "type": "p",
-              "text": "Za LONGWAVE odpowiadają ludzie, którzy na co dzień pracują ze sportem, dziećmi i młodzieżą."
+              "type": "strong",
+              "text": "Za każdą przygodą LONGWAVE stoją wyjątkowi ludzie!"
             },
             {
               "type": "p",
-              "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
+              "text": "Naszą ekipę tworzą osoby, które łączy pasja do sportu, aktywnego życia i pracy z dziećmi oraz młodzieżą."
+            },
+            {
+              "type": "p",
+              "text": "Podczas obozów w Łazach zapewniamy całodobową opiekę wykwalifikowanych wychowawców i instruktorów. Stawiamy na kameralne grupy, indywidualne podejście oraz dobrą komunikację z rodzicami."
+            },
+            {
+              "type": "p",
+              "text": "Chcemy, aby dzieci mogły w pełni cieszyć się wakacjami, rozwijać samodzielność i odkrywać nowe możliwości, a rodzice wiedzieli, komu powierzają swoje pociechy."
             }
           ],
           "image": "signed-8d90b569c3fc",
