@@ -252,3 +252,6 @@ body.home-refresh .hero .pill:focus-visible{color:#fffbea}
 .app-copy > p + p:not(.kicker){margin-top:12px}
 .app-copy .app-features li{display:flex;align-items:center;gap:14px}
 .app-features svg{flex:none}
+
+.home-blog-intro{max-width:70ch;margin-top:24px;line-height:1.55;text-wrap:pretty}
+.home-blog-intro p+p{margin-top:12px}
