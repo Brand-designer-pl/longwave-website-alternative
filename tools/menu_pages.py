@@ -110,6 +110,7 @@ def nav(route):
 def patch_menu(text,route):return re.sub(r'<nav aria-label="Menu główne">.*?</nav>',lambda _:nav(route),text,flags=re.S)
 LIB=json.loads((ROOT/'sources/photo-library.json').read_text())
 LIB.update({
+ 'lazy-nie-zapomnij.webp':{'src':'lazy-nie-zapomnij.webp','width':1348,'height':1820,'alt':'Uczestnik LONGWAVE CAMP z piłką i walizką przed wyjazdem'},
  'team.webp':{'src':'team.webp','width':1000,'height':750,'alt':'Ekipa LONGWAVE przy bazie sportów wodnych'},
  'together.webp':{'src':'together.webp','width':1000,'height':750,'alt':'Wspólne chwile społeczności LONGWAVE'},
  'world-boards.webp':{'src':'world-boards.webp','width':1000,'height':750,'alt':'Jazda na desce LONGWAVE przy nadmorskiej promenadzie'}
@@ -207,7 +208,8 @@ def reels_markup(route,items,key,sections):
  return '<section class="brief-reels wrap" id="vibes"><h2 id="vibes-heading">'+E(title)+'</h2>'+track+'</section>'
 def packing_markup(route):
  items=['Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','Legitymacja szkolna','Kieszonkowe — około 100 zł','Mały plecak','Krem z filtrem UV','Strój kąpielowy na przebranie','Kurtka przeciwdeszczowa','Dwa ręczniki: pod prysznic i na plażę','Dres i wygodne ubrania do aktywności']
- return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'packing.webp','blocks':[{'type':'li','text':x} for x in items]},0)
+ lazy=route=='wyjazdy/lazy'
+ return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'lazy-nie-zapomnij.webp' if lazy else 'packing.webp','portraitPhoto':lazy,'blocks':[{'type':'li','text':x} for x in items]},0)
 def booking_markup(route,p,terms,phone):
  from home_offers import link
  groups={}
