@@ -16,7 +16,7 @@
         },
         {
           "type": "p",
-          "text": "Przed nami kolejny sezon pełen sportu, przygód, nowych znajomości i dobrej zabawy! Ponownie spotykamy się w Holiday Golden Resort w Łazach, zaledwie kilka kroków od plaży."
+          "text": "Przed nami kolejny sezon pełen sportu, przygód, nowych znajomości i dobrej zabawy! Ponownie spotykamy się w Holiday Golden Resort w Łazach, zaledwie kilka kroków od\u00a0plaży."
         },
         {
           "type": "p",
@@ -109,6 +109,10 @@
             {
               "type": "li",
               "text": "Pakiety obozowicza LONGWAVE."
+            },
+            {
+              "type": "li",
+              "text": "Aquapark, baseny i atrakcje kompleksu zgodnie z programem obozu."
             }
           ],
           "image": "signed-08c381ad5fb2",
