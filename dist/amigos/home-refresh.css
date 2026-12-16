@@ -267,3 +267,23 @@ body.home-refresh .hero .pill:focus-visible{color:#fffbea}
   #blog .home-blog-grid>a{align-items:center;text-align:center}
   #blog>.pill{display:flex;width:fit-content;margin-inline:auto}
 }
+
+#instagram .ig-intro{max-width:56ch;line-height:1.55}
+#instagram .ig-intro .kicker{margin:0 0 16px}
+#instagram .instagram-grid a{aspect-ratio:4/5}
+#instagram .instagram-caption{opacity:0;transform:none;justify-content:center;text-align:center;background:#000c;color:white}
+#instagram .instagram-grid a:is(:hover,:focus-visible) .instagram-caption{opacity:1}
+#instagram dialog{margin:auto;padding:0;border:0;border-radius:20px;width:min(900px,92vw);max-height:88dvh;background:#fffbea;color:black;overscroll-behavior:contain}
+#instagram dialog::backdrop{background:#000a}
+#instagram dialog form{position:sticky;top:12px;height:0;z-index:1;display:flex;justify-content:flex-end;padding-right:12px}
+#instagram dialog button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:#000;color:white;cursor:pointer}
+#instagram .ig-body{display:grid;grid-template-columns:42% 1fr;align-items:start}
+#instagram .ig-body img{width:100%;height:auto;position:sticky;top:0}
+#instagram .ig-body div{padding:60px 32px 32px;min-width:0}
+#instagram .ig-body p{white-space:pre-line;overflow-wrap:anywhere;line-height:1.5;margin:0 0 24px;font-size:16px}
+html:has(#instagram dialog[open]){overflow:hidden}
+@media(max-width:700px){
+  #instagram .ig-body{display:block}
+  #instagram .ig-body img{position:static;max-height:40svh;object-fit:contain;background:#000}
+  #instagram .ig-body div{padding:22px}
+}
