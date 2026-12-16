@@ -219,8 +219,14 @@ body.home-refresh .hero .pill:focus-visible{color:#fffbea}
 .brand-story > div{container-type:inline-size}
 #ludzie h3{font-family:"Druk Wide",Manrope,Arial,sans-serif!important;font-weight:700;letter-spacing:-.04em;font-size:min(46px,7cqi);line-height:1.13}
 
-.destination-option .destination-caption{display:block;text-align:center;margin:10px auto 0;font:500 15px/1.4 Manrope,Arial,sans-serif;text-wrap:balance}
+.destination-option{display:flex;flex-direction:column;min-width:0}
+.home-refresh .destination-panels .destination-option .sketch-link{flex:none;z-index:1}
+.destination-option .destination-caption{
+ display:grid;place-items:center;flex:1;margin:-20px 6px 0;padding:32px 10px 13px;
+ background:#fffbef;border-radius:0 0 16px 16px;color:#000;
+ text-align:center;font:500 15px/1.4 Manrope,Arial,sans-serif;text-wrap:balance
+}
 @media(max-width:700px){
- .destination-option:last-child{grid-column:1/-1}
- .destination-option .destination-caption{font-size:14px}
+ .destination-option:last-child{grid-column:1/-1;margin-top:10px}
+ .destination-option .destination-caption{margin-inline:4px;padding:31px 4px 11px;font-size:clamp(13px,3.7vw,14px)}
 }
