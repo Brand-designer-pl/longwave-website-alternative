@@ -215,3 +215,6 @@ body.home-refresh .hero .pill:focus-visible{color:#fffbea}
 .brand-grid .brand-card:focus-visible{outline:3px solid #111;outline-offset:4px}
 @media(max-width:980px){.brand-section .brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:630px){.brand-section .brand-grid{grid-template-columns:1fr;gap:16px}.brand-grid .brand-card{min-height:clamp(355px,108vw,470px);padding:20px}.brand-grid .brand-bottom h3{font-size:clamp(22px,6.3vw,28px)}}
+
+.brand-story > div{container-type:inline-size}
+#ludzie h3{font-family:"Druk Wide",Manrope,Arial,sans-serif!important;font-weight:700;letter-spacing:-.04em;font-size:min(46px,7cqi);line-height:1.13}
