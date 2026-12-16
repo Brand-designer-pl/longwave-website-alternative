@@ -326,3 +326,52 @@ body.brief-page main > .brief-hero .camp-headline h1 {
     --map-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 350' preserveAspectRatio='none'%3E%3Cpath d='M0 0H185C243 0 251 37 310 37S367 13 390 9V350H0Z'/%3E%3C/svg%3E");
   }
 }
+
+/* latin-ext */
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../assets/barlow-condensed-800-italic-latin-ext.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url("../assets/barlow-condensed-800-italic-latin.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+.brief-promo a {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+  font-size: clamp(20px, 2vw, 28px);
+  letter-spacing: .015em;
+  gap: 0;
+  animation-name: promo-loop;
+}
+.brief-promo span {
+  display: flex;
+  align-items: center;
+  gap: 1.15em;
+  padding-inline: .575em;
+  white-space: nowrap;
+}
+.brief-promo span::before {
+  content: "";
+  flex: none;
+  width: 2em;
+  height: 1.65em;
+  background: url("../assets/promo-ticket.svg") center / contain no-repeat;
+}
+@keyframes promo-loop { to { transform: translateX(-25%); } }
+@media (prefers-reduced-motion: reduce) {
+  .brief-promo a { animation: none; justify-content: center; }
+  .brief-promo span { white-space: normal; gap: .6em; padding: 0; text-align: left; }
+  .brief-promo span[aria-hidden] { display: none; }
+}

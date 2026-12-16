@@ -351,7 +351,7 @@ def build():
   from datetime import date
   if p.get('promo') and date.today()<=date(2027,3,31):
    message='DO KOŃCA MARCA ZNIŻKA NA WYJAZDY. SPRAWDŹ I ZAPISZ SIĘ W APLIKACJI LONGWAVE'
-   body+='<aside class="brief-promo"><a href="https://app.longwaveboards.com/#oferty"><span>'+message+'</span><span aria-hidden="true">'+message+'</span></a></aside>'
+   body+='<aside class="brief-promo"><a href="https://app.longwaveboards.com/#oferty"><span>'+message+'</span>'+3*('<span aria-hidden="true">'+message+'</span>')+'</a></aside>'
   if p.get('destinationLayout'):body+=booking_markup(r,p,terms,phone)
   if p.get('destinationFaq'):
    questions=p.get('sailingFaq') or (faq[0]['questions'] if p.get('camp') else [q for g in faq for q in g['questions'] if any(x in q['title'].casefold() for x in ['zapisa','rezerw','ubezpie','płatno'])][:4])
