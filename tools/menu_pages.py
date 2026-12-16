@@ -358,7 +358,10 @@ def build():
   if p.get('destinationLayout'):body+=booking_markup(r,p,terms,phone)
   if p.get('destinationFaq'):
    questions=p.get('sailingFaq') or (faq[0]['questions'] if p.get('camp') else [q for g in faq for q in g['questions'] if any(x in q['title'].casefold() for x in ['zapisa','rezerw','ubezpie','płatno'])][:4])
-   body+='<section class="brief-camp-faq" id="faq">'+faq_markup([{'title':'FAQ — WARTO WIEDZIEĆ','questions':questions}])+'<div class="wrap">'+button(r,'Dowiedz się więcej','faq/')+'</div></section>'
+   group={'title':'FAQ — WARTO WIEDZIEĆ','questions':questions}
+   if r=='wyjazdy/lazy':
+    group=json.loads((ROOT/'sources/lazy-faq.json').read_text())
+   body+='<section class="brief-camp-faq" id="faq">'+faq_markup([group])+'<div class="wrap">'+button(r,'Dowiedz się więcej','faq/')+'</div></section>'
   body+=contact(r)
   if r=='faq':body+=mod.first_longwave(r)
   if p.get('joinWeeks'):body+='<section class="wrap brief-join"><h2>Połącz turnusy i jedź na więcej niż jeden tydzień</h2>'+button(r,'Przejdź do aplikacji','https://app.longwaveboards.com/#oferty')+'</section>'
