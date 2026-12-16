@@ -674,3 +674,9 @@ body main .brief-topic-card[data-disclosure] .brief-topic-body {
   line-height: 1.12;
   overflow-wrap: anywhere;
 }
+
+/* Shared card copy on home and destination pages. */
+:is(#why-slides .why-slide, #community-slides .community-slide, .brief-value-track > .why-slide) > div{padding:clamp(22px,2.2vw,34px)}
+@media(max-width:700px){
+ :is(#why-slides .why-slide, #community-slides .community-slide, .brief-value-track > .why-slide) > div{padding:20px clamp(16px,5vw,24px) 26px}
+}

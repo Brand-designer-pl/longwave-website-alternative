@@ -78,7 +78,6 @@
 }
 .brief-value-track > .why-slide > div {
   align-self: start;
-  padding: clamp(6px, 1.3vw, 18px);
 }
 body .brief-value-track > .why-slide h3 {
   max-width: none;
@@ -91,8 +90,10 @@ body .brief-value-track > .why-slide h3 {
   line-height: 1.55;
   overflow-wrap: anywhere;
 }
-@media (max-width: 600px) {
+@media (max-width: 700px) {
   .brief-value-track > .why-slide {
+    flex-basis: 94%;
+    padding: 8px;
     border-radius: 12px;
   }
   .brief-value-track > .why-slide p {
