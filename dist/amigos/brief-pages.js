@@ -2,7 +2,20 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   document.querySelectorAll('.brief-gallery').forEach(gallery => {
     const track = gallery.querySelector('.brief-photo-track');
-    gallery.querySelector('.brief-gallery-controls').hidden = false;
+    const controls = gallery.querySelector('.brief-gallery-controls');
+    const sync = () => {
+      const scrollable = track.scrollWidth > track.clientWidth + 1;
+      controls.hidden = !scrollable;
+      track.tabIndex = scrollable ? 0 : -1;
+    };
+    sync();
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(sync);
+      observer.observe(track);
+      for (const card of track.children) observer.observe(card);
+    } else {
+      window.addEventListener('resize', sync);
+    }
     gallery.querySelectorAll('button').forEach(button => button.addEventListener('click', () => track.scrollBy({left: track.clientWidth * .8 * (button.hasAttribute('data-gallery-prev') ? -1 : 1), behavior: reduce.matches ? 'auto' : 'smooth'})));
   });
 })();
@@ -28,6 +41,7 @@ function initCampStrip(track, videos) {
   const step = () => videos.length > 1 ? videos[1].offsetLeft - videos[0].offsetLeft : track.clientWidth;
   const end = () => track.scrollWidth - track.clientWidth;
   function count() {
+    controls.style.display = end() <= 1 ? 'none' : '';
     prev.disabled = track.scrollLeft < 2;
     next.disabled = track.scrollLeft >= end() - 2;
     const index = next.disabled ? videos.length : Math.round(track.scrollLeft / step()) + 1;
