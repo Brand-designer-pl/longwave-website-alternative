@@ -262,3 +262,8 @@ body.home-refresh .hero .pill:focus-visible{color:#fffbea}
 #blog .home-blog-grid h3{margin:0;line-height:1.22;text-wrap:balance}
 #blog .blog-read{display:inline-flex;align-items:center;gap:14px;min-height:44px;padding:0 18px;border:1px solid currentColor;border-radius:99px;font-size:14px;font-weight:700;margin-top:auto;transition:background-color .2s,color .2s}
 #blog .home-blog-grid a:is(:hover,:focus-visible) .blog-read{background:#000;color:#fff;border-color:#000}
+
+@media(max-width:700px){
+  #blog .home-blog-grid>a{align-items:center;text-align:center}
+  #blog>.pill{display:flex;width:fit-content;margin-inline:auto}
+}
