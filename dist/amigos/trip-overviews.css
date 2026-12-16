@@ -163,3 +163,23 @@
     text-shadow: 0 1px 3px #fbf8e9, 0 0 7px #fbf8e9;
   }
 }
+
+body.content-page main > .overview-hero.camp-hero h1 {
+  font-family: "Druk Wide", Manrope, Arial, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 3.8vw, 3.8rem);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  max-width: 100%;
+}
+.camp-hero .content-hero-copy > p + p {
+  margin-top: 12px;
+  max-width: 68ch;
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  line-height: 1.5;
+}
+@media (max-width: 700px) {
+  .camp-hero .content-hero-inner { padding-block: 124px 32px; }
+  .camp-hero .content-hero-actions { margin-top: 22px; gap: 12px; }
+  .content-page .camp-hero .content-hero-actions .pill { padding-inline: 14px; }
+}
