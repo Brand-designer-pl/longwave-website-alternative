@@ -196,6 +196,24 @@ def section_grid(route, sections):
   )
  return '<section class="wrap brief-topic-section"><h2>Jak dbamy o bezpieczeństwo?</h2><div class="brief-topic-grid">'+''.join(cards)+'</div></section>'
 
+JOIN_WEEKS_ART = '''<svg class="join-weeks-art" aria-hidden="true" width="172" height="84" viewBox="0 0 172 84" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:0 auto 20px">
+  <g transform="rotate(-10 48 42)">
+    <rect x="21" y="16" width="54" height="53" rx="8" fill="#ffefb8"/>
+    <path d="M21 32h54M34 11v11m28-11v11"/>
+    <circle cx="48" cy="50" r="7" fill="#fffdf0"/>
+    <path d="M48 37v2m0 22v2M35 50h2m22 0h2M39 41l1.5 1.5m15 15L57 59m0-18-1.5 1.5m-15 15L39 59"/>
+  </g>
+  <g transform="rotate(10 124 42)">
+    <rect x="97" y="16" width="54" height="53" rx="8" fill="#ffefb8"/>
+    <path d="M97 32h54m-41-21v11m28-11v11"/>
+    <path d="M106 56c10 0 10-16 23-16 6 0 10 4 11 8-7-4-13 5-4 8h6" fill="#fffdf0"/>
+    <path d="M110 61q4-3 9 0t9 0 9 0"/>
+  </g>
+  <circle cx="86" cy="43" r="14" fill="#111"/>
+  <path d="M80 43h12m-6-6v12" stroke="white" stroke-width="3"/>
+  <path d="M4 23h8m-4-4v8m149 28h10m-5-5v10M79 12l-3-5m10 3V3m7 9 3-5" stroke-width="2"/>
+</svg>'''
+
 def contact(route):
  intro='<h2>Masz pytanie?</h2>'
  if route=='wyjazdy/lazy':
@@ -369,7 +387,7 @@ def build():
   if r=='faq':body+=mod.first_longwave(r)
   if p.get('joinWeeks'):
    if r=='wyjazdy/lazy':
-    body+='<section class="wrap brief-join" id="polacz-turnusy"><p class="kicker">JEDEN TYDZIEŃ TO ZA MAŁO?</p><h2>WIĘCEJ NIŻ JEDEN TYDZIEŃ Z LONGWAVE!</h2><p>Połącz turnusy obozów LONGWAVE, spędź więcej czasu na wodzie, rozwijaj swoje umiejętności i przeżyj jeszcze więcej wakacyjnych przygód.</p><p>Możesz również odkrywać inne lokalizacje naszych obozów nad morzem. Szczegóły organizacyjne ustalimy wspólnie przed rezerwacją.</p>'+button(r,'Sprawdź terminy w aplikacji LONGWAVE','https://app.longwaveboards.com/#oferty')+'</section>'
+    body+='<section class="wrap brief-join" id="polacz-turnusy">'+JOIN_WEEKS_ART+'<p class="kicker">JEDEN TYDZIEŃ TO ZA MAŁO?</p><h2>WIĘCEJ NIŻ JEDEN TYDZIEŃ Z LONGWAVE!</h2><p>Połącz turnusy obozów LONGWAVE, spędź więcej czasu na wodzie, rozwijaj swoje umiejętności i przeżyj jeszcze więcej wakacyjnych przygód.</p><p>Możesz również odkrywać inne lokalizacje naszych obozów nad morzem. Szczegóły organizacyjne ustalimy wspólnie przed rezerwacją.</p>'+button(r,'Sprawdź terminy w aplikacji LONGWAVE','https://app.longwaveboards.com/#oferty')+'</section>'
    else:body+='<section class="wrap brief-join"><h2>Połącz turnusy i jedź na więcej niż jeden tydzień</h2>'+button(r,'Przejdź do aplikacji','https://app.longwaveboards.com/#oferty')+'</section>'
   related=[('Łazy','wyjazdy/lazy/','lazy-grupa'),('Jastarnia','wyjazdy/jastarnia/','jastarnia-ekipa'),('Dąbki','wyjazdy/dabki/','dabki-windsurf'),('Grecja','wyjazdy/rodos/','rodos-windsurf')] if loc else [('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/','festiwal-ekipa'),('Rodos dla każdego','wyjazdy/rodos-dla-kazdego/','rodos-windsurf'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/','sailing-maj-zatoka')]
   if r.startswith('o-longwave') or r=='faq':
