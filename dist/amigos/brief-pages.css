@@ -441,3 +441,9 @@ body.brief-page main > .brief-hero .camp-headline h1 {
   .activity-grid:has(.activity-detail) > li { grid-column:span 2; }
   .activity-grid:has(.activity-detail) > li:has(.activity-detail) { grid-column:span 3; }
 }
+
+.brief-booking-main:has(.jastarnia-terms-title) { container-type: inline-size; }
+.brief-booking .jastarnia-terms-title {
+  font-size: min(clamp(26px, 3vw, 46px), 6.05cqi);
+  text-wrap: balance;
+}
