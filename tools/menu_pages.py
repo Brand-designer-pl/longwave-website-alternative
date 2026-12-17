@@ -261,6 +261,8 @@ def contact(route):
  intro='<h2>Masz pytanie?</h2>'
  if route=='wyjazdy/lazy':
   intro='<h2>MASZ PYTANIE?</h2><p>Pierwsze kolonie nad morzem? Zastanawiasz się, czy Łazy będą odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie opowiemy Ci o naszym programie, ośrodku i wakacyjnych przygodach z LONGWAVE.</p><p><strong>Zuzia i Tomek – LONGWAVE</strong></p>'
+ elif route=='wyjazdy/jastarnia':
+  intro='<h2>MASZ PYTANIE?</h2><p>Pierwszy obóz windsurfingowy? Nie wiesz, którą bazę wybrać lub czy Jastarnia będzie odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie odpowiemy na wszystkie pytania i pomożemy Ci wybrać odpowiednią przygodę.</p><p><strong>Zuzia i Tomek – LONGWAVE</strong></p>'
  return '<section class="brief-contact" id="kontakt-strony"><div class="wrap">'+intro+'<div class="brief-actions">'+button(route,'+48 882 334 889','tel:+48882334889')+button(route,'info@longwaveboards.com','mailto:info@longwaveboards.com')+'</div></div></section>'
 def values_markup(route,values):
  cards=''.join(values).replace('src="../assets/','src="'+prefix(route)+'../assets/').replace('srcset="../assets/','srcset="'+prefix(route)+'../assets/').replace(', ../assets/',', '+prefix(route)+'../assets/')
