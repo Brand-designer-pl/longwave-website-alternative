@@ -385,3 +385,9 @@ body.brief-page main > .brief-hero .camp-headline h1 {
 @media (max-width: 388px) {
   .brief-hero[data-hero-youtube="uUz8WTneoNU"] .camp-headline > span { font-size: 10vw; }
 }
+
+#feels-like-home { max-width: 720px; text-align: left; }
+#feels-like-home > p { max-width: none; margin: 0; }
+#feels-like-home > p + p { margin-top: 1em; }
+#feels-like-home > p:first-child { margin-bottom: clamp(20px, 2vw, 30px); }
+#feels-like-home strong { font: inherit; font-weight: 800; }

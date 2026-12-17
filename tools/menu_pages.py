@@ -345,7 +345,7 @@ def build():
     body+='<details><summary>Więcej o naszym podejściu</summary>'+copy(p['intro'][1:])+'</details>'
    body+='</section>'
   else:
-   body+='<section class="wrap brief-intro"'+(' id="opis"' if p.get('faq') else '')+'>'+copy(p['intro'])+'</section>'
+   body+='<section class="wrap brief-intro"'+(' id="opis"' if p.get('faq') else ' id="feels-like-home"' if r=='wyjazdy/jastarnia' else '')+'>'+copy(p['intro'])+'</section>'
   if p['features']:body+=feature_cards(p['features'],r)
   if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
   values_after=p.get('valuesAfter')
