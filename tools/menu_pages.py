@@ -144,6 +144,20 @@ LAZY_ACTIVITY_ICONS = {
  'gokarty': 'M13 29a5 5 0 1 1-10 0 5 5 0 1 1 10 0Zm24 0a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM13 30h14M5 23v-5h9l5 6h6l-4-9m-3 2 7-4M7 18V8h4l3 10M26 21l8 1M9 29H7m26 0h-2',
 }
 
+JASTARNIA_ACTIVITY_ICONS = {
+ 'Windsurfing': 'M4 29q4 4 15 3l15-3M16 31 22 4Q31 13 32 25L17 23M21 10l-12 15 7-2M20 14l9 4M4 36q4-2 8 0t8 0 8 0 8 0',
+ 'Kitesurfing': 'M4 17Q5 3 19 4t17 13Q21 6 4 17ZM4 17l15 11 17-11M15 29l8-3M19 28l-1 4M4 34q4-3 8 0t8 0 8 0 8 0M11 12l2-7m14 7-2-7',
+ 'SUP i MEGA SUP': 'M15 3C8 3 7 19 9 33Q15 37 21 33C23 19 22 3 15 3ZM10 12h10M10 28h10M13 20h4M27 5l7 1M30.5 6 28 24l-3 4-1 7 7 1 1-7-2-5',
+ 'Skimboard': LAZY_ACTIVITY_ICONS['skimboardu'],
+ 'Kąpiele w morzu': 'M3 27q4-4 8 0t8 0 8 0 10 0M3 34q4-4 8 0t8 0 8 0 10 0M4 24l13-8-7-5 4-5 10 8q2 2 0 5l-4 6M36 17a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
+ 'Gry zespołowe': 'M36 20a16 16 0 1 1-32 0 16 16 0 1 1 32 0ZM20 12l8 6-3 9H15l-3-9ZM20 12V6m8 12 7-2M25 27l4 6M15 27l-4 6m1-15-7-2M13 6l7 1 7-1M5 22l1-6 4-8M35 22l-1-6-4-8',
+ 'Joga i poranny rozruch': LAZY_ACTIVITY_ICONS['porannego rozruchu i jogi'],
+ 'Trickboard i warsztaty LONGWAVE BOARDS': LAZY_ACTIVITY_ICONS['trickboardu'],
+ 'Warsztaty DIY i pierwszej pomocy': 'M5 16h26q3 0 3 3v15H3V19q0-3 2-3ZM12 16v-5h10v5M16 20h4v3h3v4h-3v3h-4v-3h-3v-4h3ZM24 16 32 4q2-2 4 0t0 4l-7 8M29 9l4 3',
+ 'Gry i aktywności integracyjne': 'M24 9a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM12 20q0-5 8-5t8 5M11 24a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM2 35q0-5 6-5t7 5M37 24a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM25 35q0-5 7-5t6 5M5 15l5-6m20 0 5 6M17 31h6',
+ 'Ogniska i wieczory filmowe': 'M6 29l28 7M34 29 6 36M20 26C9 26 6 17 13 10q0 5 3 5Q15 8 21 3q0 5 5 9l2-4c7 11 1 18-8 18ZM20 26q-7-2 0-10 7 8 0 10Z',
+}
+
 def copy(blocks, activity_icons=None):
  out='';inlist=False
  for b in blocks:
@@ -153,8 +167,11 @@ def copy(blocks, activity_icons=None):
   if b.get('linkAcademy'):
    academy='Akademia Windsurfingu Pana Nikodema'
    text=text.replace(academy, f'<a href="https://awpn.pl/"><strong><u>{academy}</u></strong></a>')
-  if tag=='li' and activity_icons and b['text'] in activity_icons:
-   path=activity_icons[b['text']]
+  if tag=='li' and activity_icons and b['text'].partition(' – ')[0] in activity_icons:
+   label, separator, detail = b['text'].partition(' – ')
+   path=activity_icons[label]
+   if separator:
+    text=f'<strong>{E(label)}</strong><span class="activity-detail"> – {E(detail)}</span>'
    text=f'<svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{path}"/></svg><span>{text}</span>'
   if tag=='li' and b.get('packingIcon'):
    text=f'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="{E(b["packingIcon"])}"/></svg><span>{text}</span>'
@@ -166,7 +183,7 @@ def gallery(route,keys,label='#longwavefamilyvibes',ident='galeria'):
  return f'<section class="brief-gallery" id="{ident}"><div class="wrap brief-gallery-head"><div><h2>{E(label)}</h2></div><div class="brief-gallery-controls" hidden><button type="button" data-gallery-prev aria-label="Poprzednie zdjęcia" aria-controls="{ident}-track">{ARROW}</button><button type="button" data-gallery-next aria-label="Następne zdjęcia" aria-controls="{ident}-track">{ARROW}</button></div></div><div class="brief-photo-track" id="{ident}-track" tabindex="0" role="region" aria-label="{E(label)}">'+''.join('<figure>'+image(route,k)+'</figure>' for k in keys)+'</div></section>'
 def section(route,s,i):
  ident=s.get('id','sekcja-'+str(i));kind=s['kind']
- icons=LAZY_ACTIVITY_ICONS if route=='wyjazdy/lazy' and ident=='atrakcje' else None
+ icons={'wyjazdy/lazy':LAZY_ACTIVITY_ICONS, 'wyjazdy/jastarnia':JASTARNIA_ACTIVITY_ICONS}.get(route) if ident=='atrakcje' else None
  content=copy(s['blocks'],icons)
  heading=f'<h2>{E(s["title"])}</h2>'
  if not s["blocks"] and not s.get("image"):return f'<section class="brief-statement wrap" id="{ident}">{heading}</section>'

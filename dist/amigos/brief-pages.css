@@ -434,3 +434,10 @@ body.brief-page main > .brief-hero .camp-headline h1 {
 @media (min-width:1150px) {
   .brief-section-grid:has(.activity-grid) .brief-section-photo img { max-height:none; height:100%; object-fit:cover; }
 }
+
+.activity-grid .activity-detail { font-weight:400; }
+@container (min-width: 486px) {
+  .brief-copy .activity-grid:has(.activity-detail) { grid-template-columns:repeat(6,minmax(0,1fr)); }
+  .activity-grid:has(.activity-detail) > li { grid-column:span 2; }
+  .activity-grid:has(.activity-detail) > li:has(.activity-detail) { grid-column:span 3; }
+}
