@@ -459,7 +459,24 @@ if (locationHero) {
     return enabled && visible && !document.hidden && !((fullscreenMenu || compactMenu.matches) && menu.open);
   }
 
+  // Keep the Jastarnia poster visible during YouTube's transient transport overlay.
+  const waitForOverlay = locationHero.dataset.heroYoutube === 'uUz8WTneoNU';
+  let revealTimer;
+  function showLocationFilm() {
+    if (!waitForOverlay) {
+      screen.classList.add('is-playing');
+      return;
+    }
+    clearTimeout(revealTimer);
+    revealTimer = setTimeout(() => {
+      if (shouldPlay() && ready && player.getPlayerState() === YT.PlayerState.PLAYING) {
+        screen.classList.add('is-playing');
+      }
+    }, 4000);
+  }
+
   function showPoster() {
+    clearTimeout(revealTimer);
     screen.classList.remove('is-playing');
   }
 
@@ -503,13 +520,14 @@ if (locationHero) {
           updateLocationFilm();
         },
         onStateChange: event => {
+          if (waitForOverlay && event.data !== YT.PlayerState.PLAYING) showPoster();
           if (event.data === YT.PlayerState.PLAYING) {
             if (!shouldPlay() || usesNativeFilm()) {
               player.pauseVideo();
               return;
             }
             clearTimeout(startupTimer);
-            screen.classList.add('is-playing');
+            showLocationFilm();
             syncFilmControl(control, enabled, failed);
           } else if (event.data === YT.PlayerState.PAUSED && !usesNativeFilm()) {
             if (shouldPlay()) enabled = false;
