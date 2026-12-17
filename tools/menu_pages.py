@@ -92,6 +92,8 @@ def prefix(route):return '../'*len(route.split('/')) if route else ''
 def href(route,target):return target if target.startswith(('https:','mailto:','tel:')) else prefix(route)+target
 
 def menu_photo_attrs(kind,key,label=None):
+ if kind=='links' and key in COVERS:
+  return f' data-menu-photo="{E(COVERS[key]["src"])}" data-menu-position="{cover_position(key)}"'
  photo=MENU_PHOTOS.get('linkLabels',{}).get(label) or MENU_PHOTOS[kind][key]
  return f' data-menu-photo="{E(photo["file"])}" data-menu-position="{E(photo["position"])}"'
 def nav(route):
@@ -117,6 +119,44 @@ LIB.update({
 })
 for key in ('dabki','rodos','eventy'):
  LIB['hero-'+key]={'src':f'places/hero-{key}-desktop.webp','mobile':f'places/hero-{key}-mobile.webp','width':1920,'height':1200,'alt':{'dabki':'Windsurfing w bazie WIND4YOU nad jeziorem Bukowo','rodos':'Windsurfing na Prasonisi, Rodos','eventy':'Wspólne chwile podczas festiwalu LONGWAVE'}[key]}
+# Reuse the opening frame, including on pages rebuilt from the live offer feed.
+PAGES=json.loads((ROOT/'sources/menu-pages.json').read_text())['pages']
+COVERS={p['route']+'/':LIB[p['hero']] for p in PAGES
+        if p['route'] in ('wyjazdy/lazy','wyjazdy/jastarnia','wyjazdy/dabki','wyjazdy/rodos','wyjazdy/rodos-dla-kazdego')}
+OFFER_PAGES=json.loads((ROOT/'sources/home-offer-pages.json').read_text())
+
+def cover_position(target):
+ return {'wyjazdy/rodos/':'50% 85%', 'wyjazdy/rodos-dla-kazdego/':'50% 85%',
+         'wyjazdy/dabki/':'50% 72%'}.get(target,'50% 50%')
+
+def destination_covers(text,route):
+ from urllib.parse import urljoin, urlsplit, parse_qs
+ base=prefix(route)+'../assets/'
+ def card(match):
+  block=match[0]
+  if '<img ' not in block:return block
+  link=re.search(r'\bhref="([^"]+)"',block)
+  if not link:return block
+  url=urlsplit(html.unescape(link[1]))
+  if url.hostname=='app.longwaveboards.com':
+   target=OFFER_PAGES.get(parse_qs(url.query).get('offer',[''])[0])
+  elif not url.netloc and not url.scheme and url.path:
+   target=urljoin('/'+route+'/',url.path).lstrip('/')
+  else:return block
+  photo=COVERS.get(target)
+  if not photo:return block
+  def replace_image(m):
+   tag=re.sub(r' (?:src|srcset|sizes|height|width)="[^"]*"','',m[0])
+   tag=re.sub(r' style="object-position:[^"]*"','',tag)
+   return (f'<img src="{base+photo["src"]}" width="{photo["width"]}" height="{photo["height"]}"'
+           f' srcset="{base+photo["mobile"]} 780w, {base+photo["src"]} {photo["width"]}w"'
+           f' sizes="(max-width:700px) 100vw, 40vw" style="object-position:{cover_position(target)}"'+tag[4:])
+  return re.sub(r'<img\b[^>]*>',replace_image,block,count=1)
+ # On the trip overview the button sits below the photo inside the article.
+ if route=='wyjazdy':
+  text=re.sub(r'<article\b[^>]*>.*?</article>',card,text,flags=re.S)
+ return re.sub(r'<a\b[^>]*>.*?</a>',card,text,flags=re.S)
+
 def image(route,key,hero=False):
  data=LIB.get(key,{'src':key,'width':1440,'height':960,'alt':''})
  url=prefix(route)+'../assets/'
@@ -339,7 +379,7 @@ def booking_markup(route,p,terms,phone):
 def faq_markup(groups):
  return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join('<details><summary>'+E(q['title'])+'</summary><div class="brief-details-body">'+copy(q['blocks'])+'</div></details>' for q in g['questions'])+'</section>' for g in groups)
 def build():
- data=json.loads((ROOT/'sources/menu-pages.json').read_text());pages=data['pages']
+ pages=PAGES
  source=ROOT/'sources/homepage.html';source.write_text(patch_menu(source.read_text(),''))
  spec=importlib.util.spec_from_file_location('content_builder',ROOT/'tools/build-content-pages.py');mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
  catalog=json.loads((SITE/'location-offers.json').read_text())['items']
@@ -474,7 +514,7 @@ def build():
  file.write_text(overview)
  for f in SITE.rglob('index.html'):
   r=str(f.parent.relative_to(SITE));r='' if r=='.' else r
-  text=patch_menu(f.read_text(),r)
+  text=destination_covers(patch_menu(f.read_text(),r),r)
   text=re.sub(r'editorial.js\?v=[^"\s]+','editorial.js?v='+EDITORIAL_VERSION,text)
   # Previous homepage content links must follow the new audience split too.
   if not r:text=text.replace('href="wyjazdy/rodzinne/"','href="wyjazdy/festiwal-longwave/"')
