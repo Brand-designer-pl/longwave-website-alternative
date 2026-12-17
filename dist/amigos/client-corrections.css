@@ -691,3 +691,13 @@ body main .brief-topic-card[data-disclosure] .brief-topic-body {
     aspect-ratio: auto 1348 / 1820;
   }
 }
+
+.faq-layout .faq-intro .camp-faq-title {
+  font: 700 clamp(42px, 6vw, 76px)/1.1 "Druk Wide", Manrope, sans-serif;
+  letter-spacing: -.035em;
+}
+.camp-faq-title + p {
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.45;
+  text-wrap: balance;
+}

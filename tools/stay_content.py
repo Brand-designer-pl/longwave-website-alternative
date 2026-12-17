@@ -123,7 +123,7 @@ def render_base(route, base, data, photo, pill, rel, booking):
         '<section class="wrap section stay-topics"><h2>Warto wiedzieć przed przyjazdem</h2>'
         f'<div class="stay-topic-list">{topics}</div></section>'
         '<section class="wrap section faq-layout stay-faq" id="pytania">'
-        '<div class="faq-intro"><h2>Najczęściej zadawane pytania</h2>'
+        '<div class="faq-intro"><h2 class="camp-faq-title">FAQ</h2><p>Najczęściej zadawane pytania</p>'
         f'{pill(route, "Napisz do nas", "mailto:info@longwaveboards.com")}</div>'
         f'<div class="faq-questions">{faq}</div></section>'
         '<section class="wrap section stay-booking"><div><h2>Zaplanuj pobyt</h2>'

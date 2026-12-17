@@ -20,6 +20,8 @@ def columns(intro, questions, tag='div', attrs=''):
 
 
 def camp_heading(heading):
+    if heading == '<h2>FAQ — WARTO WIEDZIEĆ</h2>':
+        return '<h2 class="camp-faq-title">FAQ</h2><p>Warto wiedzieć</p>'
     match = re.fullmatch(r'<h2>FAQ [–—-] WSZYSTKO, CO CHCESZ WIEDZIEĆ O LONGWAVE CAMP (.+)</h2>', heading)
     if not match:
         return heading
