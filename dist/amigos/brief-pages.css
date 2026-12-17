@@ -389,6 +389,7 @@ body.brief-page main > .brief-hero .camp-headline h1 {
 #feels-like-home { max-width: 720px; text-align: left; }
 #feels-like-home > p { max-width: none; margin: 0; }
 #feels-like-home > p + p { margin-top: 1em; }
+#camp-lazy > p:first-child,
 #feels-like-home > p:first-child {
   margin-bottom: clamp(20px, 2vw, 30px);
   font-family: "Druk Wide", Manrope, sans-serif !important;
