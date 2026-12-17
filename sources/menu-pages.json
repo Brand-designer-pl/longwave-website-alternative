@@ -1531,7 +1531,7 @@
             },
             {
               "type": "h3",
-              "text": "Dla kogo?"
+              "text": "DLA KOGO JEST LONGWAVE PROGRESS CAMP NA RODOS?"
             },
             {
               "type": "p",
@@ -1627,12 +1627,20 @@
           "title": "KADRA I BEZPIECZEŃSTWO",
           "blocks": [
             {
-              "type": "p",
-              "text": "Za LONGWAVE odpowiadają ludzie, którzy na co dzień pracują ze sportem, dziećmi i młodzieżą."
+              "type": "strong",
+              "text": "Sport, doświadczenie i ludzie, którym zależy!"
             },
             {
               "type": "p",
-              "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
+              "text": "Nasze wyjazdy na Rodos tworzymy wspólnie z ekipą polskiej szkoły sportów wodnych Wind4Fun."
+            },
+            {
+              "type": "p",
+              "text": "Stawiamy na kameralne grupy szkoleniowe, indywidualne podejście, odpowiednie dopasowanie poziomu treningów i asekurację podczas zajęć na wodzie."
+            },
+            {
+              "type": "p",
+              "text": "Chcemy, aby każdy uczestnik mógł rozwijać swoje umiejętności, czerpać radość ze sportu i przeżywać wyjątkowe chwile z ekipą LONGWAVE."
             }
           ],
           "image": "signed-0a9257b3d3a9",
@@ -1865,6 +1873,10 @@
             {
               "type": "p",
               "text": "Super jest dzielić się z Wami miejscem, które tak bardzo kochamy, i razem tworzyć kolejne historie LONGWAVE!"
+            },
+            {
+              "type": "strong",
+              "text": "Zuzia i Tomek – LONGWAVE"
             }
           ],
           "image": "signed-1dabda67118c",
@@ -1924,7 +1936,7 @@
             },
             {
               "type": "li",
-              "text": "Szkolenia windsurfingowe z polskimi instruktorami zgodnie z programem turnusu"
+              "text": "Szkolenia windsurfingowe / wingfoil z polskimi instruktorami zgodnie z programem turnusu"
             },
             {
               "type": "li",
@@ -1964,11 +1976,11 @@
           "blocks": [
             {
               "type": "li",
-              "text": "Wypożyczenia sprzętu do pływania"
+              "text": "Wypożyczenia sprzętu sportowego - 370 EUR za turnus."
             },
             {
               "type": "li",
-              "text": "Dopłaty za sprzęt w technologii Hi Tech, jeśli uczestnik wybierze taką opcję"
+              "text": "Wypożyczenia sprzętu sportowego w wersji Hi-Tech - 390 EUR za turnus."
             },
             {
               "type": "li",
@@ -1980,7 +1992,8 @@
             },
             {
               "type": "p",
-              "text": "Ważne: wypożyczenie sprzętu i wyżywienie są dodatkowymi kosztami, które należy uwzględnić w budżecie wyjazdu."
+              "text": "Ważne: wypożyczenie sprzętu i wyżywienie są dodatkowymi kosztami, które należy uwzględnić w budżecie wyjazdu.",
+              "linkOffers": true
             }
           ],
           "image": null,
@@ -2020,7 +2033,24 @@
       "packing": false,
       "promo": true,
       "destinationFaq": true,
-      "map": "Prasonisi, Rodos, Grecja"
+      "map": "Prasonisi, Rodos, Grecja",
+      "heroHeading": "Wyjazdy windsurfingowe i wingfoil na Rodos",
+      "heroLead": "Więcej czasu na wodzie. Więcej progresu. Ten sam klimat LONGWAVE.",
+      "bookingHeading": "TERMINY WYJAZDÓW WINDSURFINGOWYCH NA RODOS 2027",
+      "bookingLead": "Twoja kolej na progres!",
+      "bookingText": "Wybierz termin LONGWAVE PROGRESS CAMP w Grecji i zarezerwuj swoją sportową przygodę w aplikacji LONGWAVE.",
+      "contactCopy": [
+        "MASZ PYTANIE?",
+        "Pierwszy windsurfingowy wyjazd do Grecji? Chcesz zrobić progres, spróbować wingfoila lub zabrać na Rodos całą rodzinę?",
+        "Odezwij się do nas! Chętnie podzielimy się naszym doświadczeniem, opowiemy Ci o Prasonisi i pomożemy przygotować się do kolejnej sportowej przygody.",
+        "Zuzia i Tomek - LONGWAVE"
+      ],
+      "joinCopy": [
+        "JEDEN TYDZIEŃ TO ZA MAŁO?",
+        "Więcej czasu na wodzie, więcej progresu i jeszcze więcej greckiego słońca!",
+        "Chcesz zostać z nami na dłużej? Sprawdź możliwość łączenia turnusów LONGWAVE PROGRESS CAMP i przeżyj kolejną sportową przygodę na Rodos.",
+        "Sprawdź terminy w aplikacji LONGWAVE."
+      ]
     },
     {
       "route": "wyjazdy/rodos-dla-kazdego",

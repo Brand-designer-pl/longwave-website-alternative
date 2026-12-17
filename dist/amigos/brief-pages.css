@@ -451,14 +451,24 @@ body.brief-page .brief-intro > h2:first-child {
   .activity-grid:has(.activity-detail) > li:has(.activity-detail) { grid-column:span 3; }
 }
 
-.brief-booking-main:has(.jastarnia-terms-title) { container-type: inline-size; }
-.brief-booking .jastarnia-terms-title {
+.brief-booking-main:has(:is(.jastarnia-terms-title,.rodos-terms-title)) { container-type: inline-size; }
+.brief-booking :is(.jastarnia-terms-title,.rodos-terms-title) {
   font-size: min(clamp(26px, 3vw, 46px), 6.05cqi);
   text-wrap: balance;
 }
 
-.brief-booking .jastarnia-terms-title.long-heading {
+.brief-booking :is(.jastarnia-terms-title,.rodos-terms-title).long-heading {
   font-family: "Druk Wide", Manrope, sans-serif !important;
   letter-spacing: -.035em !important;
   line-height: 1.15;
+}
+
+.brief-hero:has(.hero-film) .camp-headline > span {
+  font-size: clamp(24px, 5.3vw, 76px);
+  text-wrap: balance;
+}
+#polacz-turnusy h2.long-heading {
+  font-family: "Druk Wide", Manrope, sans-serif !important;
+  font-size: clamp(22px, 3vw, 42px);
+  text-wrap: balance;
 }

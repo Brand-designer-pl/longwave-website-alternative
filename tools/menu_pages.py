@@ -204,6 +204,8 @@ def copy(blocks, activity_icons=None):
   if b['type']=='li' and not inlist:out+='<ul class="packing-list" role="list">' if b.get('packingIcon') else '<ul class="activity-grid" role="list">' if activity_icons else '<ul>';inlist=True
   if b['type']!='li' and inlist:out+='</ul>';inlist=False
   tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
+  if b.get('linkOffers'):
+   text+=' <a href="https://app.longwaveboards.com/#oferty"><strong><u>Sprawdź w aplikacji</u></strong></a>'
   if b.get('linkAcademy'):
    academy='Akademia Windsurfingu Pana Nikodema'
    text=text.replace(academy, f'<a href="https://awpn.pl/"><strong><u>{academy}</u></strong></a>')
@@ -299,7 +301,7 @@ JOIN_WEEKS_ART = '''<svg class="join-weeks-art" aria-hidden="true" width="172" h
   <path d="M4 23h8m-4-4v8m149 28h10m-5-5v10M79 12l-3-5m10 3V3m7 9 3-5" stroke-width="2"/>
 </svg>'''
 
-def contact(route):
+def contact(route, custom=None):
  intro='<h2>Masz pytanie?</h2>'
  if route=='wyjazdy/lazy':
   intro='<h2>MASZ PYTANIE?</h2><p>Pierwsze kolonie nad morzem? Zastanawiasz się, czy Łazy będą odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie opowiemy Ci o naszym programie, ośrodku i wakacyjnych przygodach z LONGWAVE.</p><p><strong>Zuzia i Tomek – LONGWAVE</strong></p>'
@@ -307,6 +309,9 @@ def contact(route):
   intro='<h2>MASZ PYTANIE?</h2><p>Pierwszy obóz windsurfingowy? Nie wiesz, którą bazę wybrać lub czy Jastarnia będzie odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie odpowiemy na wszystkie pytania i pomożemy Ci wybrać odpowiednią przygodę.</p><p><strong>Zuzia i Tomek – LONGWAVE</strong></p>'
  elif route=='wyjazdy/dabki':
   intro='<h2>MASZ PYTANIE?</h2><p>Pierwszy obóz sportowy? Pierwsza przygoda z windsurfingiem lub językiem hiszpańskim?</p><p>Zastanawiasz się, czy LONGWAVE CAMP Dąbki będzie odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie opowiemy Ci o naszym programie i pomożemy wybrać odpowiednią wakacyjną przygodę.</p><p><strong>Zuzia i Tomek - LONGWAVE</strong></p>'
+ if custom:
+  title,first,second,signature=custom
+  intro=f'<h2>{E(title)}</h2><p>{E(first)}</p><p>{E(second)}</p><p><strong>{E(signature)}</strong></p>'
  return '<section class="brief-contact" id="kontakt-strony"><div class="wrap">'+intro+'<div class="brief-actions">'+button(route,'+48 882 334 889','tel:+48882334889')+button(route,'info@longwaveboards.com','mailto:info@longwaveboards.com')+'</div></div></section>'
 def values_markup(route,values):
  cards=''.join(values).replace('src="../assets/','src="'+prefix(route)+'../assets/').replace('srcset="../assets/','srcset="'+prefix(route)+'../assets/').replace(', ../assets/',', '+prefix(route)+'../assets/')
@@ -316,7 +321,7 @@ def reels_markup(route,items,key,sections):
  title={'lazy':'LONGWAVE CAMP ŁAZY VIBES','jastarnia':'LONGWAVE CAMP JASTARNIA VIBES','dabki':'LONGWAVE CAMP DĄBKI VIBES','rodos':'LONGWAVE CAMP GRECJA VIBES','festiwal':'Festiwal Longwave Vibes'}[key]
  base=prefix(route)+'../assets/'
  def reel_source(x):
-  return 'data-camp-loop src="'+base+x['src']+'" ' if key in ('lazy','jastarnia','dabki') else ''
+  return 'data-camp-loop src="'+base+x['src']+'" ' if key in ('lazy','jastarnia','dabki','rodos') else ''
  clips=''.join('<video '+reel_source(x)+'muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(sections.get(x.get('section'),title)+' · nagranie '+str(i))+'"></video>' for i,x in enumerate(items,1))
  track='<div class="brief-reel-track" tabindex="0" role="region" aria-labelledby="vibes-heading">'+clips+'</div>' if len(items)>1 else '<div class="brief-reel-track">'+clips+'</div>'
  return '<section class="brief-reels wrap" id="vibes"><h2 id="vibes-heading">'+E(title)+'</h2>'+track+'</section>'
@@ -384,6 +389,8 @@ def booking_markup(route,p,terms,phone):
   intro='<h2 class="jastarnia-terms-title">TERMINY OBOZÓW WINDSURFINGOWYCH – JASTARNIA 2027</h2><p><strong>Twój kolejny wyjazd zaczyna się tutaj!</strong><br>Wybierz bazę LONGWAVE HOME SPOT lub HOME SPOT 2.0, znajdź odpowiedni termin i zarezerwuj swoją wakacyjną przygodę w aplikacji LONGWAVE.</p>'
  elif route=='wyjazdy/dabki':
   intro='<h2 class="jastarnia-terms-title">TERMINY OBOZÓW SPORTOWO-JĘZYKOWYCH W DĄBKACH 2027</h2><p><strong>¡Vamos! Czas na kolejną przygodę!</strong><br>Wybierz termin obozu sportowego z nauką języka hiszpańskiego i zarezerwuj swoje wakacje w aplikacji LONGWAVE.</p>'
+ elif p.get('bookingHeading'):
+  intro='<h2 class="rodos-terms-title">'+E(p['bookingHeading'])+'</h2><p><strong>'+E(p['bookingLead'])+'</strong><br>'+E(p['bookingText'])+'</p>'
  return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main">'+intro+'<div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app">'+phone.replace('src="../assets/', 'src="'+prefix(route)+'../assets/')+'<p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji',booking_url)+'</aside></section>'
 def faq_markup(groups):
  return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join('<details><summary>'+E(q['title'])+'</summary><div class="brief-details-body">'+copy(q['blocks'])+'</div></details>' for q in g['questions'])+'</section>' for g in groups)
@@ -487,10 +494,15 @@ def build():
     group=json.loads((ROOT/'sources/jastarnia-faq.json').read_text())
    elif r=='wyjazdy/dabki':
     group=json.loads((ROOT/'sources/dabki-faq.json').read_text())
+   elif r=='wyjazdy/rodos':
+    group=json.loads((ROOT/'sources/rodos-faq.json').read_text())
    body+='<section class="brief-camp-faq" id="faq">'+faq_markup([group])+'<div class="wrap">'+button(r,'Dowiedz się więcej','faq/')+'</div></section>'
-  body+=contact(r)
+  body+=contact(r,p.get('contactCopy'))
   if r=='faq':body+=mod.first_longwave(r)
-  if p.get('joinWeeks'):
+  if p.get('joinWeeks') and p.get('joinCopy'):
+   caption,title,description,label=p['joinCopy']
+   body+='<section class="wrap brief-join" id="polacz-turnusy">'+JOIN_WEEKS_ART+f'<p class="kicker">{E(caption)}</p><h2>{E(title)}</h2><p>{E(description)}</p>'+button(r,label,'https://app.longwaveboards.com/#oferty')+'</section>'
+  elif p.get('joinWeeks'):
    body+='<section class="wrap brief-join" id="polacz-turnusy">'+JOIN_WEEKS_ART+'<p class="kicker">JEDEN TYDZIEŃ TO ZA MAŁO?</p><h2>WIĘCEJ NIŻ JEDEN TYDZIEŃ Z LONGWAVE!</h2><p>Połącz turnusy obozów LONGWAVE, spędź więcej czasu na wodzie, rozwijaj swoje umiejętności i przeżyj jeszcze więcej wakacyjnych przygód.</p><p>Możesz również odkrywać inne lokalizacje naszych obozów nad morzem. Szczegóły organizacyjne ustalimy wspólnie przed rezerwacją.</p>'+button(r,'Sprawdź terminy w aplikacji LONGWAVE','https://app.longwaveboards.com/#oferty')+'</section>'
   related=[('Łazy','wyjazdy/lazy/','lazy-grupa'),('Jastarnia','wyjazdy/jastarnia/','jastarnia-ekipa'),('Dąbki','wyjazdy/dabki/','dabki-windsurf'),('Grecja','wyjazdy/rodos/','rodos-windsurf')] if loc else [('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/','festiwal-ekipa'),('Rodos dla każdego','wyjazdy/rodos-dla-kazdego/','rodos-windsurf'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/','sailing-maj-zatoka')]
   if r.startswith('o-longwave') or r=='faq':
