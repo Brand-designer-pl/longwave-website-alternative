@@ -432,6 +432,8 @@ def build():
    group={'title':'FAQ — WARTO WIEDZIEĆ','questions':questions}
    if r=='wyjazdy/lazy':
     group=json.loads((ROOT/'sources/lazy-faq.json').read_text())
+   elif r=='wyjazdy/jastarnia':
+    group=json.loads((ROOT/'sources/jastarnia-faq.json').read_text())
    body+='<section class="brief-camp-faq" id="faq">'+faq_markup([group])+'<div class="wrap">'+button(r,'Dowiedz się więcej','faq/')+'</div></section>'
   body+=contact(r)
   if r=='faq':body+=mod.first_longwave(r)
