@@ -19,6 +19,14 @@ def columns(intro, questions, tag='div', attrs=''):
             f'<div class="faq-questions">{questions}</div></{tag}>')
 
 
+def camp_heading(heading):
+    match = re.fullmatch(r'<h2>FAQ [–—-] WSZYSTKO, CO CHCESZ WIEDZIEĆ O LONGWAVE CAMP (.+)</h2>', heading)
+    if not match:
+        return heading
+    return ('<h2 class="camp-faq-title">FAQ</h2>'
+            f'<p>Wszystko, co chcesz wiedzieć o LONGWAVE CAMP {match[1]}</p>')
+
+
 def apply_faq_layout(text, route):
     if 'class="faq-questions"' in text:
         return text
@@ -45,7 +53,7 @@ def apply_faq_layout(text, route):
     # Destination pages put the existing CTA inside the FAQ, beneath its title.
     text = re.sub(rf'<section (class="brief-camp-faq"[^>]*)><section class="wrap brief-faq-group">'
                   rf'({HEADING})({DETAILS})</section><div class="wrap">({LINK})</div></section>',
-                  lambda m: f'<section {m[1]}>' + columns(m[2] + m[4], m[3],
+                  lambda m: f'<section {m[1]}>' + columns(camp_heading(m[2]) + m[4], m[3],
                                                           attrs='class="wrap faq-layout"') + '</section>',
                   text, flags=re.S)
     text = re.sub(rf'(<h3>Warto wiedzieć przed rezerwacją</h3>)({DETAILS})((?:{LINK})+)',
