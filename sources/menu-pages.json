@@ -11,7 +11,7 @@
       "kicker": "LONGWAVE CAMP 2027 | HOLIDAY GOLDEN RESORT | WIEK 7–15 LAT",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "VI edycja LONGWAVE CAMP ŁAZY!"
         },
         {
@@ -412,11 +412,11 @@
       "kicker": "LONGWAVE CAMP 2027 | PÓŁWYSEP HELSKI | HOME SPOT | WIEK 7-15",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "FEELS LIKE HOME"
         },
         {
-          "type": "strong",
+          "type": "p",
           "text": "LONGWAVE CAMP Jastarnia to obozy windsurfingowe dla dzieci i młodzieży w wieku 7–15 lat, podczas których łączymy sport, aktywne wakacje nad morzem i prawdziwy surferski klimat."
         },
         {
@@ -897,7 +897,7 @@
       "kicker": "LONGWAVE CAMP 2027 | DĄBKI | WIND4YOU | WIEK 7–15 LAT",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "Surfing po hiszpańsku!"
         },
         {
@@ -974,7 +974,7 @@
             },
             {
               "type": "h3",
-              "text": "DLA KOGO?"
+              "text": "DLA KOGO JEST OBÓZ SPORTOWO-JĘZYKOWY W DĄBKACH?"
             },
             {
               "type": "p",
@@ -1438,7 +1438,7 @@
       "kicker": "LONGWAVE CAMP | GRECJA - RODOS | PRASONISI | WIEK 14+",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "PROGRES Z LONGWAVE"
         },
         {
