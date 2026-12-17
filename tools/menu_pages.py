@@ -480,9 +480,7 @@ def build():
   body+=contact(r)
   if r=='faq':body+=mod.first_longwave(r)
   if p.get('joinWeeks'):
-   if r in ('wyjazdy/lazy','wyjazdy/jastarnia'):
-    body+='<section class="wrap brief-join" id="polacz-turnusy">'+JOIN_WEEKS_ART+'<p class="kicker">JEDEN TYDZIEŃ TO ZA MAŁO?</p><h2>WIĘCEJ NIŻ JEDEN TYDZIEŃ Z LONGWAVE!</h2><p>Połącz turnusy obozów LONGWAVE, spędź więcej czasu na wodzie, rozwijaj swoje umiejętności i przeżyj jeszcze więcej wakacyjnych przygód.</p><p>Możesz również odkrywać inne lokalizacje naszych obozów nad morzem. Szczegóły organizacyjne ustalimy wspólnie przed rezerwacją.</p>'+button(r,'Sprawdź terminy w aplikacji LONGWAVE','https://app.longwaveboards.com/#oferty')+'</section>'
-   else:body+='<section class="wrap brief-join"><h2>Połącz turnusy i jedź na więcej niż jeden tydzień</h2>'+button(r,'Przejdź do aplikacji','https://app.longwaveboards.com/#oferty')+'</section>'
+   body+='<section class="wrap brief-join" id="polacz-turnusy">'+JOIN_WEEKS_ART+'<p class="kicker">JEDEN TYDZIEŃ TO ZA MAŁO?</p><h2>WIĘCEJ NIŻ JEDEN TYDZIEŃ Z LONGWAVE!</h2><p>Połącz turnusy obozów LONGWAVE, spędź więcej czasu na wodzie, rozwijaj swoje umiejętności i przeżyj jeszcze więcej wakacyjnych przygód.</p><p>Możesz również odkrywać inne lokalizacje naszych obozów nad morzem. Szczegóły organizacyjne ustalimy wspólnie przed rezerwacją.</p>'+button(r,'Sprawdź terminy w aplikacji LONGWAVE','https://app.longwaveboards.com/#oferty')+'</section>'
   related=[('Łazy','wyjazdy/lazy/','lazy-grupa'),('Jastarnia','wyjazdy/jastarnia/','jastarnia-ekipa'),('Dąbki','wyjazdy/dabki/','dabki-windsurf'),('Grecja','wyjazdy/rodos/','rodos-windsurf')] if loc else [('Festiwal LONGWAVE','wyjazdy/festiwal-longwave/','festiwal-ekipa'),('Rodos dla każdego','wyjazdy/rodos-dla-kazdego/','rodos-windsurf'),('Rejsy Chorwacja','wyjazdy/rejsy-chorwacja/','sailing-maj-zatoka')]
   if r.startswith('o-longwave') or r=='faq':
    related=[('Nasza historia','o-longwave/','historia-pasja'),('Community','o-longwave/club/','community-ekipa'),('Program liderski','o-longwave/program-liderski/','jastarnia-ekipa'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/','lazy-grupa')]
