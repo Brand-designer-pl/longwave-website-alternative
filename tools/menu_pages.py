@@ -294,13 +294,16 @@ def packing_markup(route):
   ('Dwa ręczniki: pod prysznic i na plażę','M2 5h20M5 5v16h10V5M5 17h10M15 14h4V5m-4 6h4'),
   ('Dres i wygodne ubrania do aktywności','M8 3Q12 9 16 3l6 4-3 5-2-1v10H7V11l-2 1-3-5ZM7 18h10')
  ]
- lazy=route=='wyjazdy/lazy'
  blocks=[]
- if lazy:
+ if route=='wyjazdy/lazy':
   blocks=[{'type':'strong','text':'Co spakować dziecku na kolonie nad morzem w Łazach?'},
           {'type':'p','text':'Przygotuj się na wodne szaleństwo, sport i wakacyjne przygody z LONGWAVE'}]
- blocks.extend({'type':'li','text':label,'packingIcon':path if lazy else None} for label,path in items)
- return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'lazy-nie-zapomnij.webp' if lazy else 'packing.webp','portraitPhoto':lazy,'blocks':blocks},0)
+ elif route=='wyjazdy/jastarnia':
+  blocks=[{'type':'strong','text':'Co spakować na obóz windsurfingowy w Jastarni?'},
+          {'type':'p','text':'Przygotuj się na aktywne wakacje na Półwyspie Helskim. Sprawdź najważniejsze rzeczy, które warto zabrać na LONGWAVE CAMP.'}]
+ illustrated=bool(blocks)
+ blocks.extend({'type':'li','text':label,'packingIcon':path if illustrated else None} for label,path in items)
+ return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'lazy-nie-zapomnij.webp' if illustrated else 'packing.webp','portraitPhoto':illustrated,'blocks':blocks},0)
 def booking_markup(route,p,terms,phone):
  from home_offers import link
  groups={}
