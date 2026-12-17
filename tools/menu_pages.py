@@ -241,6 +241,8 @@ def section(route,s,i):
  if kind=='prices' and s.get('priceOptions'):
   content='<div class="brief-price-options">'+''.join('<article><p class="kicker">'+E(x['date'])+'</p><h3>'+E(x['label'])+'</h3><p>Cena regularna: '+E(x['regular'])+' zł / osoba</p><strong>'+E(x['promo'])+' zł</strong><p>Cena promocyjna za osobę</p></article>' for x in s['priceOptions'])+'</div>'
  if kind=='day':content='<div class="brief-day">'+content+'</div>'
+ if ident=='nie-zapomnij' and route=='wyjazdy/dabki':
+  content+=button(route,'Zobacz pełną listę rzeczy do zabrania na obóz.','blog/oboz-sportowy-co-zabrac-nad-morze-lista-rzeczy/')
  photo_class=" brief-section-photo--portrait" if s.get("portraitPhoto") else ""
  pic=f'<figure class="brief-section-photo{photo_class}">{image(route,s["image"])}</figure>' if s.get('image') else ''
  if kind=='note':heading='<span class="brief-tape">OFFLINE IS THE NEW LUXURY</span>'+heading
@@ -343,6 +345,9 @@ def packing_markup(route):
  elif route=='wyjazdy/jastarnia':
   blocks=[{'type':'strong','text':'Co spakować na obóz windsurfingowy w Jastarni?'},
           {'type':'p','text':'Przygotuj się na aktywne wakacje na Półwyspie Helskim. Sprawdź najważniejsze rzeczy, które warto zabrać na LONGWAVE CAMP.'}]
+ elif route=='wyjazdy/dabki':
+  blocks=[{'type':'strong','text':'Co spakować na obóz sportowo-językowy w Dąbkach?'},
+          {'type':'p','text':'Przygotuj się na aktywne wakacje, wodne przygody i odkrywanie języka hiszpańskiego z LONGWAVE.'}]
  illustrated=bool(blocks)
  blocks.extend({'type':'li','text':label,'packingIcon':path if illustrated else None} for label,path in items)
  return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'lazy-nie-zapomnij.webp' if illustrated else 'packing.webp','portraitPhoto':illustrated,'blocks':blocks},0)

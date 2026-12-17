@@ -252,6 +252,15 @@ body.brief-page main > .brief-hero .camp-headline h1 {
 .camp-strip-controls svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
 .camp-strip-controls span{font:.8rem ui-monospace,monospace}
 
+#nie-zapomnij .brief-copy .pill {
+  max-width: 100%;
+  margin-top: 28px;
+  height: auto;
+  min-height: 48px;
+  padding-block: 14px;
+  white-space: normal;
+  line-height: 1.35;
+}
 #nie-zapomnij .brief-copy p strong { font: inherit; font-weight: 800; }
 .brief-copy .packing-list { list-style: none; padding: 0; margin: 24px 0 0; }
 .brief-copy .packing-list li {
