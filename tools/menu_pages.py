@@ -270,7 +270,7 @@ def reels_markup(route,items,key,sections):
  title={'lazy':'LONGWAVE CAMP ŁAZY VIBES','jastarnia':'LONGWAVE CAMP JASTARNIA VIBES','dabki':'LONGWAVE CAMP DĄBKI VIBES','rodos':'LONGWAVE CAMP GRECJA VIBES','festiwal':'Festiwal Longwave Vibes'}[key]
  base=prefix(route)+'../assets/'
  def reel_source(x):
-  return 'data-camp-loop src="'+base+x['src']+'" ' if key=='lazy' else ''
+  return 'data-camp-loop src="'+base+x['src']+'" ' if key in ('lazy','jastarnia') else ''
  clips=''.join('<video '+reel_source(x)+'muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(sections.get(x.get('section'),title)+' · nagranie '+str(i))+'"></video>' for i,x in enumerate(items,1))
  track='<div class="brief-reel-track" tabindex="0" role="region" aria-labelledby="vibes-heading">'+clips+'</div>' if len(items)>1 else '<div class="brief-reel-track">'+clips+'</div>'
  return '<section class="brief-reels wrap" id="vibes"><h2 id="vibes-heading">'+E(title)+'</h2>'+track+'</section>'
