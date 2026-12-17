@@ -456,3 +456,9 @@ body.brief-page .brief-intro > h2:first-child {
   font-size: min(clamp(26px, 3vw, 46px), 6.05cqi);
   text-wrap: balance;
 }
+
+.brief-booking .jastarnia-terms-title.long-heading {
+  font-family: "Druk Wide", Manrope, sans-serif !important;
+  letter-spacing: -.035em !important;
+  line-height: 1.15;
+}
