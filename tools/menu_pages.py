@@ -380,6 +380,8 @@ def booking_markup(route,p,terms,phone):
   intro='<h2>TERMINY OBOZÓW I KOLONII W ŁAZACH 2027</h2><p><strong>Twoja kolej na wodne szaleństwo!</strong><br>Wybierz termin LONGWAVE CAMP Łazy i zarezerwuj wakacyjną przygodę w aplikacji LONGWAVE.</p>'
  elif route=='wyjazdy/jastarnia':
   intro='<h2 class="jastarnia-terms-title">TERMINY OBOZÓW WINDSURFINGOWYCH – JASTARNIA 2027</h2><p><strong>Twój kolejny wyjazd zaczyna się tutaj!</strong><br>Wybierz bazę LONGWAVE HOME SPOT lub HOME SPOT 2.0, znajdź odpowiedni termin i zarezerwuj swoją wakacyjną przygodę w aplikacji LONGWAVE.</p>'
+ elif route=='wyjazdy/dabki':
+  intro='<h2 class="jastarnia-terms-title">TERMINY OBOZÓW SPORTOWO-JĘZYKOWYCH W DĄBKACH 2027</h2><p><strong>¡Vamos! Czas na kolejną przygodę!</strong><br>Wybierz termin obozu sportowego z nauką języka hiszpańskiego i zarezerwuj swoje wakacje w aplikacji LONGWAVE.</p>'
  return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main">'+intro+'<div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app">'+phone.replace('src="../assets/', 'src="'+prefix(route)+'../assets/')+'<p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji',booking_url)+'</aside></section>'
 def faq_markup(groups):
  return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join('<details><summary>'+E(q['title'])+'</summary><div class="brief-details-body">'+copy(q['blocks'])+'</div></details>' for q in g['questions'])+'</section>' for g in groups)
