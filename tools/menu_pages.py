@@ -132,6 +132,9 @@ def copy(blocks):
   if b['type']=='li' and not inlist:out+='<ul class="packing-list" role="list">' if b.get('packingIcon') else '<ul>';inlist=True
   if b['type']!='li' and inlist:out+='</ul>';inlist=False
   tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
+  if b.get('linkAcademy'):
+   academy='Akademia Windsurfingu Pana Nikodema'
+   text=text.replace(academy, f'<a href="https://awpn.pl/"><strong><u>{academy}</u></strong></a>')
   if tag=='li' and b.get('packingIcon'):
    text=f'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="{E(b["packingIcon"])}"/></svg><span>{text}</span>'
   if tag=='strong':out+=f'<p><strong>{text}</strong></p>'

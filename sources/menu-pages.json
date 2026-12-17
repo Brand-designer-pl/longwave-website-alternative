@@ -546,11 +546,16 @@
             },
             {
               "type": "p",
-              "text": "Naszą ekipę tworzą doświadczeni wychowawcy, instruktorzy sportów wodnych, nauczyciele wychowania fizycznego i ratownicy. Szkolenia windsurfingowe i kitesurfingowe prowadzone są we współpracy z profesjonalną szkółką - Akademia Windsurfingu Pana Nikodema"
+              "text": "Naszą ekipę tworzą doświadczeni wychowawcy, instruktorzy sportów wodnych, nauczyciele wychowania fizycznego i ratownicy. Szkolenia windsurfingowe i kitesurfingowe prowadzone są we współpracy z profesjonalną szkółką - Akademia Windsurfingu Pana Nikodema",
+              "linkAcademy": true
             },
             {
               "type": "p",
               "text": "Stawiamy na kameralne grupy, indywidualne podejście i dobrą komunikację z rodzicami."
+            },
+            {
+              "type": "p",
+              "text": "Chcemy, aby dzieci mogły w pełni cieszyć się przygodą, a rodzice wiedzieli, komu powierzają swoje pociechy."
             }
           ],
           "image": "signed-8d90b569c3fc",
