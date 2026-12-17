@@ -305,6 +305,8 @@ def contact(route):
   intro='<h2>MASZ PYTANIE?</h2><p>Pierwsze kolonie nad morzem? Zastanawiasz się, czy Łazy będą odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie opowiemy Ci o naszym programie, ośrodku i wakacyjnych przygodach z LONGWAVE.</p><p><strong>Zuzia i Tomek – LONGWAVE</strong></p>'
  elif route=='wyjazdy/jastarnia':
   intro='<h2>MASZ PYTANIE?</h2><p>Pierwszy obóz windsurfingowy? Nie wiesz, którą bazę wybrać lub czy Jastarnia będzie odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie odpowiemy na wszystkie pytania i pomożemy Ci wybrać odpowiednią przygodę.</p><p><strong>Zuzia i Tomek – LONGWAVE</strong></p>'
+ elif route=='wyjazdy/dabki':
+  intro='<h2>MASZ PYTANIE?</h2><p>Pierwszy obóz sportowy? Pierwsza przygoda z windsurfingiem lub językiem hiszpańskim?</p><p>Zastanawiasz się, czy LONGWAVE CAMP Dąbki będzie odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie opowiemy Ci o naszym programie i pomożemy wybrać odpowiednią wakacyjną przygodę.</p><p><strong>Zuzia i Tomek - LONGWAVE</strong></p>'
  return '<section class="brief-contact" id="kontakt-strony"><div class="wrap">'+intro+'<div class="brief-actions">'+button(route,'+48 882 334 889','tel:+48882334889')+button(route,'info@longwaveboards.com','mailto:info@longwaveboards.com')+'</div></div></section>'
 def values_markup(route,values):
  cards=''.join(values).replace('src="../assets/','src="'+prefix(route)+'../assets/').replace('srcset="../assets/','srcset="'+prefix(route)+'../assets/').replace(', ../assets/',', '+prefix(route)+'../assets/')
@@ -483,6 +485,8 @@ def build():
     group=json.loads((ROOT/'sources/lazy-faq.json').read_text())
    elif r=='wyjazdy/jastarnia':
     group=json.loads((ROOT/'sources/jastarnia-faq.json').read_text())
+   elif r=='wyjazdy/dabki':
+    group=json.loads((ROOT/'sources/dabki-faq.json').read_text())
    body+='<section class="brief-camp-faq" id="faq">'+faq_markup([group])+'<div class="wrap">'+button(r,'Dowiedz się więcej','faq/')+'</div></section>'
   body+=contact(r)
   if r=='faq':body+=mod.first_longwave(r)
