@@ -198,6 +198,23 @@ JASTARNIA_ACTIVITY_ICONS = {
  'Ogniska i wieczory filmowe': 'M6 29l28 7M34 29 6 36M20 26C9 26 6 17 13 10q0 5 3 5Q15 8 21 3q0 5 5 9l2-4c7 11 1 18-8 18ZM20 26q-7-2 0-10 7 8 0 10Z',
 }
 
+RODOS_ACTIVITY_ICONS = {
+ 'Windsurfing': JASTARNIA_ACTIVITY_ICONS['Windsurfing'],
+ 'Wing foil': 'M3 16Q12 1 24 4q10 2 13 14L21 10ZM21 10l-6 10m5-15 1 5M6 22q3 3 10 2l16-3M19 24v8m-6 0h13M3 36q4-3 8 0t8 0 8 0 9 0',
+ 'Treningi z polskimi instruktorami': 'M8 5h28v21H22M14 15a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM3 35v-8q0-5 6-5h7l5-5 3 3-7 8h-3v7M8 30v5M23 18l7-7M26 26v6m-4 3 4-3 4 3',
+ 'Doskonalenie techniki i nowych manewrów': 'M5 22a15 15 0 0 1 30-2m-5-4 5 5 3-6M13 18a8 8 0 0 1 14 2M4 27q6 4 15 1l14-4M3 34q4-3 8 0t8 0 8 0 10 0',
+ 'Wspólna zajawka i wymiana doświadczeń': JASTARNIA_ACTIVITY_ICONS['Gry i aktywności integracyjne'],
+ 'Joga i stretching': LAZY_ACTIVITY_ICONS['porannego rozruchu i jogi'],
+ 'Chill nad basenem': LAZY_ACTIVITY_ICONS['baseny z podgrzewaną wodą'],
+ 'Warsztaty DIY i kreatywne': LAZY_ACTIVITY_ICONS['kreatywnych warsztatów DIY'],
+ 'Wyprawa na SECRET SPOT, jeśli pozwolą warunki': 'M13 12 4 9v23l10 4 12-4 10 4V13l-6-2M14 24v12m12-12v8M30 12c0 6-9 14-9 14s-9-8-9-14a9 9 0 0 1 18 0ZM24 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',
+ 'Wspólne kolacje w greckich tawernach': 'M29 20a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM13 7q7-4 14 0M13 33q7 4 14 0M3 5v9a3 3 0 0 0 6 0V5M6 5v30M36 35V5q-5 5-5 16h5',
+ 'Grillowanie': 'M5 16h30a15 14 0 0 1-30 0ZM8 21h24M15 29l-4 7m14-7 4 7M12 34h16M12 12c4-5-5-5 0-9m8 9c4-5-5-5 0-9m8 9c4-5-5-5 0-9',
+ 'Wieczory filmowe': LAZY_ACTIVITY_ICONS['wieczorów filmowych pod chmurką i nie tylko'],
+ 'Integracje i rozmowy do późna': 'M6 5h17q3 0 3 3v11q0 3-3 3H13l-7 6v-6q-3 0-3-3V8q0-3 3-3ZM26 14h8q3 0 3 3v11q0 3-3 3v5l-7-5H17q-3 0-3-3v-6M9 12h11M9 16h6',
+ 'Czas na odkrywanie lokalnego klimatu': 'M5 23h30M11 23a9 9 0 0 1 18 0M20 5v4M7 10l3 3m23-3-3 3M3 17l3 1m31-1-3 1M3 29q4-3 8 0t8 0 8 0 10 0M7 35q4-3 8 0t8 0 9 0',
+}
+
 def copy(blocks, activity_icons=None):
  out='';inlist=False
  for b in blocks:
@@ -225,7 +242,7 @@ def gallery(route,keys,label='#longwavefamilyvibes',ident='galeria'):
  return f'<section class="brief-gallery" id="{ident}"><div class="wrap brief-gallery-head"><div><h2>{E(label)}</h2></div><div class="brief-gallery-controls" hidden><button type="button" data-gallery-prev aria-label="Poprzednie zdjęcia" aria-controls="{ident}-track">{ARROW}</button><button type="button" data-gallery-next aria-label="Następne zdjęcia" aria-controls="{ident}-track">{ARROW}</button></div></div><div class="brief-photo-track" id="{ident}-track" tabindex="0" role="region" aria-label="{E(label)}">'+''.join('<figure>'+image(route,k)+'</figure>' for k in keys)+'</div></section>'
 def section(route,s,i):
  ident=s.get('id','sekcja-'+str(i));kind=s['kind']
- icons={'wyjazdy/lazy':LAZY_ACTIVITY_ICONS, 'wyjazdy/jastarnia':JASTARNIA_ACTIVITY_ICONS}.get(route) if ident=='atrakcje' else None
+ icons={'wyjazdy/lazy':LAZY_ACTIVITY_ICONS, 'wyjazdy/jastarnia':JASTARNIA_ACTIVITY_ICONS, 'wyjazdy/rodos':RODOS_ACTIVITY_ICONS}.get(route) if ident=='atrakcje' else None
  content=copy(s['blocks'],icons)
  heading=f'<h2>{E(s["title"])}</h2>'
  if not s["blocks"] and not s.get("image"):return f'<section class="brief-statement wrap" id="{ident}">{heading}</section>'
