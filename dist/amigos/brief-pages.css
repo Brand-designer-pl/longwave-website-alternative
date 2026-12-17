@@ -389,5 +389,12 @@ body.brief-page main > .brief-hero .camp-headline h1 {
 #feels-like-home { max-width: 720px; text-align: left; }
 #feels-like-home > p { max-width: none; margin: 0; }
 #feels-like-home > p + p { margin-top: 1em; }
-#feels-like-home > p:first-child { margin-bottom: clamp(20px, 2vw, 30px); }
+#feels-like-home > p:first-child {
+  margin-bottom: clamp(20px, 2vw, 30px);
+  font-family: "Druk Wide", Manrope, sans-serif !important;
+  font-weight: 700;
+  font-size: clamp(18px, 5.55vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
 #feels-like-home strong { font: inherit; font-weight: 800; }
