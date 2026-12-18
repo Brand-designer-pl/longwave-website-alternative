@@ -3912,7 +3912,7 @@
     },
     {
       "route": "wyjazdy/rejsy-chorwacja/majowka",
-      "title": "Majówka na katamaranie",
+      "title": "Majówka na katamaranie w Chorwacji",
       "kicker": "LONGWAVE SAILING 2027 | CHORWACJA | KATAMARAN LAGOON 42",
       "intro": [
         {
@@ -4155,7 +4155,7 @@
           "kind": "split"
         },
         {
-          "title": "DLA KOGO?",
+          "title": "DLA KOGO JEST MAJÓWKA NA KATAMARANIE?",
           "blocks": [
             {
               "type": "p",
@@ -4406,63 +4406,156 @@
       "galleryAfter": "zakwaterowanie",
       "sailingFaq": [
         {
-          "title": "Czy muszę umieć żeglować?",
+          "title": "Kiedy odbywa się majówka na katamaranie z LONGWAVE?",
           "blocks": [
             {
               "type": "p",
-              "text": "Nie! Na pokładzie jest skipper, który prowadzi katamaran. Możesz pojechać z nami nawet na swój pierwszy rejs."
+              "text": "Rejs odbędzie się w dniach 1–8 maja 2027 roku. Przed nami siedem noclegów na katamaranie i tydzień odkrywania Chorwacji od strony morza."
             }
           ]
         },
         {
-          "title": "Ile osób jedzie?",
+          "title": "Czy muszę umieć żeglować lub mieć patent żeglarski?",
           "blocks": [
             {
               "type": "p",
-              "text": "Przewidujemy maksymalnie 8 uczestników + 2 osoby z załogi."
+              "text": "Nie! Rejs prowadzi skipper, dlatego możesz dołączyć do nas nawet wtedy, gdy będzie to Twoja pierwsza przygoda pod żaglami."
             }
           ]
         },
         {
-          "title": "Czy wszystkie wymienione miejsca odwiedzimy?",
+          "title": "Czy mogę pojechać na rejs samodzielnie, bez znajomych?",
           "blocks": [
             {
               "type": "p",
-              "text": "Nie możemy tego zagwarantować. Dwie trasy to inspiracje, a faktyczny kierunek rejsu zależy od warunków na morzu i decyzji skippera."
+              "text": "Oczywiście! Zapraszamy również osoby podróżujące samodzielnie. Wspólne żeglowanie, odkrywanie nowych miejsc i życie na pokładzie sprzyjają poznawaniu nowych ludzi."
             }
           ]
         },
         {
-          "title": "Czy wyżywienie jest wliczone w cenę?",
+          "title": "Ile osób uczestniczy w rejsie?",
           "blocks": [
             {
               "type": "p",
-              "text": "Nie. Każdy uczestnik opłaca swoje posiłki i napoje. Wyżywienie skippera jest już w cenie."
+              "text": "Stawiamy na kameralny klimat. Na pokładzie będzie maksymalnie 8 uczestników oraz 2 osoby z załogi."
             }
           ]
         },
         {
-          "title": "Czy muszę samodzielnie dotrzeć do Chorwacji?",
+          "title": "Na jakim katamaranie odbędzie się rejs?",
           "blocks": [
             {
               "type": "p",
-              "text": "Tak. Dojazd do Sukošanu i powrót organizujesz we własnym zakresie. Szczegóły zaokrętowania przekażemy przed rejsem."
+              "text": "Naszym domem na wodzie będzie Lagoon 42, wyposażony w cztery dwuosobowe kabiny, cztery łazienki, salon, kuchnię i przestrzeń wypoczynkową."
             }
           ]
         },
         {
-          "title": "Czy mogę pojechać samodzielnie?",
+          "title": "Czy rejs jest odpowiedni dla rodzin z dziećmi?",
           "blocks": [
             {
               "type": "p",
-              "text": "Jasne! Rejs to świetna okazja do poznania nowych ludzi i wspólnego odkrywania Chorwacji."
+              "text": "Udział rodzin z dziećmi ustalamy indywidualnie, biorąc pod uwagę wiek dzieci, warunki na pokładzie oraz zasady bezpieczeństwa. Skontaktuj się z nami, aby omówić szczegóły."
+            }
+          ]
+        },
+        {
+          "title": "Skąd wypływamy w rejs po Chorwacji?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Portem bazowym katamaranu jest Marina Dalmacija w miejscowości Sukošan, niedaleko Zadaru."
+            }
+          ]
+        },
+        {
+          "title": "Czy dojazd do Chorwacji jest wliczony w cenę?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie. Dojazd do miejsca rozpoczęcia rejsu oraz powrót uczestnicy organizują we własnym zakresie. Szczegóły dotyczące zaokrętowania przekażemy przed wyjazdem."
+            }
+          ]
+        },
+        {
+          "title": "Ile kosztuje majówka na katamaranie w Chorwacji?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Cena rejsu LONGWAVE w terminie 1–8 maja 2027 wynosi 5990 zł za osobę."
+            }
+          ]
+        },
+        {
+          "title": "Czy paliwo i opłaty portowe są wliczone w cenę rejsu?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tak! Cena obejmuje paliwo podczas rejsu oraz opłaty portowe i postojowe."
+            }
+          ]
+        },
+        {
+          "title": "Czy uczestnicy muszą dodatkowo opłacać wyżywienie skippera?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie. Wyżywienie skippera jest już wliczone w cenę wyjazdu."
+            }
+          ]
+        },
+        {
+          "title": "Jak wygląda wyżywienie podczas rejsu?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Katamaran ma wyposażoną kuchnię, w której możemy wspólnie przygotowywać posiłki. Możemy również odwiedzać lokalne restauracje. Wyżywienie i napoje uczestnicy opłacają we własnym zakresie."
+            }
+          ]
+        },
+        {
+          "title": "Jakie miejsca odwiedzimy podczas rejsu?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Inspirują nas dwa kierunki: południowa Dalmacja z Dubrownikiem oraz chorwackie wyspy i okolice Parku Narodowego Krka. Ostateczna trasa zależy od pogody, warunków na morzu i decyzji skippera."
+            }
+          ]
+        },
+        {
+          "title": "Co się dzieje, jeśli pogoda nie pozwala na żeglowanie?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Program rejsu jest elastyczny. Skipper dostosowuje kierunek żeglugi, postoje i plan dnia do aktualnych warunków, uwzględniając bezpieczeństwo wszystkich osób na pokładzie."
+            }
+          ]
+        },
+        {
+          "title": "Jak zarezerwować miejsce na majówkę na katamaranie?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Przejdź do aplikacji LONGWAVE, wybierz wyjazd i dokonaj rezerwacji. Jeśli masz pytania dotyczące rejsu, skontaktuj się z nami. Chętnie pomożemy Ci przygotować się do morskiej przygody!"
             }
           ]
         }
       ],
       "plannedDates": [
         "1–8 maja 2027 · 7 nocy"
-      ]
+      ],
+      "contactCopy": [
+        "MASZ PYTANIE?",
+        "Marzysz o majówce pod żaglami, ale nigdy wcześniej nie byłeś na rejsie?",
+        "Chcesz dowiedzieć się więcej o życiu na katamaranie, dojeździe do Chorwacji lub wspólnej żeglarskiej przygodzie?",
+        "Odezwij się do nas!",
+        "Chętnie odpowiemy na Twoje pytania i pomożemy Ci przygotować się do wyjazdu.",
+        "Do zobaczenia,",
+        "Zuzia i Tomek - LONGWAVE"
+      ],
+      "faqTitle": "FAQ – MAJÓWKA NA KATAMARANIE",
+      "bookingHeading": "LONGWAVE SAILING EDITION 2027",
+      "mayBooking": "Majówka na katamaranie"
     },
     {
       "route": "eventy/dla-firm",

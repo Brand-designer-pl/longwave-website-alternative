@@ -375,6 +375,16 @@ def packing_markup(route):
  illustrated=bool(blocks)
  blocks.extend({'type':'li','text':label,'packingIcon':path if illustrated else None} for label,path in items)
  return section(route,{'id':'nie-zapomnij','kind':'split','title':'Nie zapomnij!','image':'lazy-nie-zapomnij.webp' if illustrated else 'packing.webp','portraitPhoto':illustrated,'blocks':blocks},0)
+def may_facts():
+ facts=[
+  ('Katamaran','Lagoon 42','M12 2v13H3L12 2Zm3 4 6 9h-6ZM2 18h20l-3 3H5Z'),
+  ('Liczba noclegów','7 nocy','M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14ZM17 2l1.2 3.8L22 7l-3.8 1.2L17 12l-1.2-3.8L12 7l3.8-1.2Z'),
+  ('Wielkość grupy','Maks. 8 uczestników','M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 4a4 4 0 0 1 0 8m2 2a5 5 0 0 1 4 5v2'),
+  ('Port bazowy','Sukošan','M15 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM12 8v14M7 11h10M2 14q1 7 10 8 9-1 10-8M2 18v-4l4 2m12 0 4-2v4')]
+ return '<dl class="may-facts">'+''.join(
+  f'<div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{path}"/></svg>{label}</dt><dd>{value}</dd></div>'
+  for label,value,path in facts)+'</dl>'
+
 def booking_markup(route,p,terms,phone):
  from home_offers import link
  groups={}
@@ -406,6 +416,14 @@ def booking_markup(route,p,terms,phone):
   intro='<h2 class="jastarnia-terms-title">TERMINY OBOZÓW WINDSURFINGOWYCH – JASTARNIA 2027</h2><p><strong>Twój kolejny wyjazd zaczyna się tutaj!</strong><br>Wybierz bazę LONGWAVE HOME SPOT lub HOME SPOT 2.0, znajdź odpowiedni termin i zarezerwuj swoją wakacyjną przygodę w aplikacji LONGWAVE.</p>'
  elif route=='wyjazdy/dabki':
   intro='<h2 class="jastarnia-terms-title">TERMINY OBOZÓW SPORTOWO-JĘZYKOWYCH W DĄBKACH 2027</h2><p><strong>¡Vamos! Czas na kolejną przygodę!</strong><br>Wybierz termin obozu sportowego z nauką języka hiszpańskiego i zarezerwuj swoje wakacje w aplikacji LONGWAVE.</p>'
+ elif p.get('mayBooking'):
+  intro=f'<h2 class="rodos-terms-title">{E(p["bookingHeading"])}</h2>'
+  if len(terms)==1 and terms[0].get('start')=='2027-05-01' and terms[0].get('end')=='2027-05-08':
+   markup=(f'<div class="brief-term-group"><h3>{E(p["mayBooking"])}</h3>'
+           f'<strong>1–8 maja 2027</strong>{may_facts()}'
+           f'<div class="brief-term-row"><strong>{E(terms[0]["priceLabel"])} / osoba</strong>{action}</div></div>')
+  else:
+   intro+=f'<h3>{E(p["mayBooking"])}</h3>'
  elif p.get('festivalBooking'):
   title,edition,lead,invite=p['festivalBooking']
   intro=f'<h2 class="rodos-terms-title">{E(p["bookingHeading"])}</h2>'
