@@ -1,4 +1,47 @@
 {
+  "picker": {
+    "title": "TWOJE MIEJSCE NA PÓŁWYSPIE HELSKIM.",
+    "intro": [
+      "Odkryj nasze domki w Jastarni, na kempingu Molo Surf, tuż przy Zatoce Puckiej.",
+      "LONGWAVE HOME SPOT i HOME SPOT 2.0 to dwie surferskie bazy, w których łączymy dobry design, bliskość natury, aktywny wypoczynek i swobodną atmosferę.",
+      "Miejsce na wakacje z rodziną, wyjazd ze znajomymi, sportowe przygody albo po prostu chwilę dla siebie."
+    ],
+    "claim": "YOUR HOLIDAYS. YOUR WAY.",
+    "location": "LOKALIZACJA",
+    "subtitle": "YOUR JASTARNIA BASE!",
+    "description": [
+      "Obie nasze bazy znajdują się na kempingu Molo Surf w Jastarni, tuż przy Zatoce Puckiej.",
+      "Sporty wodne, plaże, ścieżki rowerowe i cały Półwysep Helski do odkrycia.",
+      "Tutaj każdy ma swój sposób na wakacje."
+    ],
+    "name": "LONGWAVE HOME SPOT & HOME SPOT 2.0",
+    "address": "ul. Rybacka 33, Jastarnia",
+    "faqTitle": "FAQ",
+    "faqSubtitle": "WARTO WIEDZIEĆ",
+    "questions": [
+      {
+        "question": "Gdzie znajdują się noclegi LONGWAVE w Jastarni?",
+        "answer": "Obie nasze bazy znajdują się na kempingu Molo Surf przy ul. Rybackiej 33 w Jastarni, nad Zatoką Pucką."
+      },
+      {
+        "question": "Jakie noclegi oferuje LONGWAVE?",
+        "answer": "Domki z lustrzanymi frontami, Tiny House oraz domki sześcioosobowe w nowej bazie HOME SPOT 2.0."
+      },
+      {
+        "question": "Czy można przyjechać z dziećmi?",
+        "answer": "Tak! Nasze bazy tworzymy również z myślą o rodzinach, które lubią aktywne wakacje i kempingowy klimat."
+      },
+      {
+        "question": "Czy domki mają prywatne łazienki?",
+        "answer": "Korzystamy ze wspólnych łazienek i pryszniców znajdujących się na terenie kempingu Molo Surf. Każda baza posiada własną wspólną przestrzeń kuchenną."
+      },
+      {
+        "question": "Jak sprawdzić ceny i zarezerwować nocleg?",
+        "answer": "Wybierz interesującą Cię bazę i sprawdź dostępność w naszym systemie rezerwacyjnym. W razie dodatkowych pytań skontaktuj się z nami."
+      }
+    ],
+    "closing": "DO ZOBACZENIA W JASTARNI"
+  },
   "lead": "Zaczęło się od pierwszego HOME SPOT, a dziś rozwijamy naszą bazę o kolejną przestrzeń.",
   "bases": [
     {

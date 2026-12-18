@@ -184,17 +184,41 @@ def lodging_picker(data):
   )
  return (
   '<section class="stay-picker" aria-labelledby="stay-picker-heading">'
-  '<div class="stay-aerial">'
-  '<img src="../../assets/places/noclegi-dron-2048.webp" width="2048" height="1152" alt="" fetchpriority="high" '
-  'srcset="../../assets/places/noclegi-dron-960.webp 960w, ../../assets/places/noclegi-dron-2048.webp 2048w" sizes="100vw">'
-  '<h1 class="wrap" id="stay-picker-heading">Noclegi</h1></div>'
+  '<h1 class="wrap" id="stay-picker-heading">Noclegi</h1>'
   '<div class="wrap stay-choices" id="szczegoly">'+''.join(cards)+'</div></section>'
+ )
+
+
+def lodging_information(info):
+ from urllib.parse import quote
+ from faq_layout import columns
+ def paragraphs(lines):
+  return ''.join(f'<p>{E(line)}</p>' for line in lines)
+ questions=''.join(
+  f'<details><summary>{E(item["question"])}</summary><p>{E(item["answer"])}</p></details>'
+  for item in info['questions'])
+ faq=columns(f'<h2 class="camp-faq-title">{E(info["faqTitle"])}</h2><p>{E(info["faqSubtitle"])}</p>',
+             questions,'section','class="wrap faq-layout stay-picker-faq" id="faq"')
+ query=quote('Molo Surf, Rybacka 33, Jastarnia, Polska')
+ return (
+  '<section class="wrap stay-about">'
+  f'<h2>{E(info["title"])}</h2>'+paragraphs(info['intro'])+
+  f'<p class="kicker">{E(info["claim"])}</p></section>'
+  '<img src="../../assets/places/noclegi-dron-2048.webp" width="2048" height="1152" alt="Kemping Molo Surf i Zatoka Pucka w Jastarni z lotu ptaka" class="stay-panorama" loading="lazy" decoding="async" '
+  'srcset="../../assets/places/noclegi-dron-960.webp 960w, ../../assets/places/noclegi-dron-2048.webp 2048w" sizes="100vw">'
+  '<section class="stay-location" id="lokalizacja"><div class="wrap">'
+  f'<div><p class="kicker">{E(info["location"])}</p><h2>{E(info["subtitle"])}</h2></div>'
+  '<div>'+paragraphs(info['description'])+
+  f'<address><strong>{E(info["name"])}</strong><br>{E(info["address"])}</address></div></div>'
+  f'<iframe title="Mapa dojazdu do LONGWAVE HOME SPOT w Jastarni" src="https://maps.google.com/maps?q={query}&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>'
+  f'<div class="wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query={query}">Otwórz trasę w Mapach Google {ARROW}</a></div></section>'
+  +faq+f'<p class="wrap stay-closing">{E(info["closing"])}</p>'
  )
 
 def lodging_page():
  route='noclegi'
  data=json.loads((ROOT/'sources/jastarnia-stays.json').read_text())
- shell(route,'Noclegi w Jastarni – LONGWAVE Home Spot','Wybierz jedną z dwóch baz LONGWAVE na kempingu Molo Surf w Jastarni.',lodging_picker(data))
+ shell(route,'Noclegi w Jastarni – LONGWAVE Home Spot','Wybierz jedną z dwóch baz LONGWAVE na kempingu Molo Surf w Jastarni.',lodging_picker(data)+lodging_information(data['picker']))
  refresh_stay_details(data)
 
 def refresh_stay_details(data=None):
