@@ -28,25 +28,6 @@ ICONS = {
 }
 
 # Home Spot 2.0 uses the supplied architectural visualisations.
-STORIES = {
-    'home-spot': [
-        (0, 'Jak powstał Home Spot', 'Nasza pierwsza surferska baza nad Zatoką Pucką.',
-         'Historia bazy', 'places/jastarnia-relaks.webp', 'Strefa odpoczynku w Home Spot Jastarnia'),
-        (1, 'Domki i Tiny House', 'Cztery domki z lustrzanymi frontami i jeden Tiny House.',
-         'Szczegóły domków', 'places/jastarnia-domek.webp', 'Drewniany domek Home Spot Jastarnia'),
-        (2, 'Wspólna kuchnia i strefa odpoczynku', 'Miejsce na śniadanie, kawę i wieczór w dobrym towarzystwie.',
-         'Przestrzeń i udogodnienia', 'places/jastarnia-kuchnia.webp', 'Wspólna kuchnia Home Spot Jastarnia'),
-    ],
-    'home-spot-2': [
-        (0, 'Nowy rozdział w Jastarni', 'Druga baza LONGWAVE na kempingu Molo Surf.',
-         'Historia bazy', 'places/home-spot-2-front.webp', 'Wizualizacja wejścia do Home Spot 2.0'),
-        (2, 'Cztery domki, 24 miejsca', 'Sześć miejsc noclegowych w każdym domku.',
-         'Szczegóły domków', 'places/home-spot-2-aerial.webp', 'Wizualizacja układu domków Home Spot 2.0'),
-        (3, 'Pod wspólnym dachem', 'Duża wspólna przestrzeń z aneksem kuchennym.',
-         'Przestrzeń i udogodnienia', 'places/home-spot-2-lounge.webp', 'Wizualizacja wspólnej strefy Home Spot 2.0'),
-    ],
-}
-
 TOPICS = {
     'home-spot': {4: ('people', ((2, 11),)), 5: ('check', ((0, 6),)), 6: ('minus-circle', ((0, 5),))},
     'home-spot-2': {
@@ -87,27 +68,6 @@ def disclosure(item, symbol, list_ranges=()):
 
 
 def render_base(route, base, data, photo, pill, rel, booking):
-    is_original = base['id'] == 'home-spot'
-    early = ''
-    if not is_original:
-        cta = pill(route, 'Zaplanuj pobyt', booking)
-        story = []
-        for i, title, lead, action, filename, alt in STORIES[base['id']]:
-            lists = ((1, 5),) if i == 2 else ()
-            copy = rich_copy(base['sections'][i]['paragraphs'], lists)
-            story.append(
-                f'<article class="stay-story-card" id="stay-story-{i}">{photo(route,filename,alt)}'
-                f'<div class="stay-story-copy"><h3>{html.escape(title)}</h3><p>{html.escape(lead)}</p>'
-                f'<details><summary>{html.escape(action)}</summary><div>{copy}</div></details></div></article>'
-            )
-
-
-        early = ('<section class="wrap section stay-stories" id="informacje-o-bazie">'
-                 f'<div class="stay-story-heading" id="dostepnosc"><div><h2>Poznaj {html.escape(base["title"])}</h2>'
-                 '<p><strong>Kemping Molo Surf</strong>, ul. Rybacka 33, Jastarnia.</p></div>'
-                 f'{cta}</div><div class="stay-story-grid">'
-                 + ''.join(story) + '</div></section>')
-
     topics = ''.join(disclosure(base['sections'][index], icon, ranges)
                      for index, (icon, ranges) in TOPICS[base['id']].items())
     topics += ''.join(disclosure(item, icon) for item, icon in zip(data['shared'], ('board', 'flag')))
@@ -120,39 +80,12 @@ def render_base(route, base, data, photo, pill, rel, booking):
         f'{pill(route, "Napisz do nas", "mailto:info@longwaveboards.com")}</div>'
         f'<div class="faq-questions">{faq}</div></section>'
     )
-    if is_original:
-        return early, end
-    other = next(item for item in data['bases'] if item['id'] != base['id'])
-    other_route = 'noclegi/home-spot-jastarnia'
-    other_name = 'Home Spot Jastarnia'
-    links = (
-        f'<a class="location-card" href="{rel(route, other_route)}">{photo(route, other["image"], "")}'
-        f'<div><h3>{other_name}</h3><p>Kemping Molo Surf, Jastarnia</p></div></a>'
-        f'<a class="location-card" href="{rel(route, "noclegi/apartament-hiszpania")}">'
-        f'{photo(route, "pages/media-a934c48cc963.webp", "")}'
-        '<div><h3>Apartament La Mata</h3><p>Costa Blanca, Hiszpania</p></div></a>'
-    )
-    end += (
-        '<section class="wrap section stay-booking"><div><h2>Zaplanuj pobyt</h2>'
-        '<p>Sprawdź dostępne terminy i ceny w systemie rezerwacji.</p></div>'
-        f'<div class="actions">{cta}{pill(route,"Zapytaj o pobyt grupowy","mailto:info@longwaveboards.com")}</div></section>'
-        '<section class="wrap section location-end stay-other"><h2>Pozostałe miejsca</h2>'
-        f'<div class="location-grid">{links}</div></section>'
-    )
-    return early, end
+    return '', end
 
 
 def install_sections(text, early, end, is_original):
-    for marker in ('STAY_STORIES', 'STAY_DETAILS'):
-        text = re.sub(rf'<!-- {marker}_START -->.*?<!-- {marker}_END -->', '', text, flags=re.S)
-    if is_original:
-        return text.replace('<!-- HOME_SPOT_FAQ -->',
-                            '<!-- STAY_DETAILS_START -->' + end + '<!-- STAY_DETAILS_END --><!-- HOME_SPOT_FAQ -->', 1)
-    anchor = 'przestrzen'
-    text, count = re.subn(
-        rf'<section\b[^>]*\bid="{anchor}"[^>]*>',
-        lambda m: '<!-- STAY_STORIES_START -->' + early + '<!-- STAY_STORIES_END -->' + m[0],
-        text, count=1)
-    if count != 1:
-        raise ValueError(f'Missing lodging section #{anchor}')
-    return text.replace('</main>', '<!-- STAY_DETAILS_START -->' + end + '<!-- STAY_DETAILS_END --></main>', 1)
+    marker = '<!-- HOME_SPOT_FAQ -->'
+    if text.count(marker) != 1:
+        raise ValueError('Missing or duplicated HOME_SPOT_FAQ marker')
+    text = re.sub(r'<!-- STAY_DETAILS_START -->.*?<!-- STAY_DETAILS_END -->', '', text, flags=re.S)
+    return text.replace(marker, '<!-- STAY_DETAILS_START -->' + end + '<!-- STAY_DETAILS_END -->' + marker)

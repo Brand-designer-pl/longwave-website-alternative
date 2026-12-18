@@ -327,3 +327,13 @@ body main .stay-booking h2 {
   .hs-original .location-hero h1.long-heading { font-size:10vw }
   .hs-original .hs-cards article h2 { font-size:5.1vw }
 }
+
+.hs-two .spot-hero-bottom > div { display:flex; flex-wrap:wrap; gap:12px }
+.hs-two .spot-hero-bottom p { width:100%; margin-bottom:8px }
+.hs-two .spot-hero-copy #spot-title { font:700 clamp(1.45rem,5.6vw,6rem)/1.04 "Druk Wide",sans-serif; letter-spacing:-.05em; max-width:none }
+@media(max-width:700px) {
+  .hs-two .spot-hero-copy #spot-title { font-size:7vw }
+  .hs-two .spot-hero-bottom .pill { font-size:.8rem; padding-inline:12px }
+}
+.hs-two .location-tabs { display:flex; align-items:center; flex-wrap:wrap; border-bottom:1px solid #0002 }
+.hs-two .location-tabs a { display:inline-flex; align-items:center; min-height:44px; padding-inline:10px; font-weight:800 }
