@@ -173,7 +173,7 @@ body.content-article main .content-hero h1 {
   text-wrap:balance;
   overflow-wrap:anywhere;
 }
-.blog-authors {background:#fcf3cf;text-align:center}
+.blog-authors {background:linear-gradient(to bottom,#fcf3cf 60%,#fff 98%);text-align:center}
 .blog-authors .wrap {max-width:800px}
 .blog-authors h2 {font-size:clamp(26px,4vw,52px);margin:16px 0}
 .blog-authors p:not(.kicker) {line-height:1.65;text-wrap:pretty;margin:0}
