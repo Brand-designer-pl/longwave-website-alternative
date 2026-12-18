@@ -97,7 +97,7 @@ def support_sections(route,page):
 def shell(route,title,desc,body):
  prefix='../'*len([x for x in route.split('/') if x]); p=SITE/route/'index.html';p.parent.mkdir(parents=True,exist_ok=True)
  motion='' if route.startswith('blog/') or route=='sklep-i-boards/boards' else f'<script defer src="{prefix}content-motion.js?v=editorial-20261119"></script>'
- boards=f'<link rel="stylesheet" href="{prefix}boards.css?v=swipe-model-20261127"><script defer src="{prefix}../vendor/gsap.min.js"></script><script defer src="{prefix}boards.js?v=cursor-sway-20261127"></script>' if route=='sklep-i-boards/boards' else ''
+ boards=f'<link rel="stylesheet" href="{prefix}boards.css?v=models-20261218"><script defer src="{prefix}../vendor/gsap.min.js"></script><script defer src="{prefix}boards.js?v=models-20261218"></script>' if route=='sklep-i-boards/boards' else ''
  carousel=f'<script defer src="{prefix}offers-carousel.js?v=locations-20261116"></script>' if 'data-offers-track' in body else ''
  completion_version={'noclegi':'stays-20261209-choice','blog':'blog-20261210'}.get(route,'stays-20261207')
  completion_css=f'<link rel="stylesheet" href="{prefix}completion.css?v={completion_version}">' if route in {'noclegi','blog','o-longwave/opinie','faq','kontakt'} else ''

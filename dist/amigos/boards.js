@@ -5,11 +5,11 @@
  const root=document.querySelector('.boards-showcase');if(!root)return;
  const base=new URL('.',document.currentScript.src),objects=[...root.querySelectorAll('[data-object]')],buttons=[...root.querySelectorAll('[data-board]')];
  const copy=root.querySelector('.boards-copy-motion'),pause=root.querySelector('.boards-motion-toggle'),motion=matchMedia('(prefers-reduced-motion: reduce)');
- const models=[{name:'LONGWAVE BOARD 140',title:'Długa linia.<br>Swobodny ruch.',description:'Surferskie czucie na lądzie. Wydłużony bambusowy deck, charakterystyczny kształt i czarne pady LONGWAVE.'},{name:'LONGWAVE BOARD 100',title:'Krótsza forma.<br>Ta sama zajawka.',description:'Surferskie czucie na lądzie. Krótszy bambusowy deck z charakterystycznym czarnym padem LONGWAVE.'}];
+ const models=[{name:'DESKA LONGWAVE 140 CM',description:'Wydłużony bambusowy deck, charakterystyczny kształt i czarne pady LONGWAVE.'},{name:'DESKA LONGWAVE 100 CM',description:'Krótszy bambusowy deck z charakterystycznym czarnym padem LONGWAVE.'}];
  let current=0,requested=0,transition=null,float=null,water=null,volume=null,volumeLoading=false,userPaused=false,visible=true,alive=true,loading=false,swayTween=null;
  const hasMotion=()=>!!window.gsap&&!motion.matches&&!userPaused;
  const canPlay=()=>alive&&visible&&!document.hidden&&!document.body.classList.contains('mobile-menu-open')&&hasMotion();
- function copyFor(index,announce=true){const model=models[index];root.querySelector('[data-board-name]').textContent=model.name;root.querySelector('[data-board-title]').innerHTML=model.title;root.querySelector('[data-board-description]').textContent=model.description;root.querySelector('[data-board-count]').textContent=`0${index+1} / 02`;buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));if(announce)root.querySelector('.boards-announcement').textContent='Wybrano '+model.name;}
+ function copyFor(index,announce=true){const model=models[index];root.querySelector('[data-board-title]').textContent=model.name;root.querySelector('[data-board-description]').textContent=model.description;root.querySelector('[data-board-count]').textContent=`0${index+1} / 02`;buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));if(announce)root.querySelector('.boards-announcement').textContent='Wybrano '+model.name;}
  function stopFloat(){float?.kill();float=null;objects.forEach(o=>o.querySelector('.board-float').style.removeProperty('transform'));}
  function resetSway(immediate=false){
   swayTween?.kill();swayTween=null;if(!volume)return;
