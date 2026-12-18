@@ -499,6 +499,7 @@ body.brief-page .brief-intro > h2:first-child {
 }
 
 body.brief-page main .sailing-intro h1 {
+  font-family: Manrope, Arial, sans-serif !important;
   font: 800 clamp(18px,2vw,26px)/1.35 Manrope,sans-serif;
   letter-spacing: -.025em;
 }
