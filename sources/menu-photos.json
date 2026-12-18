@@ -126,16 +126,16 @@
       "file": "menu/podpisane-20261207/obozy.webp",
       "position": "50% 50%"
     },
-    "https://booking.hotres.pl/v4_step1?oid=5121&lang=pl": {
-      "file": "menu/podpisane-20261207/noclegi.webp",
-      "position": "50% 50%"
-    },
     "noclegi/": {
       "file": "places/noclegi-dron-960.webp",
       "position": "50% 50%"
     }
   },
   "linkLabels": {
+    "Zarezerwuj": {
+      "file": "menu/podpisane-20261207/noclegi.webp",
+      "position": "50% 50%"
+    },
     "Grecja Rodos": {
       "file": "menu/podpisane-20261207/grecja-rodzinna.webp",
       "position": "50% 50%"

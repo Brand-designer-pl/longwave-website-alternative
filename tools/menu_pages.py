@@ -25,7 +25,7 @@ MENU = [
   ('Oferta dla grup', 'eventy/dla-firm/'), ('Zielone szkoły', 'eventy/zielone-szkoly/'),
  ]),
  ('Noclegi Jastarnia', [
-  ('Rezerwuj', 'https://booking.hotres.pl/v4_step1?oid=5121&lang=pl'),
+  ('Zarezerwuj', 'kontakt/'),
   ('Poznaj noclegi', 'noclegi/'),
  ]),
  ('O LONGWAVE', [
