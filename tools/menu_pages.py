@@ -327,8 +327,8 @@ def contact(route, custom=None):
  elif route=='wyjazdy/dabki':
   intro='<h2>MASZ PYTANIE?</h2><p>Pierwszy obóz sportowy? Pierwsza przygoda z windsurfingiem lub językiem hiszpańskim?</p><p>Zastanawiasz się, czy LONGWAVE CAMP Dąbki będzie odpowiednim miejscem dla Twojego dziecka?</p><p>Odezwij się do nas! Chętnie opowiemy Ci o naszym programie i pomożemy wybrać odpowiednią wakacyjną przygodę.</p><p><strong>Zuzia i Tomek - LONGWAVE</strong></p>'
  if custom:
-  title,first,second,signature=custom
-  intro=f'<h2>{E(title)}</h2><p>{E(first)}</p><p>{E(second)}</p><p><strong>{E(signature)}</strong></p>'
+  title,*paragraphs,signature=custom
+  intro=f'<h2>{E(title)}</h2>'+''.join(f'<p>{E(line)}</p>' for line in paragraphs)+f'<p><strong>{E(signature)}</strong></p>'
  return '<section class="brief-contact" id="kontakt-strony"><div class="wrap">'+intro+'<div class="brief-actions">'+button(route,'+48 882 334 889','tel:+48882334889')+button(route,'info@longwaveboards.com','mailto:info@longwaveboards.com')+'</div></div></section>'
 def values_markup(route,values):
  cards=''.join(values).replace('src="../assets/','src="'+prefix(route)+'../assets/').replace('srcset="../assets/','srcset="'+prefix(route)+'../assets/').replace(', ../assets/',', '+prefix(route)+'../assets/')
@@ -342,14 +342,14 @@ def reels_markup(route,items,key,sections):
  clips=''.join('<video '+reel_source(x)+'muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="'+base+x['poster']+'" data-reel-src="'+base+x['src']+'" aria-label="'+E(sections.get(x.get('section'),title)+' · nagranie '+str(i))+'"></video>' for i,x in enumerate(items,1))
  track='<div class="brief-reel-track" tabindex="0" role="region" aria-labelledby="vibes-heading">'+clips+'</div>' if len(items)>1 else '<div class="brief-reel-track">'+clips+'</div>'
  return '<section class="brief-reels wrap" id="vibes"><h2 id="vibes-heading">'+E(title)+'</h2>'+track+'</section>'
-def distance_markup(label):
+def distance_markup(label, description=None):
  return f"""<section class="wrap brief-distance">
  <div class="distance-route" aria-hidden="true">
   <svg viewBox="0 0 44 44"><path d="M3 21 22 5l19 16M8 17v22h28V17M18 39V28h8v11"/></svg>
   <svg class="distance-path" viewBox="0 0 800 44" preserveAspectRatio="none"><path d="M2 22C82 8 130 38 216 22S345 11 410 22S545 36 620 22S730 10 798 22"/></svg>
   <svg viewBox="0 0 44 44"><path d="M13 21C13 8 26 1 36 10C29 8 26 14 29 20M2 28c5 0 5-4 10-4s5 4 10 4 5-4 10-4 5 4 10 4M2 37c5 0 5-4 10-4s5 4 10 4 5-4 10-4 5 4 10 4"/></svg>
  </div>
- <h2>{E(label)}</h2></section>"""
+ <h2>{E(label)}</h2>{copy(description or [])}</section>"""
 def packing_markup(route):
  items=[
   ('Czapka po pływaniu i nakrycie głowy chroniące przed słońcem','M3 15v-3a8 8 0 0 1 16 0v3H3Zm0 0 5 4h13q2 0 0-2l-2-2M11 4V2m0 2q-4 3-4 11'),
@@ -406,6 +406,14 @@ def booking_markup(route,p,terms,phone):
   intro='<h2 class="jastarnia-terms-title">TERMINY OBOZÓW WINDSURFINGOWYCH – JASTARNIA 2027</h2><p><strong>Twój kolejny wyjazd zaczyna się tutaj!</strong><br>Wybierz bazę LONGWAVE HOME SPOT lub HOME SPOT 2.0, znajdź odpowiedni termin i zarezerwuj swoją wakacyjną przygodę w aplikacji LONGWAVE.</p>'
  elif route=='wyjazdy/dabki':
   intro='<h2 class="jastarnia-terms-title">TERMINY OBOZÓW SPORTOWO-JĘZYKOWYCH W DĄBKACH 2027</h2><p><strong>¡Vamos! Czas na kolejną przygodę!</strong><br>Wybierz termin obozu sportowego z nauką języka hiszpańskiego i zarezerwuj swoje wakacje w aplikacji LONGWAVE.</p>'
+ elif p.get('festivalBooking'):
+  title,edition,lead,invite=p['festivalBooking']
+  intro=f'<h2 class="rodos-terms-title">{E(p["bookingHeading"])}</h2>'
+  if len(terms)==1 and terms[0].get('start')=='2027-05-27' and terms[0].get('end')=='2027-05-30':
+   markup=(f'<div class="brief-term-group"><h3>{E(title)}</h3><div class="brief-term-row">'
+           f'<div><strong>{E(edition)}</strong><p>{E(lead)}</p><p>{E(invite)}</p></div>{action}</div></div>')
+  else:
+   intro+=f'<p>{E(lead)}</p><p>{E(invite)}</p>'
  elif p.get('bookingHeading'):
   intro='<h2 class="rodos-terms-title">'+E(p['bookingHeading'])+'</h2><p><strong>'+E(p['bookingLead'])+'</strong><br>'+E(p['bookingText'])+'</p>'
  return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main">'+intro+'<div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app">'+phone.replace('src="../assets/', 'src="'+prefix(route)+'../assets/')+'<p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji',booking_url)+'</aside></section>'
@@ -433,8 +441,11 @@ def build():
   active=next((t for t in terms if not t.get('draft')),None)
   hero_target=link(active) if active else 'https://app.longwaveboards.com/#oferty'
   if p.get('destinationLayout') or p.get('sailingLayout'):label='Zarezerwuj wyjazd';cta='#dostepnosc'
+  if p.get('heroButton'):label=E(p['heroButton'])
   herocta='<a class="pill" href="'+(hero_target if p.get('destinationLayout') or p.get('sailingLayout') else cta)+'">'+label+ARROW+'</a>'
   heading='<h1>'+E(p['title'])+'</h1>'
+  if p.get('heroSubtitle'):
+   heading+=f'<p class="festival-subtitle">{E(p["heroSubtitle"])}<br><strong>{E(p["heroClaim"])}</strong></p>'
   if p.get('heroHeading'):
    heading=('<div class="camp-headline"><span>'+E(p['title'].upper())+'</span>'
             '<h1>'+E(p['heroHeading'])+'</h1><p>'+E(p['heroLead'])+'</p></div>')
@@ -495,7 +506,7 @@ def build():
    if s['kind']=='packages':body+='<div class="wrap brief-packages">'+''.join('<article><h3>'+E(x['label'])+'</h3><strong>'+E(x['price'])+'</strong><span>za osobę</span></article>' for x in p.get('packages',[]))+'</div>'
   if p.get('map'):
    query=quote(p['map'])
-   if p.get('distance'):body+=distance_markup(p['distance'])
+   if p.get('distance'):body+=distance_markup(p['distance'],p.get('distanceCopy'))
    body+='<section class="brief-map" id="mapa" aria-label="Mapa dojazdu"><iframe title="Mapa: '+E(p['map'])+'" src="https://maps.google.com/maps?q='+query+'&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query='+query+'">Otwórz trasę w Mapach Google '+ARROW+'</a></div></section>'
   from datetime import date
   if p.get('promo') and date.today()<=date(2027,3,31):
@@ -513,6 +524,8 @@ def build():
     group=json.loads((ROOT/'sources/dabki-faq.json').read_text())
    elif r=='wyjazdy/rodos':
     group=json.loads((ROOT/'sources/rodos-faq.json').read_text())
+   elif r=='wyjazdy/festiwal-longwave':
+    group=json.loads((ROOT/'sources/festiwal-faq.json').read_text())
    body+='<section class="brief-camp-faq" id="faq">'+faq_markup([group])+'<div class="wrap">'+button(r,'Dowiedz się więcej','faq/')+'</div></section>'
   body+=contact(r,p.get('contactCopy'))
   if r=='faq':body+=mod.first_longwave(r)

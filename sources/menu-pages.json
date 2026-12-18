@@ -2600,7 +2600,7 @@
     {
       "route": "wyjazdy/festiwal-longwave",
       "title": "Festiwal LONGWAVE",
-      "kicker": "LONGWAVE FESTIVAL | ŁĄCZYMY POKOLENIA | VII EDYCJA",
+      "kicker": "LONGWAVE FESTIVAL | VII EDYCJA | 27–30.05.2027",
       "intro": [
         {
           "type": "p",
@@ -2756,18 +2756,26 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Możesz przyjechać z całą rodziną, ze znajomymi albo w pojedynkę. Przywieźć kampera, rozbić namiot lub zamieszkać w domku."
+              "text": "Możesz przyjechać z całą rodziną, przyjaciółmi albo w pojedynkę. Przyjechać kamperem, rozbić namiot lub zamieszkać w domku."
             },
             {
               "type": "p",
-              "text": "Rano wskoczyć na deskę, po południu wziąć udział w warsztatach, a wieczorem usiąść razem przy muzyce."
+              "text": "Rano wskoczyć na deskę, po południu odkrywać nowe pasje, a wieczorem usiąść z nami przy ognisku i muzyce."
             },
             {
               "type": "p",
-              "text": "Nie chodzi o to, żeby zdążyć na wszystkie atrakcje. Chodzi o te cztery dni, które możemy spędzić aktywnie, swobodnie w otoczeniu życzliwych ludzi i natury."
+              "text": "Nie chodzi o to, żeby zaliczyć wszystkie atrakcje."
             },
             {
               "type": "p",
+              "text": "Chodzi o wspólne śniadania, rozmowy, uśmiechy, spontaniczne przygody i czas, którego tak często brakuje nam na co dzień."
+            },
+            {
+              "type": "p",
+              "text": "To właśnie ludzie tworzą wyjątkowość Festiwalu LONGWAVE."
+            },
+            {
+              "type": "strong",
               "text": "ŁĄCZYMY POKOLENIA. JUŻ PO RAZ SIÓDMY!"
             }
           ],
@@ -2956,11 +2964,15 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Dzieci do lat 3 — GRATIS!"
+              "text": "Cztery dni wspólnych przygód, trzy noclegi i pełny program Festiwalu LONGWAVE."
             },
             {
               "type": "p",
-              "text": "Każdy pakiet obejmuje udział w pełnym programie oraz wszystkie walory festiwalu. Wybieracie tylko sposób noclegu i opcję wyżywienia."
+              "text": "Wybierz preferowaną formę zakwaterowania oraz opcję wyżywienia i rozpocznij sezon razem z nami!"
+            },
+            {
+              "type": "strong",
+              "text": "DZIECI DO LAT 3 – GRATIS!"
             }
           ],
           "image": null,
@@ -3180,7 +3192,34 @@
       "packing": false,
       "promo": false,
       "destinationFaq": true,
-      "map": "WIND4YOU, Gleźnowo 57, Dąbki"
+      "map": "WIND4YOU, Gleźnowo 57, Dąbki",
+      "heroSubtitle": "Rodzinny festiwal sportu, muzyki i natury",
+      "heroClaim": "ŁĄCZYMY POKOLENIA.",
+      "heroButton": "Dołącz do festiwalu",
+      "distanceCopy": [
+        {
+          "type": "strong",
+          "text": "Tutaj łączymy pokolenia!"
+        },
+        {
+          "type": "p",
+          "text": "Festiwal LONGWAVE odbywa się w ośrodku WIND4YOU nad Jeziorem Bukowo, niedaleko Dąbek."
+        }
+      ],
+      "bookingHeading": "ROZPOCZNIJ SEZON Z LONGWAVE!",
+      "festivalBooking": [
+        "FESTIWAL LONGWAVE – ŁĄCZYMY POKOLENIA",
+        "VII EDYCJA | 27–30 MAJA 2027",
+        "Cztery dni sportu, muzyki, natury i wspólnych przygód.",
+        "Wybierz swój pakiet i dołącz do naszej społeczności!"
+      ],
+      "contactCopy": [
+        "MASZ PYTANIE?",
+        "Pierwszy Festiwal LONGWAVE? Przyjeżdżacie całą rodziną, kamperem, z przyjaciółmi, a może w pojedynkę?",
+        "Chętnie pomożemy Wam wybrać odpowiedni pakiet i przygotować się do wspólnego rozpoczęcia sezonu.",
+        "Do zobaczenia nad Jeziorem Bukowo!",
+        "Zuzia i Tomek - LONGWAVE"
+      ]
     },
     {
       "route": "wyjazdy/rejsy-chorwacja/wrzesien",
