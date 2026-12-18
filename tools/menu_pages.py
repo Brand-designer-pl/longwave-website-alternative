@@ -215,6 +215,59 @@ RODOS_ACTIVITY_ICONS = {
  'Czas na odkrywanie lokalnego klimatu': 'M5 23h30M11 23a9 9 0 0 1 18 0M20 5v4M7 10l3 3m23-3-3 3M3 17l3 1m31-1-3 1M3 29q4-3 8 0t8 0 8 0 10 0M7 35q4-3 8 0t8 0 9 0',
 }
 
+# Shared outline icons for activity lists, including sailing sections without an id.
+ACTIVITY_RULES = [
+ ('aktywności dla dzieci|zadania zespołowe', 'M9 35V22L3 15m6 7 8-7m-4-6a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM24 35V25l-7-10m7 10 10-7m-7-4a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM9 26l7 9m8-6 6 6'),
+ ('odkrywanie lokalnych plaż', 'M4 23A16 16 0 0 1 35 15ZM20 19l4 15M10 35h24M16 5l1 3M13 21q-1-8 4-13 8 3 10 9'),
+ ('warsztaty o przyrodzie', 'M4 20Q16 3 30 18l7-6v16l-7-6Q16 37 4 20ZM12 18v1m8-6q-6 7 0 14M3 34q4-3 8 0t8 0 8 0 8 0'),
+ ('windsurf', JASTARNIA_ACTIVITY_ICONS['Windsurfing']),
+ ('wing foil', RODOS_ACTIVITY_ICONS['Wing foil']),
+ ('sup', JASTARNIA_ACTIVITY_ICONS['SUP i MEGA SUP']),
+ ('skimboard', JASTARNIA_ACTIVITY_ICONS['Skimboard']),
+ ('trickboard', LAZY_ACTIVITY_ICONS['trickboardu']),
+ ('kąpiele|czas na wspólne pływanie', JASTARNIA_ACTIVITY_ICONS['Kąpiele w morzu']),
+ ('joga', RODOS_ACTIVITY_ICONS['Joga i stretching']),
+ ('relaks nad basenem', RODOS_ACTIVITY_ICONS['Chill nad basenem']),
+ ('treningi|spotkania i ciekawe|codzienne zajęcia językowe', RODOS_ACTIVITY_ICONS['Treningi z polskimi instruktorami']),
+ ('nauka nowych manewrów', RODOS_ACTIVITY_ICONS['Doskonalenie techniki i nowych manewrów']),
+ ('gry terenowe|wyprawa na secret|zwiedzanie i poznawanie|czas na relaks', RODOS_ACTIVITY_ICONS['Wyprawa na SECRET SPOT, jeśli pozwolą warunki']),
+ ('gry i aktywności sportowe|gry i turnieje|turnieje sportowe', JASTARNIA_ACTIVITY_ICONS['Gry zespołowe']),
+ ('zajęcia z pierwszej pomocy|warsztaty pierwszej pomocy', LAZY_ACTIVITY_ICONS['zajęć z pierwszej pomocy']),
+ ('warsztaty diy|warsztaty kreatywne', RODOS_ACTIVITY_ICONS['Warsztaty DIY i kreatywne']),
+ ('ogniska', JASTARNIA_ACTIVITY_ICONS['Ogniska i wieczory filmowe']),
+ ('filmy|wieczory filmowe', RODOS_ACTIVITY_ICONS['Wieczory filmowe']),
+ ('integracje|wspólne rozmowy|wspólne wieczory', RODOS_ACTIVITY_ICONS['Integracje i rozmowy do późna']),
+ ('wspólne kolacje', RODOS_ACTIVITY_ICONS['Wspólne kolacje w greckich tawernach']),
+ ('grillowanie', RODOS_ACTIVITY_ICONS['Grillowanie']),
+ ('zachody|zajęcia na świeżym', RODOS_ACTIVITY_ICONS['Czas na odkrywanie lokalnego klimatu']),
+ ('park linowy', LAZY_ACTIVITY_ICONS['slackline’u']),
+ ('longwave secret', LAZY_ACTIVITY_ICONS['mnóstwa wspólnych aktywności i niespodzianek']),
+ ('żeglowanie', 'M20 3v23H5ZM24 9l11 17H24ZM3 29h34l-5 6H8Z'),
+ ('spacery po portach|odkrywanie portów', 'M24 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM20 12v24M12 17h16M4 23q2 11 16 13 14-2 16-13M4 30v-7l6 3m20 0 6-3v7'),
+ ('snorkeling', 'M5 14h22q3 0 3 4v6q0 5-6 5h-3l-5-5-5 5H8q-5 0-5-5v-6q0-4 2-4ZM8 19h6m5 0h6M36 4v23q0 9-9 9h-8v-4M33 5h5'),
+ ('odkrywanie chorwackich|czas na plażowanie', 'M3 32q17-9 34 0M3 36h34M18 28q6-10 2-18M20 10Q8 4 4 16q8-5 16-6Q7 11 11 23q5-9 9-13Q27 0 36 11q-9-3-16-1 13 0 11 12Z'),
+ ('odpoczynek', 'M4 10l14 20h17M9 33l20-15H10M27 21l5 13M34 9a5 5 0 1 1-10 0 5 5 0 1 1 10 0Z'),
+ ('zwiedzanie klimatycznych|spacery po portowych', 'M3 35h34M5 35V17l9-8 9 8v18M23 23l6-6 6 6v12M11 35V25h6v10M12 18h4M28 27h2'),
+ ('chorwacka kuchnia|warsztaty kulinarne|odkrywanie lokalnych smaków', 'M10 27V18a7 7 0 1 1 4-13q6-6 12 0a7 7 0 1 1 4 13v15H10ZM10 27h20M16 21v-6m8 6v-6'),
+ ('wycieczki rowerowe', 'M16 26a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm22 0a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM9 26l7-12h11l-7 12H9m11 0-6-16m-4 0h8M31 26 25 7h6'),
+ ('trekking|spacer szlakami', 'M2 32 16 7l14 25ZM11 16l5 3 4-4M24 21l5-8 9 19h-8M30 6h4'),
+ ('kajaki', 'M3 30Q15 9 37 10 25 31 3 30ZM14 21l9-5 3 4-9 5ZM8 7l24 26M4 3l6 2 2 6-6-2ZM28 29l6 2 2 6-6-2Z'),
+ ('jazda na bananie', 'M3 18q3-5 7 0h19l7-8q3 18-21 18Q3 28 3 18ZM12 18v-5h4v5m5 0v-5h4v5M3 34q4-3 8 0t8 0 8 0 8 0'),
+ ('koncert|nauka piosenek', 'M14 30V9l20-5v22M14 15l20-5M14 30a5 4 0 1 1-10 0 5 4 0 1 1 10 0Zm20-4a5 4 0 1 1-10 0 5 4 0 1 1 10 0Z'),
+ ('degustacja win', 'M12 4h16l2 10a10 10 0 1 1-20 0ZM10 14h20M20 24v12m-7 0h14'),
+ ('holi', 'M4 36l7-21 14 14ZM9 23l8 9M18 14q0-8 6-10m1 18 11-2M23 16l6-6M9 6v3m24 19v4M31 4h4'),
+ ('poznawanie zasad', 'M36 20a16 16 0 1 1-32 0 16 16 0 1 1 32 0Zm-9 0a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM9 9l6 6m10 10 6 6M9 31l6-6m10-10 6-6'),
+ ('wycieczka do helu', 'M11 35l4-20h10l4 20ZM12 14h16L20 6ZM17 14v-5m6 5v-5M14 21h12m-13 7h14M3 9l6 2m22 0 6-2'),
+ ('możliwość wizyty w fokarium', 'M7 17Q5 4 15 9q5-3 10 0 10-5 8 8c0 22-26 22-26 0ZM14 16h1m10 0h1m-9 5h6l-3 3ZM13 23 3 21m10 5L3 28m24-5 10-2m-10 5 10 2'),
+ ('zajęcia o ekologii', 'M10 31C-1 12 25 10 34 4c0 19-4 35-24 27ZM5 36l21-21M15 26V16m3 7h10'),
+ ('wycieczki edukacyjne|hiszpański', 'M20 11Q12 5 3 8v23q9-3 17 3 8-6 17-3V8q-9-3-17 3v23M8 15l7 2m-7 5 7 2m10-7 7-2m-7 9 7-2'),
+]
+
+def activity_icon(label):
+ for pattern,path in ACTIVITY_RULES:
+  if re.match(pattern,label,re.I):return path
+ return JASTARNIA_ACTIVITY_ICONS['Gry i aktywności integracyjne']
+
 def copy(blocks, activity_icons=None):
  out='';inlist=False
  for b in blocks:
@@ -242,7 +295,13 @@ def gallery(route,keys,label='#longwavefamilyvibes',ident='galeria'):
  return f'<section class="brief-gallery" id="{ident}"><div class="wrap brief-gallery-head"><div><h2>{E(label)}</h2></div><div class="brief-gallery-controls" hidden><button type="button" data-gallery-prev aria-label="Poprzednie zdjęcia" aria-controls="{ident}-track">{ARROW}</button><button type="button" data-gallery-next aria-label="Następne zdjęcia" aria-controls="{ident}-track">{ARROW}</button></div></div><div class="brief-photo-track" id="{ident}-track" tabindex="0" role="region" aria-label="{E(label)}">'+''.join('<figure>'+image(route,k)+'</figure>' for k in keys)+'</div></section>'
 def section(route,s,i):
  ident=s.get('id','sekcja-'+str(i));kind=s['kind']
- icons={'wyjazdy/lazy':LAZY_ACTIVITY_ICONS, 'wyjazdy/jastarnia':JASTARNIA_ACTIVITY_ICONS, 'wyjazdy/rodos':RODOS_ACTIVITY_ICONS}.get(route) if ident=='atrakcje' else None
+ icons=None
+ if ident=='atrakcje' or s['title'].upper().startswith('ATRAKCJE'):
+  icons={**LAZY_ACTIVITY_ICONS,**JASTARNIA_ACTIVITY_ICONS,**RODOS_ACTIVITY_ICONS}
+  for b in s['blocks']:
+   if b['type']=='li':
+    label=b['text'].partition(' – ')[0]
+    if label not in icons:icons[label]=activity_icon(label)
  content=copy(s['blocks'],icons)
  heading=f'<h2>{E(s["title"])}</h2>'
  if not s["blocks"] and not s.get("image"):return f'<section class="brief-statement wrap" id="{ident}">{heading}</section>'
