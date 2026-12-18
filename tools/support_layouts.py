@@ -41,7 +41,8 @@ def render_support(p, hero, photo, pill, arrow):
  elif kind=='contact':
   body+='<section class="wrap contact-channels" id="szczegoly" aria-label="Kontakt LONGWAVE">'
   for label,value,url in p['channels']:
-   body+=f'<a href="{E(url)}"><strong>{E(label)}</strong><span>{E(value)}{arrow}</span></a>'
+   badge='<span class="contact-link-icon"><svg class="link-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 7 0 0 1 16 0v2"/></svg></span>' if url.startswith('https://') else ''
+   body+=f'<a href="{E(url)}">{badge}<strong>{E(label)}</strong><span>{E(value)}{arrow}</span></a>'
   body+='</section>'
  elif kind=='answers':
   body+='<section class="wrap section answer-guide" id="szczegoly"><aside class="answer-aside">'+heading(p['heading'],'Przewodnik przed wyjazdem')+image('portrait',caption=False)+'<nav aria-label="Kategorie pytań"><a href="#faq-wyjazdy">Wyjazdy i zapisy '+arrow+'</a><a href="#faq-noclegi">Noclegi '+arrow+'</a><a href="#faq-nowy-spot">Home Spot 2.0 '+arrow+'</a></nav></aside><div class="answer-content"><div class="story-copy">'+paragraphs()+'</div><div id="pytania">'

@@ -49,7 +49,7 @@ main :focus-visible{outline:3px solid var(--accent-sand-ink);outline-offset:5px}
 .contact-channels a{display:flex;flex-direction:column;gap:14px;padding:20px clamp(18px,2vw,40px);min-width:0}
 .contact-channels a+a{border-left:1px solid #0003}
 .contact-channels strong{font-size:clamp(21px,1.9vw,32px);font-weight:800;letter-spacing:-.04em}
-.contact-channels span{display:flex;align-items:center;gap:10px;font-size:clamp(16px,1.2vw,21px);line-height:1.45;overflow-wrap:anywhere;text-wrap:balance}
+.contact-channels a > span:last-child{display:flex;align-items:center;gap:10px;font-size:clamp(16px,1.2vw,21px);line-height:1.45;overflow-wrap:anywhere;text-wrap:balance}
 .contact-channels .icon{flex:none;width:18px;height:18px}
 .contact-channels a:hover span,.contact-channels a:focus-visible span{text-decoration:underline;text-underline-offset:4px}
 .content-layout-contact .content-hero-copy p{text-wrap:balance}
@@ -57,7 +57,7 @@ main :focus-visible{outline:3px solid var(--accent-sand-ink);outline-offset:5px}
  .contact-channels{grid-template-columns:1fr;padding-block:24px}
  .contact-channels a{padding:22px 0;gap:6px}
  .contact-channels a+a{border-left:0;border-top:1px solid #0003}
- .contact-channels span{justify-content:space-between}
+ .contact-channels a > span:last-child{justify-content:space-between}
 }
 @media (scripting: none) and (min-width: 1001px){
  .content-layout-contact .nav-shell > .nav-toggle{min-width:0;flex:1}
