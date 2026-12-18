@@ -738,3 +738,13 @@ body main .brief-topic-card[data-disclosure] .brief-topic-body {
 .stay-reservation iframe { display:block; margin-inline:auto; width:100%; max-width:1100px; height:calc(100vh - 100px); height:calc(100dvh - 100px); min-height:480px; border:0 }
 .stay-reservation > a { display:inline-block; padding:16px; font-size:.875rem; text-decoration:underline; text-underline-offset:3px }
 body.content-page:has(.stay-reservation) > .interior-head { position:relative; background:#000 }
+
+#kalendarz { scroll-margin-top: 110px; }
+.faq-topic .faq-links {display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.faq-topic .faq-links .pill {max-width:100%;height:auto;white-space:normal;text-align:center;padding:12px 16px}
+@media(max-width:520px) {
+  .faq-topic .faq-links .pill {width:100%;justify-content:center}
+}
+@media(max-width:420px) {
+  main:has(#faq .faq-topic) #pierwszy-longwave .wrap h2 {font-size:8vw;max-width:100%}
+}

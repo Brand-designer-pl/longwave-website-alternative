@@ -2054,6 +2054,44 @@
     },
     {
       "route": "wyjazdy/rodos-dla-kazdego",
+      "destinationQuestions": [
+        {
+          "title": "Jak zapisać się na wyjazd LONGWAVE?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wybierz interesujący Cię wyjazd i termin, a następnie kliknij „Sprawdź terminy” lub „Zarezerwuj”. System przeprowadzi Cię przez kolejne etapy rezerwacji w aplikacji LONGWAVE."
+            }
+          ]
+        },
+        {
+          "title": "Gdzie znajdę informacje o swojej rezerwacji?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "W aplikacji LONGWAVE. To tam możesz sprawdzić informacje o swoim wyjeździe oraz dokumenty i płatności powiązane z rezerwacją."
+            }
+          ]
+        },
+        {
+          "title": "Czy można zapisać rodzeństwo lub kilka osób na jeden wyjazd?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tak, możesz zgłosić więcej niż jednego uczestnika. Dostępność miejsc oraz sposób rezerwacji sprawdzisz przy wybranym terminie."
+            }
+          ]
+        },
+        {
+          "title": "Czy uczestnicy są ubezpieczeni?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Zakres ubezpieczenia zależy od rodzaju wyjazdu. Informacje o ochronie, warunkach i zakresie ubezpieczenia udostępniamy w dokumentacji konkretnej oferty."
+            }
+          ]
+        }
+      ],
       "title": "Rodos dla każdego",
       "kicker": "LONGWAVE CAMP 2027 | GRECJA - RODOS | PRASONISI",
       "intro": [
@@ -7187,120 +7225,50 @@
       "sections": [],
       "faq": [
         {
-          "title": "WYJAZDY I REZERWACJE",
-          "questions": [
-            {
-              "title": "Jak zapisać się na wyjazd LONGWAVE?",
-              "blocks": [
-                {
-                  "type": "p",
-                  "text": "Wybierz interesujący Cię wyjazd i termin, a następnie kliknij „Sprawdź terminy” lub „Zarezerwuj”. System przeprowadzi Cię przez kolejne etapy rezerwacji w aplikacji LONGWAVE."
-                }
-              ]
-            },
-            {
-              "title": "Czy muszę zakładać konto, żeby zobaczyć ofertę?",
-              "blocks": [
-                {
-                  "type": "p",
-                  "text": "Nie! Wszystkie oferty, terminy i najważniejsze informacje możesz przeglądać bez logowania. Konto jest potrzebne do obsługi rezerwacji i dokumentów."
-                }
-              ]
-            },
-            {
-              "title": "Gdzie znajdę informacje o swojej rezerwacji?",
-              "blocks": [
-                {
-                  "type": "p",
-                  "text": "W aplikacji LONGWAVE. To tam możesz sprawdzić informacje o swoim wyjeździe oraz dokumenty i płatności powiązane z rezerwacją."
-                }
-              ]
-            },
-            {
-              "title": "Czy można zapisać rodzeństwo lub kilka osób na jeden wyjazd?",
-              "blocks": [
-                {
-                  "type": "p",
-                  "text": "Tak, możesz zgłosić więcej niż jednego uczestnika. Dostępność miejsc oraz sposób rezerwacji sprawdzisz przy wybranym terminie."
-                }
-              ]
-            },
-            {
-              "title": "Co jeśli na wyjazd nie ma już miejsc?",
-              "blocks": [
-                {
-                  "type": "p",
-                  "text": "Najlepiej skontaktuj się z nami. Sprawdzimy, czy dostępny jest inny termin lub podobny wyjazd."
-                }
-              ]
-            },
-            {
-              "title": "Czy można zrezygnować z wyjazdu?",
-              "blocks": [
-                {
-                  "type": "p",
-                  "text": "Tak, możliwość i warunki rezygnacji określa umowa oraz regulamin danego wyjazdu. Przed rezerwacją warto zapoznać się z obowiązującymi zasadami."
-                }
-              ]
-            }
-          ]
-        },
-        {
           "title": "OBOZY DLA DZIECI I MŁODZIEŻY",
           "questions": [
             {
-              "title": "Od jakiego wieku można pojechać na LONGWAVE CAMP?",
+              "title": "Od jakiego wieku dziecko może pojechać na obóz lub kolonie LONGWAVE?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "To zależy od wybranego campu! Organizujemy wyjazdy dla różnych grup wiekowych  między innymi 7–15 lat, 10+ czy 14+."
-                },
-                {
-                  "type": "p",
-                  "text": "Przy każdej ofercie znajdziesz informację, dla jakiego wieku przeznaczony jest dany wyjazd."
+                  "text": "Nasze obozy i kolonie nad morzem w Jastarni, Łazach i Dąbkach przeznaczone są dla dzieci i młodzieży w wieku 7–15 lat. Organizujemy również zagraniczne wyjazdy młodzieżowe do Grecji dla uczestników 14+. Dokładne wymagania wiekowe znajdziesz w opisie każdego wyjazdu."
                 }
               ]
             },
             {
-              "title": "Czy dziecko może jechać na obóz pierwszy raz?",
+              "title": "Czy LONGWAVE CAMP to dobry wybór na pierwszy obóz dziecka?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Oczywiście! Na naszych campach spotykają się zarówno doświadczeni obozowicze, jak i osoby, które dopiero zaczynają swoją przygodę z samodzielnymi wyjazdami."
-                },
-                {
-                  "type": "p",
-                  "text": "Wiemy, że pierwszy obóz to duże emocje - zarówno dla dzieci, jak i rodziców. Dlatego stawiamy na kameralne grupy, dobrą integrację i indywidualne podejście."
+                  "text": "Oczywiście! Na naszych campach spotykają się zarówno doświadczeni obozowicze, jak i dzieci, które dopiero rozpoczynają swoją przygodę z samodzielnymi wyjazdami. Stawiamy na kameralne grupy, integrację, indywidualne podejście i wsparcie kadry."
                 }
               ]
             },
             {
-              "title": "Czy dziecko musi umieć pływać na windsurfingu?",
+              "title": "Czy dziecko musi umieć pływać, żeby pojechać na obóz?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Nie! Organizujemy zajęcia zarówno dla początkujących, jak i bardziej zaawansowanych."
-                },
-                {
-                  "type": "p",
-                  "text": "Grupy szkoleniowe dobieramy do wieku i umiejętności uczestników. Szczegółowe wymagania, w tym dotyczące umiejętności pływackich, znajdziesz w ofercie konkretnego turnusu."
+                  "text": "Nie! Umiejętność pływania nie jest ogólnym warunkiem uczestnictwa w naszych obozach. W przypadku poszczególnych aktywności wodnych obowiązują zasady bezpieczeństwa i wymagania odpowiednie do rodzaju zajęć."
                 }
               ]
             },
             {
-              "title": "Czy dziecko może pojechać samo, bez znajomych?",
+              "title": "Czy dziecko musi mieć doświadczenie w windsurfingu?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Jasne! Wielu uczestników przyjeżdża do nas pierwszy raz i nikogo jeszcze nie zna."
-                },
+                  "text": "Nie! Nasze szkolenia windsurfingowe przeznaczone są zarówno dla osób początkujących, jak i bardziej zaawansowanych. Każdy może rozwijać swoje umiejętności we własnym tempie."
+                }
+              ]
+            },
+            {
+              "title": "Czy dziecko może pojechać na obóz bez znajomych?",
+              "blocks": [
                 {
                   "type": "p",
-                  "text": "Właśnie dlatego tak ważne są dla nas gry integracyjne, wspólne aktywności i atmosfera, w której każdy może poczuć się częścią ekipy."
-                },
-                {
-                  "type": "p",
-                  "text": "Bardzo często to właśnie na campach zaczynają się przyjaźnie na długie lata!"
+                  "text": "Jasne! Wielu uczestników przyjeżdża do nas po raz pierwszy i nikogo jeszcze nie zna. Wspólne aktywności, gry integracyjne i sport pomagają nawiązywać nowe znajomości. Bardzo często to właśnie na campach zaczynają się przyjaźnie na długie lata!"
                 }
               ]
             },
@@ -7309,24 +7277,43 @@
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Stawiamy na kameralne wyjazdy, które pozwalają nam lepiej poznać uczestników i zadbać o komfort każdego z nich."
-                },
-                {
-                  "type": "p",
-                  "text": "Dokładna liczba miejsc zależy od lokalizacji i charakteru campu."
+                  "text": "Stawiamy na kameralne obozy, dzięki którym możemy lepiej poznać uczestników i zadbać o ich indywidualne potrzeby. Dokładna liczba uczestników zależy od lokalizacji i charakteru wyjazdu."
                 }
               ]
             },
             {
-              "title": "Czy uczestnicy są pod opieką przez cały wyjazd?",
+              "title": "Czy dzieci są pod opieką kadry przez cały obóz?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Na obozach dla dzieci i młodzieży zapewniamy opiekę kadry zgodnie z programem i zasadami danego turnusu."
-                },
+                  "text": "Podczas obozów dla dzieci i młodzieży zapewniamy opiekę kadry wypoczynku zgodnie z obowiązującymi przepisami i zasadami danego turnusu. Wychowawcy i kierownik wspierają uczestników oraz dbają o organizację codziennych aktywności."
+                }
+              ]
+            },
+            {
+              "title": "Gdzie LONGWAVE organizuje obozy dla dzieci nad morzem?",
+              "blocks": [
                 {
                   "type": "p",
-                  "text": "Nasi wychowawcy i kierownik są obecni podczas wyjazdu, wspierają uczestników i dbają o organizację codziennych aktywności."
+                  "text": "Nasze obozy w Polsce organizujemy w Jastarni, Łazach i Dąbkach. Każda lokalizacja ma swój wyjątkowy charakter – od windsurfingu na Półwyspie Helskim, przez wodne atrakcje i aquapark w Łazach, aż po obozy sportowe z nauką hiszpańskiego w Dąbkach. Organizujemy również wyjazdy młodzieżowe na Rodos."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Jastarnia",
+                  "target": "wyjazdy/jastarnia/"
+                },
+                {
+                  "label": "Łazy",
+                  "target": "wyjazdy/lazy/"
+                },
+                {
+                  "label": "Dąbki",
+                  "target": "wyjazdy/dabki/"
+                },
+                {
+                  "label": "Grecja – Rodos",
+                  "target": "wyjazdy/rodos/"
                 }
               ]
             }
@@ -7340,11 +7327,7 @@
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Tak. LONGWAVE prowadzi działalność organizatora turystyki. Dbamy nie tylko o program wyjazdów, ale również o ich stronę organizacyjną i formalną."
-                },
-                {
-                  "type": "p",
-                  "text": "Więcej informacji znajdziesz w zakładce „Bezpieczeństwo”."
+                  "text": "Tak! LONGWAVE prowadzi działalność organizatora turystyki. Dbamy zarówno o program naszych obozów i wyjazdów, jak i ich stronę organizacyjną oraz formalną."
                 }
               ]
             },
@@ -7353,63 +7336,144 @@
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Obozy dziecięce podlegające obowiązkowi zgłoszenia organizujemy zgodnie z wymaganymi procedurami i zgłaszamy do właściwego kuratorium oświaty."
-                },
-                {
-                  "type": "p",
-                  "text": "Informacje o zgłoszonych turnusach można sprawdzić w oficjalnej Bazie Wypoczynku."
+                  "text": "Tak. Organizowany przez nas wypoczynek dzieci i młodzieży podlegający obowiązkowi zgłoszenia zgłaszamy do właściwego kuratorium oświaty."
                 }
               ]
             },
             {
-              "title": "Czy uczestnicy są ubezpieczeni?",
+              "title": "Jak sprawdzić organizatora kolonii i obozów dla dzieci?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Zakres ubezpieczenia zależy od rodzaju wyjazdu. Informacje o ochronie, warunkach i zakresie ubezpieczenia udostępniamy w dokumentacji konkretnej oferty."
+                  "text": "Informacje o zgłoszonym wypoczynku można sprawdzić w oficjalnej Bazie Wypoczynku Ministerstwa Edukacji. W przypadku organizatorów turystyki warto również sprawdzić wpis do odpowiedniej ewidencji oraz wymagane zabezpieczenia finansowe. Więcej informacji o LONGWAVE znajdziesz w zakładce Kadra i bezpieczeństwo.",
+                  "safetyLink": true
                 }
               ]
             },
             {
-              "title": "Jak wygląda kontakt dziecka z rodzicami?",
+              "title": "Czy uczestnicy obozów są ubezpieczeni?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Na obozach LONGWAVE CAMP dla dzieci i młodzieży telefony komórkowe udostępniamy raz dziennie na godzinę."
-                },
-                {
-                  "type": "p",
-                  "text": "Chcemy, żeby uczestnicy mieli jak najwięcej czasu na wspólne aktywności, nowe znajomości i odpoczynek od ekranów."
-                },
-                {
-                  "type": "p",
-                  "text": "Ważne sprawy nie muszą jednak czekać do wyznaczonej godziny - rodzice mogą kontaktować się z kierownikiem lub wychowawcami."
+                  "text": "Szczegółowe informacje dotyczące zakresu ubezpieczenia, warunków ochrony i sum ubezpieczenia znajdziesz w dokumentacji konkretnego wyjazdu."
                 }
               ]
             },
             {
-              "title": "Co jeśli dziecko zatęskni za domem?",
+              "title": "Czy dzieci mogą korzystać z telefonów podczas obozu?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "To zupełnie naturalne, szczególnie podczas pierwszego samodzielnego wyjazdu."
+                  "text": "Na LONGWAVE CAMP uczestnicy mają godzinę dziennie na korzystanie z telefonów i kontakt z bliskimi. Pozostały czas przeznaczamy na sport, wspólne przygody i budowanie relacji."
                 },
                 {
                   "type": "p",
-                  "text": "Rozmawiamy z uczestnikami, pomagamy im odnaleźć się w grupie i wspieramy w trudniejszych momentach. Jeśli sytuacja tego wymaga, kontaktujemy się z rodzicami."
+                  "text": "W ważnych sprawach rodzice mogą kontaktować się bezpośrednio z kierownikiem obozu lub wychowawcami."
                 }
               ]
             },
             {
-              "title": "Co jeśli dziecko ma alergię, przyjmuje leki lub ma szczególne potrzeby?",
+              "title": "Co jeśli dziecko zatęskni za domem podczas obozu?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Koniecznie poinformuj nas o tym przed wyjazdem i uzupełnij wymagane dokumenty."
-                },
+                  "text": "To zupełnie naturalne, szczególnie podczas pierwszego samodzielnego wyjazdu. Rozmawiamy z uczestnikami, wspieramy ich w trudniejszych momentach i pomagamy odnaleźć się w grupie. Jeśli sytuacja tego wymaga, kontaktujemy się z rodzicami."
+                }
+              ]
+            },
+            {
+              "title": "Czy dziecko z alergią lub przyjmujące leki może pojechać na obóz?",
+              "blocks": [
                 {
                   "type": "p",
-                  "text": "Zależy nam na poznaniu potrzeb każdego uczestnika i wcześniejszym ustaleniu, jakie warunki możemy zapewnić."
+                  "text": "Skontaktuj się z nami przed rezerwacją i przekaż informacje dotyczące zdrowia, alergii, przyjmowanych leków oraz szczególnych potrzeb dziecka. Wspólnie ustalimy, jakie warunki możemy zapewnić podczas wybranego obozu."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "WYJAZDY, REZERWACJE I PŁATNOŚCI",
+          "questions": [
+            {
+              "title": "Jak zapisać dziecko na obóz LONGWAVE lub zarezerwować wyjazd?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "Wybierz interesujący Cię wyjazd i termin, a następnie kliknij „Zarezerwuj”. Aplikacja LONGWAVE przeprowadzi Cię przez kolejne etapy rezerwacji."
+                }
+              ],
+              "links": [
+                {
+                  "label": "Aplikacja LONGWAVE",
+                  "target": "https://app.longwaveboards.com/"
+                },
+                {
+                  "label": "Kalendarz obozów i wyjazdów",
+                  "target": "#kalendarz"
+                }
+              ]
+            },
+            {
+              "title": "Czy muszę zakładać konto, żeby zobaczyć ofertę?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "Nie! Oferty, terminy i najważniejsze informacje możesz przeglądać bez logowania. Konto jest potrzebne do obsługi rezerwacji i dokumentów."
+                }
+              ]
+            },
+            {
+              "title": "Gdzie znajdę informacje o swojej rezerwacji?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "W aplikacji LONGWAVE. To tam znajdziesz informacje dotyczące wyjazdu oraz dokumenty i płatności związane z Twoją rezerwacją."
+                }
+              ]
+            },
+            {
+              "title": "Ile kosztują obozy i kolonie dla dzieci nad morzem?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "Cena zależy od lokalizacji, terminu, programu i zakresu świadczeń. Aktualne ceny obozów LONGWAVE znajdziesz przy poszczególnych turnusach wraz z informacją o tym, co obejmuje cena wyjazdu."
+                }
+              ]
+            },
+            {
+              "title": "Czy można zapisać rodzeństwo lub kilka osób na jeden wyjazd?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "Tak! Możesz zgłosić więcej niż jednego uczestnika. Dostępność miejsc oraz sposób rezerwacji sprawdzisz przy wybranym terminie."
+                }
+              ]
+            },
+            {
+              "title": "Co jeśli na wybrany obóz nie ma już miejsc?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "Skontaktuj się z nami! Sprawdzimy, czy dostępny jest inny termin lub podobny wyjazd."
+                }
+              ]
+            },
+            {
+              "title": "Czy można połączyć dwa turnusy obozów LONGWAVE?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "Jeden tydzień to za mało? Możesz zaplanować więcej niż jeden turnus, również w różnych lokalizacjach. Skontaktuj się z nami przed rezerwacją, aby ustalić szczegóły organizacyjne."
+                }
+              ]
+            },
+            {
+              "title": "Czy można zrezygnować z obozu lub wyjazdu?",
+              "blocks": [
+                {
+                  "type": "p",
+                  "text": "Tak. Szczegółowe warunki rezygnacji oraz związane z nią rozliczenia określają umowa, regulamin wyjazdu i obowiązujące przepisy. Zapoznaj się z nimi przed dokonaniem rezerwacji."
                 }
               ]
             }
@@ -7419,49 +7483,29 @@
           "title": "PROGRAM, ZAKWATEROWANIE I WYŻYWIENIE",
           "questions": [
             {
-              "title": "Jak wygląda przykładowy dzień na obozie?",
+              "title": "Jak wygląda przykładowy dzień na obozie LONGWAVE?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Każdy camp ma swój charakter i program."
-                },
-                {
-                  "type": "p",
-                  "text": "Zazwyczaj dzień łączy aktywności sportowe, warsztaty, wspólne posiłki, odpoczynek i wieczorne integracje."
-                },
-                {
-                  "type": "p",
-                  "text": "Przykładowy harmonogram znajdziesz na stronie wybranego wyjazdu."
+                  "text": "Każdy camp ma swój wyjątkowy charakter. Nasze dni łączą aktywności sportowe, warsztaty kreatywne, wspólne posiłki, odpoczynek i wieczorne integracje. Przykładowy harmonogram znajdziesz na stronie wybranego obozu."
                 }
               ]
             },
             {
-              "title": "Co robicie, kiedy nie ma wiatru?",
+              "title": "Co robicie na obozie, kiedy nie ma wiatru lub pogoda nie pozwala na zajęcia na wodzie?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Na nudę nie ma czasu!"
-                },
-                {
-                  "type": "p",
-                  "text": "W zależności od campu przygotowujemy SUP-y, kajaki, skimboard, rowery, warsztaty DIY, trickboard, gry integracyjne i mnóstwo innych aktywności."
-                },
-                {
-                  "type": "p",
-                  "text": "Program zawsze dopasowujemy do pogody i warunków."
+                  "text": "Na nudę nie ma czasu! W zależności od lokalizacji i warunków realizujemy alternatywne aktywności sportowe, warsztaty kreatywne, gry integracyjne i inne zajęcia. Program dostosowujemy do aktualnej pogody i bezpieczeństwa uczestników."
                 }
               ]
             },
             {
-              "title": "Czy potrzebny jest własny sprzęt do sportów wodnych?",
+              "title": "Czy dziecko musi mieć własny sprzęt do windsurfingu?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Sprzęt potrzebny do zaplanowanych szkoleń zazwyczaj zapewniany w ramach programu obozu."
-                },
-                {
-                  "type": "p",
-                  "text": "Wyjątkiem mogą być wyjazdy zagraniczne, w których wypożyczenie sprzętu stanowi osobny koszt. Szczegóły znajdziesz przy konkretnej ofercie."
+                  "text": "Sprzęt potrzebny do podstawowych szkoleń na naszych krajowych obozach windsurfingowych zapewniamy w ramach programu. W przypadku dodatkowych aktywności i wyjazdów zagranicznych mogą obowiązywać inne zasady. Szczegóły znajdziesz w opisie wyjazdu."
                 }
               ]
             },
@@ -7470,72 +7514,61 @@
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Na dziecięcych campach wyżywienie jest zazwyczaj częścią pakietu."
-                },
-                {
-                  "type": "p",
-                  "text": "Liczba posiłków, sposób ich serwowania i dostępne opcje dietetyczne zależą od lokalizacji. Wszystkie informacje podajemy w opisie wyjazdu."
+                  "text": "Informacje dotyczące wyżywienia, liczby posiłków i dostępnych opcji dietetycznych znajdziesz na stronie konkretnego obozu. Jeśli dziecko ma specjalne wymagania żywieniowe, skontaktuj się z nami przed rezerwacją."
                 }
               ]
             },
             {
-              "title": "Co należy spakować na obóz?",
+              "title": "Co spakować dziecku na obóz lub kolonie nad morzem?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Przed wyjazdem otrzymasz listę najważniejszych rzeczy do zabrania."
+                  "text": "Wygodne ubrania sportowe, strój kąpielowy, ręczniki, nakrycie głowy, krem z filtrem UV, odzież przeciwdeszczową, obuwie sportowe i rzeczy osobiste."
                 },
                 {
                   "type": "p",
-                  "text": "Dokładne wyposażenie zależy od programu. Na obozy nad morzem na pewno przydadzą się wygodne ubrania, strój kąpielowy, ochrona przeciwsłoneczna i rzeczy do aktywności na świeżym powietrzu."
+                  "text": "Przed wyjazdem otrzymasz szczegółową listę rzeczy do zabrania, dopasowaną do programu wybranego obozu."
                 }
               ]
             },
             {
-              "title": "Czy zapewniacie transport na obozy?",
+              "title": "Czy LONGWAVE zapewnia transport na obozy?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "To zależy od wyjazdu."
-                },
-                {
-                  "type": "p",
-                  "text": "Na niektórych turnusach dojazd odbywa się we własnym zakresie, a na innych transport jest częścią pakietu. Informację znajdziesz w sekcji „Cena obejmuje / nie obejmuje”."
+                  "text": "To zależy od wybranego wyjazdu. Informacje dotyczące transportu, dojazdu we własnym zakresie oraz ewentualnych dodatkowych kosztów znajdziesz w opisie konkretnej oferty."
                 }
               ]
             }
           ]
         },
         {
-          "title": "WYJAZDY RODZINNE I ZAGRANICZNE",
+          "title": "WYJAZDY DLA DOROSŁYCH I RODZIN",
           "questions": [
             {
               "title": "Czy LONGWAVE organizuje wyjazdy również dla dorosłych?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Oczywiście!"
-                },
-                {
-                  "type": "p",
-                  "text": "Organizujemy nie tylko obozy dla dzieci i młodzieży, ale również wyjazdy rodzinne, eventy, zagraniczne campy, festiwale i rejsy."
-                },
-                {
-                  "type": "p",
-                  "text": "Każdy znajdzie coś dla siebie!"
+                  "text": "Oczywiście! Organizujemy aktywne wyjazdy windsurfingowe i wingfoil na Rodos, rejsy żeglarskie w Chorwacji oraz rodzinny Festiwal LONGWAVE. Możesz wyjechać samodzielnie, z partnerem, przyjaciółmi lub rodziną."
                 }
               ]
             },
             {
-              "title": "Czy trzeba mieć doświadczenie w sportach wodnych, żeby pojechać do Grecji?",
+              "title": "Czy trzeba mieć doświadczenie w sportach wodnych, żeby pojechać na Rodos?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Nie. Na nasze wyjazdy na Prasonisi zapraszamy zarówno osoby początkujące, jak i bardziej zaawansowane."
-                },
+                  "text": "Nie! Na nasze wyjazdy na Prasonisi zapraszamy zarówno osoby początkujące, jak i bardziej zaawansowane. Współpracujemy z polskimi instruktorami, a grupy szkoleniowe dobieramy według umiejętności."
+                }
+              ]
+            },
+            {
+              "title": "Czy młodzież może pojechać na obóz do Grecji bez rodziców?",
+              "blocks": [
                 {
                   "type": "p",
-                  "text": "Współpracujemy z polskimi instruktorami, a grupy szkoleniowe dobieramy według umiejętności."
+                  "text": "Tak! Nasze wyjazdy młodzieżowe na Rodos przeznaczone są dla uczestników od 14. roku życia. Szczegółowe informacje organizacyjne i warunki udziału znajdziesz w opisie wyjazdu."
                 }
               ]
             },
@@ -7544,24 +7577,16 @@
               "blocks": [
                 {
                   "type": "p",
-                  "text": "To zależy od rodzaju wyjazdu."
-                },
-                {
-                  "type": "p",
-                  "text": "Na festiwalu „Łączymy Pokolenia” mile widziane są całe rodziny, również z najmłodszymi uczestnikami. W przypadku pozostałych wyjazdów rodzinnych obowiązują zasady określone w danej ofercie."
+                  "text": "Na Festiwalu LONGWAVE mile widziane są całe rodziny, również z najmłodszymi uczestnikami. W przypadku pozostałych wyjazdów zasady udziału dzieci zależą od charakteru konkretnej oferty."
                 }
               ]
             },
             {
-              "title": "Czy na rejs LONGWAVE trzeba mieć doświadczenie żeglarskie?",
+              "title": "Czy na rejs żeglarski w Chorwacji trzeba mieć doświadczenie?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Nie! Rejsy prowadzone są przez skippera, dlatego możesz dołączyć również wtedy, gdy będzie to Twoja pierwsza przygoda pod żaglami."
-                },
-                {
-                  "type": "p",
-                  "text": "Wystarczy otwartość na nowe doświadczenia i chęć spędzenia czasu na wodzie."
+                  "text": "Nie! Nasze rejsy prowadzone są przez skippera, dlatego możesz dołączyć również wtedy, gdy będzie to Twoja pierwsza przygoda pod żaglami. Najważniejsza jest otwartość na nowe doświadczenia i chęć spędzenia czasu na wodzie."
                 }
               ]
             }
@@ -7575,45 +7600,34 @@
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Tak! HOME SPOT to również baza noclegowa dla gości indywidualnych."
-                },
-                {
-                  "type": "p",
-                  "text": "Możesz przyjechać wypocząć, korzystać z uroków Półwyspu Helskiego i spędzać czas po swojemu."
+                  "text": "Tak! Nasze domki w Jastarni na kempingu Molo Surf dostępne są również dla gości indywidualnych, w zależności od terminu i dostępności."
                 }
               ]
             },
             {
-              "title": "Czy można wynająć HOME SPOT na wyłączność?",
+              "title": "Czy można wynająć LONGWAVE HOME SPOT na wyłączność?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Tak, oferujemy możliwość wynajęcia naszej strefy noclegowej dla grup zorganizowanych, zależnie od terminu i dostępności."
-                },
-                {
-                  "type": "p",
-                  "text": "Możecie samodzielnie przygotować program albo powierzyć nam organizację całego pobytu."
+                  "text": "Tak! Oferujemy możliwość wynajęcia naszej strefy noclegowej dla grup zorganizowanych. Możecie samodzielnie przygotować program albo powierzyć nam organizację pobytu. Szczegóły ustalamy indywidualnie."
                 }
               ]
             },
             {
-              "title": "Czy LONGWAVE może zorganizować wyjazd firmowy lub prywatny event?",
+              "title": "Czy LONGWAVE organizuje wyjazdy firmowe i integracyjne?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Jasne!"
-                },
+                  "text": "Jasne! Organizujemy wyjazdy firmowe, integracje, warsztaty, wydarzenia sportowe i wyjazdy dla grup. Możemy zająć się organizacją od A do Z, wesprzeć Was w wybranych elementach lub udostępnić bazę noclegową."
+                }
+              ]
+            },
+            {
+              "title": "Czy LONGWAVE organizuje zielone szkoły nad morzem?",
+              "blocks": [
                 {
                   "type": "p",
-                  "text": "Organizujemy wyjazdy firmowe, integracje, warsztaty, wydarzenia sportowe i wyjazdy dla społeczności."
-                },
-                {
-                  "type": "p",
-                  "text": "Możemy zająć się wszystkim od A do Z, pomóc Wam w wybranych elementach albo po prostu udostępnić bazę noclegową."
-                },
-                {
-                  "type": "p",
-                  "text": "Nie ograniczamy się do Jastarni - działamy również w innych lokalizacjach w Polsce i za granicą."
+                  "text": "Tak! Organizujemy zielone szkoły w Jastarni, łącząc aktywności sportowe, edukację, integrację klasy i odkrywanie Półwyspu Helskiego. Program dopasowujemy do wieku uczestników oraz potrzeb grupy."
                 }
               ]
             },
@@ -7640,28 +7654,16 @@
               "blocks": [
                 {
                   "type": "p",
-                  "text": "To ludzie, których łączą sport, natura, podróże, nowe zajawki i wspólne doświadczenia."
-                },
-                {
-                  "type": "p",
-                  "text": "Uczestnicy obozów, rodziny, przyjaciele, instruktorzy i wszyscy, którzy razem z nami tworzą tę historię!"
+                  "text": "To ludzie, których łączą sport, natura, podróże, nowe zajawki i wspólne doświadczenia. Uczestnicy obozów, rodziny, przyjaciele, instruktorzy i wszyscy, którzy razem z nami tworzą tę historię!"
                 }
               ]
             },
             {
-              "title": "Jak dołączyć do Programu Liderskiego?",
+              "title": "Jak dołączyć do Programu Liderskiego LONGWAVE?",
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Program przeznaczony jest dla absolwentów LONGWAVE CAMP od 14. roku życia."
-                },
-                {
-                  "type": "p",
-                  "text": "Jeśli znasz już nasze wyjazdy i chcesz poznać organizację obozów od drugiej strony, skontaktuj się z nami."
-                },
-                {
-                  "type": "p",
-                  "text": "Opowiemy Ci o możliwościach, wymaganiach i dostępnych terminach."
+                  "text": "Program przeznaczony jest dla absolwentów LONGWAVE CAMP od 14. roku życia. Jeśli znasz już nasze wyjazdy i chcesz poznać organizację obozów od drugiej strony, skontaktuj się z nami. Opowiemy Ci o możliwościach, wymaganiach i dostępnych terminach."
                 }
               ]
             },
@@ -7670,11 +7672,7 @@
               "blocks": [
                 {
                   "type": "p",
-                  "text": "Nie. Staż liderski to etap rozwojowy, podczas którego poznajesz organizację obozu i realizujesz zadania pod nadzorem kadry."
-                },
-                {
-                  "type": "p",
-                  "text": "Praca wychowawcy lub kierownika wymaga spełnienia osobnych wymagań prawnych i zdobycia odpowiednich kwalifikacji."
+                  "text": "Nie. Staż liderski to etap rozwojowy, podczas którego poznajesz organizację obozu i realizujesz zadania pod nadzorem kadry. Uczestnicy niepełnoletni nie zastępują wychowawców i nie sprawują samodzielnej opieki nad dziećmi. Praca wychowawcy lub kierownika wymaga spełnienia odpowiednich warunków prawnych."
                 }
               ]
             }

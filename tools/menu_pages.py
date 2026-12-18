@@ -281,6 +281,9 @@ def copy(blocks, activity_icons=None, route=None):
     for item in b['items'])+'</ul>'
    continue
   tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
+  if b.get('safetyLink') and route:
+   label='Kadra i&nbsp;bezpieczeństwo'
+   text=text.replace(label, f'<a href="{href(route,"o-longwave/bezpieczenstwo/")}"><u>{label}</u></a>')
   if b.get('linkHomeSpot') and route:
    target=href(route,'noclegi/home-spot-jastarnia/')
    text=text.replace('LONGWAVE HOME SPOT',f'<a href="{E(target)}"><strong><u>LONGWAVE HOME SPOT</u></strong></a>',1)
@@ -526,8 +529,13 @@ def booking_markup(route,p,terms,phone):
  elif p.get('bookingHeading'):
   intro='<h2 class="rodos-terms-title">'+E(p['bookingHeading'])+'</h2><p><strong>'+E(p['bookingLead'])+'</strong><br>'+E(p['bookingText'])+'</p>'
  return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main">'+intro+'<div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app">'+phone.replace('src="../assets/', 'src="'+prefix(route)+'../assets/')+'<p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji',booking_url)+'</aside></section>'
-def faq_markup(groups):
- return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join('<details><summary>'+E(q['title'])+'</summary><div class="brief-details-body">'+copy(q['blocks'])+'</div></details>' for q in g['questions'])+'</section>' for g in groups)
+def faq_markup(groups,route=None):
+ def question(q):
+  content=copy(q['blocks'],route=route)
+  if route and q.get('links'):
+   content+='<div class="faq-links">'+''.join(button(route,x['label'],x['target']) for x in q['links'])+'</div>'
+  return f'<details><summary>{E(q["title"])}</summary><div class="brief-details-body">{content}</div></details>'
+ return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join(question(q) for q in g['questions'])+'</section>' for g in groups)
 def booking_page(mod):
  route='noclegi/rezerwuj'
  url='https://app.longwaveboards.com/lodging/index.html?oferta=home-spot'
@@ -609,7 +617,7 @@ def build():
    anchor=f' id="{intro_id}"' if intro_id else ''
    body+='<section class="wrap brief-intro"'+anchor+'>'+copy(p['intro'])+'</section>'
   if p['features']:body+=feature_cards(p['features'],r)
-  if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'])+'</div>'
+  if p.get('faq'):body+='<div id="faq">'+faq_markup(p['faq'],r)+'</div>'
   values_after=p.get('valuesAfter')
   reel_key=p.get('reelsKey')
   clips=reels.get(reel_key,[])
@@ -640,7 +648,7 @@ def build():
    body+='<aside class="brief-promo"><a href="https://app.longwaveboards.com/#oferty"><span>'+message+'</span>'+3*('<span aria-hidden="true">'+message+'</span>')+'</a></aside>'
   if p.get('destinationLayout'):body+=booking_markup(r,p,terms,phone)
   if p.get('destinationFaq'):
-   questions=p.get('sailingFaq') or (faq[0]['questions'] if p.get('camp') else [q for g in faq for q in g['questions'] if any(x in q['title'].casefold() for x in ['zapisa','rezerw','ubezpie','płatno'])][:4])
+   questions=p.get('destinationQuestions') or p.get('sailingFaq') or (faq[0]['questions'] if p.get('camp') else [q for g in faq for q in g['questions'] if any(x in q['title'].casefold() for x in ['zapisa','rezerw','ubezpie','płatno'])][:4])
    group={'title':p.get('faqTitle','FAQ — WARTO WIEDZIEĆ'),'questions':questions}
    if r=='wyjazdy/lazy':
     group=json.loads((ROOT/'sources/lazy-faq.json').read_text())

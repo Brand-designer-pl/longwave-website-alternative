@@ -118,6 +118,7 @@ def prepare():
    text=re.sub(r'<script defer src="[^"]*disclosures\.js\?v=[^"]+"></script>','',text)
    text=text.replace('</head>',f'<script defer src="{depth}disclosures.js?v={disclosure_version}"></script></head>')
   if not route:
+   text=text.replace('<div class="calendar-heading">', '<div class="calendar-heading" id="kalendarz">', 1)
    pattern=r'<a class="pill(?: social-icon-only)?" href="https://www.instagram.com/longwave_boards/"[^>]*>.*?</a>'
    profile_link=re.search(pattern, mod.HEADER_SOURCE.read_text())
    if profile_link:
