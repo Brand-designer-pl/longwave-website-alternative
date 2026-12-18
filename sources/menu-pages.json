@@ -2058,7 +2058,7 @@
       "kicker": "LONGWAVE CAMP 2027 | GRECJA - RODOS | PRASONISI",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "PROGRES DLA DOROSŁYCH I RODZIN"
         },
         {
@@ -2603,7 +2603,7 @@
       "kicker": "LONGWAVE FESTIVAL | VII EDYCJA | 27–30.05.2027",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "ŁĄCZYMY POKOLENIA. W NASZYM STYLU."
         },
         {
@@ -3227,7 +3227,7 @@
       "kicker": "LONGWAVE SAILING 2027 | CHORWACJA | JACHT ŻAGLOWY",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "Złapmy jeszcze trochę lata na Adriatyku!"
         },
         {
@@ -3916,7 +3916,7 @@
       "kicker": "LONGWAVE SAILING 2027 | CHORWACJA | KATAMARAN LAGOON 42",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "Majówka na Adriatyku!"
         },
         {
