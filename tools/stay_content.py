@@ -48,7 +48,7 @@ STORIES = {
 }
 
 TOPICS = {
-    'home-spot': {3: ('map', ((3, 8),)), 4: ('people', ((2, 11),)), 5: ('check', ((0, 6),)), 6: ('minus-circle', ((0, 5),))},
+    'home-spot': {4: ('people', ((2, 11),)), 5: ('check', ((0, 6),)), 6: ('minus-circle', ((0, 5),))},
     'home-spot-2': {
         1: ('home', ()), 4: ('map', ()), 5: ('people', ((2, 8),)), 6: ('info', ((2, 6),)),
         7: ('check', ((0, 5),)), 8: ('minus-circle', ((0, 5),)), 9: ('sun', ()), 10: ('calendar', ()),
@@ -88,37 +88,30 @@ def disclosure(item, symbol, list_ranges=()):
 
 def render_base(route, base, data, photo, pill, rel, booking):
     is_original = base['id'] == 'home-spot'
-    story = []
-    for i, title, lead, action, filename, alt in STORIES[base['id']]:
-        lists = ((1, 3),) if is_original and i == 1 else ((1, 5),) if not is_original and i == 2 else ()
-        copy = rich_copy(base['sections'][i]['paragraphs'], lists)
-        story.append(
-            f'<article class="stay-story-card" id="stay-story-{i}">{photo(route,filename,alt)}'
-            f'<div class="stay-story-copy"><h3>{html.escape(title)}</h3><p>{html.escape(lead)}</p>'
-            f'<details><summary>{html.escape(action)}</summary><div>{copy}</div></details></div></article>'
-        )
+    early = ''
+    if not is_original:
+        cta = pill(route, 'Zaplanuj pobyt', booking)
+        story = []
+        for i, title, lead, action, filename, alt in STORIES[base['id']]:
+            lists = ((1, 5),) if i == 2 else ()
+            copy = rich_copy(base['sections'][i]['paragraphs'], lists)
+            story.append(
+                f'<article class="stay-story-card" id="stay-story-{i}">{photo(route,filename,alt)}'
+                f'<div class="stay-story-copy"><h3>{html.escape(title)}</h3><p>{html.escape(lead)}</p>'
+                f'<details><summary>{html.escape(action)}</summary><div>{copy}</div></details></div></article>'
+            )
 
-    cta = pill(route, 'Zaplanuj pobyt', booking)
-    early = ('<section class="wrap section stay-stories" id="informacje-o-bazie">'
-             f'<div class="stay-story-heading" id="dostepnosc"><div><h2>Poznaj {html.escape(base["title"])}</h2>'
-             '<p><strong>Kemping Molo Surf</strong>, ul. Rybacka 33, Jastarnia.</p></div>'
-             f'{cta}</div><div class="stay-story-grid">'
-             + ''.join(story) + '</div></section>')
+
+        early = ('<section class="wrap section stay-stories" id="informacje-o-bazie">'
+                 f'<div class="stay-story-heading" id="dostepnosc"><div><h2>Poznaj {html.escape(base["title"])}</h2>'
+                 '<p><strong>Kemping Molo Surf</strong>, ul. Rybacka 33, Jastarnia.</p></div>'
+                 f'{cta}</div><div class="stay-story-grid">'
+                 + ''.join(story) + '</div></section>')
 
     topics = ''.join(disclosure(base['sections'][index], icon, ranges)
                      for index, (icon, ranges) in TOPICS[base['id']].items())
     topics += ''.join(disclosure(item, icon) for item, icon in zip(data['shared'], ('board', 'flag')))
     faq = ''.join(disclosure(item, icon) for item, icon in zip(data['faq'], FAQ_ICONS))
-    other = next(item for item in data['bases'] if item['id'] != base['id'])
-    other_route = 'noclegi/home-spot-2-0' if is_original else 'noclegi/home-spot-jastarnia'
-    other_name = 'Home Spot 2.0' if is_original else 'Home Spot Jastarnia'
-    links = (
-        f'<a class="location-card" href="{rel(route, other_route)}">{photo(route, other["image"], "")}'
-        f'<div><h3>{other_name}</h3><p>Kemping Molo Surf, Jastarnia</p></div></a>'
-        f'<a class="location-card" href="{rel(route, "noclegi/apartament-hiszpania")}">'
-        f'{photo(route, "pages/media-a934c48cc963.webp", "")}'
-        '<div><h3>Apartament La Mata</h3><p>Costa Blanca, Hiszpania</p></div></a>'
-    )
     end = (
         '<section class="wrap section stay-topics"><h2>Warto wiedzieć przed przyjazdem</h2>'
         f'<div class="stay-topic-list">{topics}</div></section>'
@@ -126,6 +119,20 @@ def render_base(route, base, data, photo, pill, rel, booking):
         '<div class="faq-intro"><h2 class="camp-faq-title">FAQ</h2><p>Najczęściej zadawane pytania</p>'
         f'{pill(route, "Napisz do nas", "mailto:info@longwaveboards.com")}</div>'
         f'<div class="faq-questions">{faq}</div></section>'
+    )
+    if is_original:
+        return early, end
+    other = next(item for item in data['bases'] if item['id'] != base['id'])
+    other_route = 'noclegi/home-spot-jastarnia'
+    other_name = 'Home Spot Jastarnia'
+    links = (
+        f'<a class="location-card" href="{rel(route, other_route)}">{photo(route, other["image"], "")}'
+        f'<div><h3>{other_name}</h3><p>Kemping Molo Surf, Jastarnia</p></div></a>'
+        f'<a class="location-card" href="{rel(route, "noclegi/apartament-hiszpania")}">'
+        f'{photo(route, "pages/media-a934c48cc963.webp", "")}'
+        '<div><h3>Apartament La Mata</h3><p>Costa Blanca, Hiszpania</p></div></a>'
+    )
+    end += (
         '<section class="wrap section stay-booking"><div><h2>Zaplanuj pobyt</h2>'
         '<p>Sprawdź dostępne terminy i ceny w systemie rezerwacji.</p></div>'
         f'<div class="actions">{cta}{pill(route,"Zapytaj o pobyt grupowy","mailto:info@longwaveboards.com")}</div></section>'
@@ -139,10 +146,9 @@ def install_sections(text, early, end, is_original):
     for marker in ('STAY_STORIES', 'STAY_DETAILS'):
         text = re.sub(rf'<!-- {marker}_START -->.*?<!-- {marker}_END -->', '', text, flags=re.S)
     if is_original:
-        # The full FAQ and reservation block replace their shorter legacy versions.
-        text = re.sub(r'<section class="wrap section (?:contact|location-copy)" id="(?:pytania|dostepnosc)">.*?</section>', '', text, flags=re.S)
-        text = re.sub(r'<section class="wrap section location-end">.*?</section>', '', text, flags=re.S)
-    anchor = 'program' if is_original else 'przestrzen'
+        return text.replace('<!-- HOME_SPOT_FAQ -->',
+                            '<!-- STAY_DETAILS_START -->' + end + '<!-- STAY_DETAILS_END --><!-- HOME_SPOT_FAQ -->', 1)
+    anchor = 'przestrzen'
     text, count = re.subn(
         rf'<section\b[^>]*\bid="{anchor}"[^>]*>',
         lambda m: '<!-- STAY_STORIES_START -->' + early + '<!-- STAY_STORIES_END -->' + m[0],

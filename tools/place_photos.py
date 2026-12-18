@@ -16,7 +16,7 @@ GALLERIES={
  'wyjazdy/jastarnia':('Blisko wody. Blisko siebie.','Zakwaterowanie · Jastarnia',['jastarnia-domek','jastarnia-kuchnia','jastarnia-pokoj']),
  'wyjazdy/dabki':('Po dniu pełnym wrażeń.','Zakwaterowanie · Dąbki',['dabki-domki','dabki-pokoj','dabki-wnetrze']),
  'wyjazdy/rodos':('Chwila wytchnienia.','Zakwaterowanie · Rodos',['rodos-basen','rodos-pokoj','rodos-taras']),
- 'noclegi/home-spot-jastarnia':('Rozgość się w Home Spocie.','Jastarnia · Domki i wspólna przestrzeń',['jastarnia-domek','jastarnia-kuchnia','jastarnia-pokoj']),
+ 'noclegi/home-spot-jastarnia':('#longwavehomespot','',['hs-front', 'hs-kuchnia', 'hs-sypialnia', 'hs-taras', 'hs-strefa-lezaki', 'jastarnia-pokoj', 'hs-strefa-detal', 'hs-tiny-house']),
  'wyjazdy/zagraniczne':('Chorwacja. Nowy kierunek.','Zapowiedź · Na katamaranie',['chorwacja-katamaran','chorwacja-poklad','chorwacja-kabina']),
  'wyjazdy/obozy-dla-dzieci':('Tak wygląda obozowy dzień.','Kadry z LONGWAVE CAMP · Łazy',['lazy-grupa','lazy-longboard','lazy-ruch'])}
 
@@ -24,10 +24,10 @@ def gallery(route):
  title,kicker,keys=GALLERIES[route];prefix='../'*(len(route.split('/'))+1)+'assets/'
  croatia=route.endswith('zagraniczne')
  note='Przygotowujemy nowy kierunek. O szczegóły i planowane terminy zapytaj nas bezpośrednio.' if croatia else 'Szczegóły zakwaterowania i dostępne warianty pobytu sprawdź w opisie wybranego terminu.'
- figures=''.join('<figure>'+image(key,prefix,'(max-width: 700px) 92vw, 60vw' if i==0 else '(max-width: 700px) 92vw, 30vw')+'<figcaption aria-hidden="true">'+E(LIB[key]['alt'])+'</figcaption></figure>' for i,key in enumerate(keys))
+ figures=''.join('<figure>'+image(key,prefix,'(max-width: 700px) 92vw, 60vw' if i==0 and route!='noclegi/home-spot-jastarnia' else '(max-width: 700px) 92vw, 30vw')+'<figcaption aria-hidden="true">'+E(LIB[key]['alt'])+'</figcaption></figure>' for i,key in enumerate(keys))
  if route=='noclegi/home-spot-jastarnia':
-  portraits=('hs-strefa-lezaki','hs-strefa-detal','hs-tiny-house')
-  figures+=''.join('<figure>'+image(key,prefix,'(max-width: 700px) 92vw, 30vw')+'<figcaption aria-hidden="true">'+E(LIB[key]['alt'])+'</figcaption></figure>' for key in portraits)
+  return ('<!-- PLACE_PHOTOS_START --><section class="place-photo-section home-spot-gallery" id="zdjecia">'
+          '<div class="wrap section"><h2>'+E(title)+'</h2><div class="hs-photos">'+figures+'</div></div></section><!-- PLACE_PHOTOS_END -->')
  extra='<a class="pill" href="mailto:info@longwaveboards.com?subject=Wyjazd%20do%20Chorwacji">Zapytaj o Chorwację</a>' if croatia else ''
  style=' home-spot-gallery' if route=='noclegi/home-spot-jastarnia' else ''
  return '<!-- PLACE_PHOTOS_START --><section class="place-photo-section'+style+'" id="zdjecia"><div class="wrap section"><div class="place-photo-heading"><div><p class="kicker">'+E(kicker)+'</p><h2>'+E(title)+'</h2></div><p>'+note+'</p></div><div class="place-photo-grid">'+figures+'</div>'+extra+'</div></section><!-- PLACE_PHOTOS_END -->'
@@ -78,6 +78,7 @@ def build():
   p=ROOT/'dist/amigos'/route/'index.html';s=p.read_text()
   s=re.sub(r'<!-- PLACE_PHOTOS_START -->.*?<!-- PLACE_PHOTOS_END -->\n?','',s,flags=re.S)
   anchors=['<section class="wrap section project-text" id="idea">','<section class="destination-faq','<section class="wrap section contact" id="pytania">','<section class="wrap section content-offers"']
+  if route=='noclegi/home-spot-jastarnia': anchors.insert(0,'<section class="wrap section hs-facts"')
   anchor=next((a for a in anchors if a in s),None)
   if not anchor:raise ValueError('No gallery insertion point: '+route)
   s=s.replace(anchor,gallery(route)+'\n'+anchor,1)

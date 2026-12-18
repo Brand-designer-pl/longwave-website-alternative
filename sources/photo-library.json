@@ -3339,5 +3339,41 @@
     "width": 1000,
     "height": 1500,
     "alt": "Jacht pod żaglami o zachodzie słońca"
+  },
+  "hs-front": {
+    "src": "places/hs-front.webp",
+    "small": "places/hs-front-small.webp",
+    "width": 960,
+    "height": 1280,
+    "smallWidth": 540,
+    "alt": "Wejście do Home Spot z deską i leżakiem",
+    "bytes": 83270
+  },
+  "hs-kuchnia": {
+    "src": "places/hs-kuchnia.webp",
+    "small": "places/hs-kuchnia-small.webp",
+    "width": 960,
+    "height": 1280,
+    "smallWidth": 540,
+    "alt": "Bar i stół we wspólnej kuchni",
+    "bytes": 197396
+  },
+  "hs-sypialnia": {
+    "src": "places/hs-sypialnia.webp",
+    "small": "places/hs-sypialnia-small.webp",
+    "width": 960,
+    "height": 1280,
+    "smallWidth": 540,
+    "alt": "Łóżka piętrowe przy oknie domku",
+    "bytes": 179264
+  },
+  "hs-taras": {
+    "src": "places/hs-taras.webp",
+    "small": "places/hs-taras-small.webp",
+    "width": 960,
+    "height": 1280,
+    "smallWidth": 540,
+    "alt": "Drewniany taras między domkami",
+    "bytes": 221808
   }
 }
