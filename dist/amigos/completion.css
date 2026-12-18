@@ -357,3 +357,10 @@ body main .stay-booking h2 {
 @media (scripting: none) and (min-width: 701px) {
   body:has(.reviews-hero) .nav-shell > .nav-toggle {min-width:0;flex:1}
 }
+
+/* Keep the camper above the contact headline on narrow and wide screens. */
+.content-hero-photo img[src$="/kontakt-kamper.webp"] {
+  position: absolute;
+  bottom: 0;
+  height: max(100%, 840px);
+}

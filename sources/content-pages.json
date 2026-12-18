@@ -729,7 +729,7 @@
     "title": "Porozmawiajmy o Twojej przygodzie.",
     "kicker": "Kontakt LONGWAVE",
     "lead": "Obóz, wyjazd rodzinny, nocleg czy wspólny projekt? Jesteśmy tutaj.",
-    "image": "transfer-20261207/kontakt-hero.jpg",
+    "image": "transfer-20261207/kontakt-kamper.webp",
     "heading": "Napisz albo zadzwoń.",
     "paragraphs": [
       "Masz pytanie o program, termin lub organizację wyjazdu? Napisz do nas — pomożemy znaleźć odpowiednią ofertę i wyjaśnimy kolejne kroki.",
@@ -805,8 +805,8 @@
         ]
       ]
     },
-    "heroPosition": "50% 42%",
-    "heroPositionMobile": "50% 42%"
+    "heroPosition": "50% 52%",
+    "heroPositionMobile": "30% 50%"
   },
   {
     "route": "faq",

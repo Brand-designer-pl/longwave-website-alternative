@@ -2161,11 +2161,11 @@
     "mobile": "transfer-20261207/faq-hero-small.jpg"
   },
   "kontakt-hero": {
-    "src": "transfer-20261207/kontakt-hero.jpg",
-    "small": "transfer-20261207/kontakt-hero-small.jpg",
-    "width": 1800,
-    "height": 1350,
-    "smallWidth": 640,
+    "src": "transfer-20261207/kontakt-kamper.webp",
+    "small": "transfer-20261207/kontakt-kamper-small.webp",
+    "width": 1920,
+    "height": 1080,
+    "smallWidth": 960,
     "alt": ""
   },
   "opinie-hero": {
