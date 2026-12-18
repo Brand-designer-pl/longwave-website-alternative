@@ -5004,7 +5004,7 @@
       "kicker": "ZIELONE SZKOŁY Z LONGWAVE | PÓŁWYSEP HELSKI | JASTARNIA",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "Zamieniamy szkolne ławki na przygodę!"
         },
         {
@@ -5089,7 +5089,8 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Naszym miejscem na Półwyspie Helskim jest LONGWAVE HOME SPOT, położony na terenie kempingu Molo Surf w Jastarni."
+              "text": "Naszym miejscem na Półwyspie Helskim jest LONGWAVE HOME SPOT, położony na terenie kempingu Molo Surf w Jastarni.",
+              "linkHomeSpot": true
             },
             {
               "type": "p",
@@ -5383,7 +5384,8 @@
           ],
           "image": "jastarnia-woda",
           "kind": "day",
-          "id": "dzien"
+          "id": "dzien",
+          "scrollable": true
         },
         {
           "title": "A CO W DNIU WYCIECZKOWYM?",
@@ -5523,7 +5525,16 @@
         "zielone-szkoly-zakwaterowanie-11",
         "zielone-szkoly-zakwaterowanie-12"
       ],
-      "roomsLabel": "#longwavehomespot"
+      "roomsLabel": "#longwavehomespot",
+      "contactCopy": [
+        "Masz pytanie?",
+        "Planujecie zieloną szkołę nad morzem?",
+        "Chcecie dowiedzieć się więcej o zakwaterowaniu, zajęciach sportowych, programie lub kosztach wyjazdu?",
+        "Odezwijcie się do nas!",
+        "Chętnie pomożemy Wam przygotować wyjątkową przygodę dla Waszej klasy.",
+        "Do zobaczenia na Półwyspie!",
+        "Zuzia i Tomek - LONGWAVE"
+      ]
     },
     {
       "route": "o-longwave",

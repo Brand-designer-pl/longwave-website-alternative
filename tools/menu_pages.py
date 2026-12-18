@@ -268,12 +268,15 @@ def activity_icon(label):
   if re.match(pattern,label,re.I):return path
  return JASTARNIA_ACTIVITY_ICONS['Gry i aktywności integracyjne']
 
-def copy(blocks, activity_icons=None):
+def copy(blocks, activity_icons=None, route=None):
  out='';inlist=False
  for b in blocks:
   if b['type']=='li' and not inlist:out+='<ul class="packing-list" role="list">' if b.get('packingIcon') else '<ul class="activity-grid" role="list">' if activity_icons else '<ul>';inlist=True
   if b['type']!='li' and inlist:out+='</ul>';inlist=False
   tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
+  if b.get('linkHomeSpot') and route:
+   target=href(route,'noclegi/home-spot-jastarnia/')
+   text=text.replace('LONGWAVE HOME SPOT',f'<a href="{E(target)}"><strong><u>LONGWAVE HOME SPOT</u></strong></a>',1)
   if b.get('linkOffers'):
    text+=' <a href="https://app.longwaveboards.com/#oferty"><strong><u>Sprawdź w aplikacji</u></strong></a>'
   if b.get('linkAcademy'):
@@ -310,7 +313,7 @@ def section(route,s,i):
    content+=(f'<details><summary><span>{E(blocks[start]["text"])}</span></summary>'
              f'<div class="brief-details-body">{copy(blocks[start+1:end])}</div></details>')
  else:
-  content=copy(s['blocks'],icons)
+  content=copy(s['blocks'],icons,route)
  heading=f'<h2>{E(s["title"])}</h2>'
  if s.get('headingAction'):
   action=s['headingAction']
@@ -329,7 +332,9 @@ def section(route,s,i):
    content='<ol class="brief-steps">'+''.join('<li><h3>'+E(x['title'])+'</h3>'+copy(x['blocks'])+'</li>' for x in steps)+'</ol>'
  if kind=='prices' and s.get('priceOptions'):
   content='<div class="brief-price-options">'+''.join('<article><p class="kicker">'+E(x['date'])+'</p><h3>'+E(x['label'])+'</h3><p>Cena regularna: '+E(x['regular'])+' zł / osoba</p><strong>'+E(x['promo'])+' zł</strong><p>Cena promocyjna za osobę</p></article>' for x in s['priceOptions'])+'</div>'
- if kind=='day':content='<div class="brief-day">'+content+'</div>'
+ if kind=='day':
+  attrs=' tabindex="0" role="region" aria-label="'+E(s['title'])+'"' if s.get('scrollable') else ''
+  content=f'<div class="brief-day"{attrs}>'+content+'</div>'
  if ident=='nie-zapomnij' and route=='wyjazdy/dabki':
   content+=button(route,'Zobacz pełną listę rzeczy do zabrania na obóz.','blog/oboz-sportowy-co-zabrac-nad-morze-lista-rzeczy/')
  photo_class=" brief-section-photo--portrait" if s.get("portraitPhoto") else ""
@@ -627,7 +632,7 @@ def build():
   if r.startswith('o-longwave') or r=='faq':
    related=[('Nasza historia','o-longwave/','historia-pasja'),('Community','o-longwave/club/','community-ekipa'),('Program liderski','o-longwave/program-liderski/','jastarnia-ekipa'),('Bezpieczeństwo','o-longwave/bezpieczenstwo/','lazy-grupa')]
   elif r.startswith('eventy/'):
-   related=[('Oferty dla grup','eventy/dla-firm/','festiwal-ekipa'),('Zielone szkoły','eventy/zielone-szkoly/','jastarnia-ekipa'),('Home Spot Jastarnia','noclegi/home-spot-jastarnia/','jastarnia-domek')]
+   related=[('Oferty dla grup','eventy/dla-firm/','festiwal-ekipa'),('Zielone szkoły','eventy/zielone-szkoly/','zielone-szkoly-hero'),('Home Spot Jastarnia','noclegi/home-spot-jastarnia/','jastarnia-domek')]
   related=[x for x in related if x[1].rstrip('/')!=r][:3]
   body+='<section class="wrap brief-related"><h2>Odkrywaj z LONGWAVE pozostałe kierunki</h2><div>'+''.join('<a href="'+href(r,u)+'">'+image(r,img)+'<h3>'+E(t)+ARROW+'</h3></a>' for t,u,img in related if u.rstrip('/')!=r)+'</div></section>'
   desc=' '.join(p['intro'][0]['text'].split())+' '+p['kicker']

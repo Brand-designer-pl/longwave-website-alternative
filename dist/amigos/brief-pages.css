@@ -520,3 +520,17 @@ body.brief-page .sailing-intro > .kicker {
 }
 
 .brief-copy > .brief-heading-action { margin-block: 24px 32px; }
+
+.brief-day[role="region"] {
+  max-height: clamp(320px, 56vh, 570px);
+  overflow-y: auto;
+  padding-right: 1rem;
+  scrollbar-color: #222 #0001;
+}
+.brief-day[role="region"]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+@media print {
+  .brief-day[role="region"] { max-height: none; overflow: visible; }
+}
