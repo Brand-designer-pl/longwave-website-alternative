@@ -552,3 +552,5 @@ body.brief-page main:has(.leader-title) .brief-program-steps details > p:last-ch
   .leader-title {font-size:8.7vw}
   .brief-hero:has(.leader-title) {min-height:540px}
 }
+
+.brief-section-photo img[src$="/liderzy-kolejny-krok.jpg"] { object-position: center top; }
