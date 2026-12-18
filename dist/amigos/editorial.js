@@ -392,7 +392,7 @@ if (video) {
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
     updateFilm();
-  }).observe(video);
+  }).observe(video.closest(".brief-hero") || video);
 }
 
 document.querySelectorAll('[data-youtube]').forEach(button => {
@@ -674,4 +674,27 @@ for (const frame of document.querySelectorAll('.newsletter-frame')) {
     reopen.hidden = true;
     frame.focus();
   });
+}
+
+// Keep the original framing while the opening section scrolls over its media.
+const opening = document.querySelector('main > :is(.content-hero, .brief-hero, .spot-hero, .location-hero.has-photo):first-child');
+if (opening && 'ResizeObserver' in window) {
+  const sizeOpening = () => {
+    const rect = opening.getBoundingClientRect();
+    opening.style.setProperty('--opening-height', (rect.bottom + window.scrollY) + 'px');
+    opening.classList.add('fixed-opening');
+  };
+  const observer = new ResizeObserver(() => requestAnimationFrame(sizeOpening));
+  observer.observe(opening);
+  observer.observe(document.body);
+  sizeOpening();
+}
+
+const panorama = document.querySelector('main > img.stay-panorama');
+if (panorama) {
+  const frame = document.createElement('div');
+  frame.className = 'stay-panorama';
+  panorama.replaceWith(frame);
+  panorama.classList.remove('stay-panorama');
+  frame.append(panorama);
 }
