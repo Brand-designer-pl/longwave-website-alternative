@@ -6123,32 +6123,24 @@
     {
       "route": "o-longwave/bezpieczenstwo",
       "sectionGrid": true,
-      "title": "Bezpieczeństwo przede wszystkim",
+      "title": "Kadra i bezpieczeństwo na obozach LONGWAVE",
       "kicker": "BEZPIECZEŃSTWO Z LONGWAVE",
       "intro": [
-        {
-          "type": "p",
-          "text": "Dobra przygoda zaczyna się od poczucia bezpieczeństwa!"
-        },
         {
           "type": "p",
           "text": "Od początku tworzenia LONGWAVE zależy nam na tym, żeby każdy uczestnik czuł się komfortowo, swobodnie i bezpiecznie."
         },
         {
           "type": "p",
-          "text": "Wiemy, jak dużym zaufaniem obdarzają nas rodzice, powierzając nam swoje dzieci. Dlatego dbamy nie tylko o świetny program, sprawdzone miejsca i dobrą atmosferę, ale również o wszystko, co dzieje się za kulisami organizacji wyjazdów."
+          "text": "Wiemy, jak dużym zaufaniem obdarzają nas rodzice, powierzając nam swoje dzieci."
         },
         {
           "type": "p",
-          "text": "Jesteśmy biurem podróży, organizatorami, ale przede wszystkim ludźmi, którzy traktują tę pracę z ogromną odpowiedzialnością."
+          "text": "Dlatego organizując obozy i kolonie nad morzem, dbamy nie tylko o autorskie programy, sprawdzone miejsca i dobrą atmosferę, ale również o kwalifikacje kadry, odpowiednie zabezpieczenia i wszystkie formalności."
         },
         {
           "type": "p",
-          "text": "Za każdą wspólną przygodą stoją miesiące przygotowań, doświadczeni ludzie, odpowiednie zabezpieczenia i cała masa formalności, o których uczestnicy często nawet nie wiedzą."
-        },
-        {
-          "type": "p",
-          "text": "I bardzo dobrze! Bo to my jesteśmy od tego, żeby o nie zadbać."
+          "text": "Za każdą wspólną przygodą stoją miesiące przygotowań i ludzie, którzy traktują swoją pracę z ogromną odpowiedzialnością."
         },
         {
           "type": "p",
@@ -6342,7 +6334,11 @@
           ],
           "image": "bezpieczenstwo-na-miejscu",
           "icon": "pin",
-          "kind": "split"
+          "kind": "split",
+          "endAction": {
+            "label": "Poznaj naszą historię",
+            "target": "o-longwave/"
+          }
         },
         {
           "title": "NASZA KADRA LUDZIE Z PASJĄ I DOŚWIADCZENIEM",
@@ -6381,7 +6377,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Nasze obozy od początku bazują na kameralnych grupach."
+              "text": "Nasze obozy dla dzieci i młodzieży od początku bazują na kameralnych grupach."
             },
             {
               "type": "p",
@@ -6411,6 +6407,10 @@
         {
           "title": "SPORTY WODNE - PROFESJONALNE SZKOLENIA",
           "blocks": [
+            {
+              "type": "p",
+              "text": "Windsurfing, kitesurfing, SUP i wingfoil to ważna część świata LONGWAVE."
+            },
             {
               "type": "p",
               "text": "Sporty wodne to ważna część LONGWAVE, dlatego współpracujemy z profesjonalnymi szkołami i doświadczonymi instruktorami."
@@ -6460,7 +6460,7 @@
               "text": "Każdy ma swoje tempo. A my jesteśmy od tego, żeby go w tym wspierać!"
             }
           ],
-          "image": "dabki-windsurf",
+          "image": "oferta-grupy-dla-kogo",
           "icon": "surf",
           "kind": "split"
         },
@@ -6469,7 +6469,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Wybierając lokalizacje obozów, zwracamy uwagę nie tylko na piękne otoczenie i dostępne atrakcje."
+              "text": "Wybierając lokalizację naszych obozów nad morzem, zwracamy uwagę nie tylko na piękne otoczenie i dostępne atrakcje."
             },
             {
               "type": "p",
@@ -6549,7 +6549,7 @@
             },
             {
               "type": "h3",
-              "text": "A CO Z TELEFONAMI?"
+              "text": "OFFLINE IS THE NEW LUXURY."
             },
             {
               "type": "p",
@@ -6626,7 +6626,11 @@
           ],
           "image": null,
           "icon": "heart",
-          "kind": "split"
+          "kind": "split",
+          "endAction": {
+            "label": "Poznaj opinie rodziców i uczestników LONGWAVE",
+            "target": "o-longwave/opinie/"
+          }
         }
       ],
       "gallery": [
@@ -6634,7 +6638,9 @@
         "jastarnia-windsurfing",
         "dabki-warsztaty"
       ],
-      "contact": true
+      "contact": true,
+      "titleSuffix": " na obozach LONGWAVE",
+      "heroSubtitle": "DOBRA PRZYGODA ZACZYNA SIĘ OD POCZUCIA BEZPIECZEŃSTWA!"
     },
     {
       "route": "o-longwave/program-liderski",

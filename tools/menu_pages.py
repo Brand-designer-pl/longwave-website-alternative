@@ -370,11 +370,15 @@ def section_grid(route, sections):
   icon=section['icon']
   outline=SAFETY_TOPIC_ICONS.get(icon, FEATURE_ICONS[icon])
   photo='<figure>'+image(route,section['image'])+'</figure>' if section.get('image') else ''
+  content=copy(section['blocks'])
+  if section.get('endAction'):
+   action=section['endAction']
+   content+=button(route,action['label'],action['target'],'style="max-width:100%;white-space:normal;height:auto;text-align:center;padding-block:14px;margin-top:18px"')
   cards.append(
    f'<details class="brief-topic-card" id="{E(ident)}">'
    f'<summary><svg class="brief-topic-symbol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="{outline}"/></svg><h3>{E(title)}</h3>'
    '<svg class="brief-topic-toggle" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>'
-   f'<div class="brief-topic-body"><div class="brief-topic-copy">{copy(section["blocks"])}</div>{photo}</div></details>'
+   f'<div class="brief-topic-body"><div class="brief-topic-copy">{content}</div>{photo}</div></details>'
   )
  return '<section class="wrap brief-topic-section"><h2>Jak dbamy o bezpieczeństwo?</h2><div class="brief-topic-grid">'+''.join(cards)+'</div></section>'
 
@@ -553,6 +557,8 @@ def build():
   if p.get('heroButton'):label=E(p['heroButton'])
   herocta='<a class="pill" href="'+(hero_target if p.get('destinationLayout') or p.get('sailingLayout') else cta)+'">'+label+ARROW+'</a>'
   heading='<h1>'+E(p['title'])+'</h1>'
+  if p.get('titleSuffix'):
+   heading=f'<h1 style="text-transform:uppercase;font-size:min(6.25vw,96px) !important;max-width:100%">{E(p["title"].removesuffix(p["titleSuffix"]))}<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">{E(p["titleSuffix"])}</span></h1>'
   if p.get('heroSubtitle'):
    claim=f'<br><strong>{E(p["heroClaim"])}</strong>' if p.get('heroClaim') else ''
    heading+=f'<p class="festival-subtitle">{E(p["heroSubtitle"])}{claim}</p>'
@@ -585,10 +591,7 @@ def build():
   if p.get('destinationLayout'):jumps=[('#opis','Opis wyjazdu'),('#zakwaterowanie','Zakwaterowanie'),('#atrakcje','Atrakcje'),('#faq','FAQ')]
   body+='<nav class="brief-jump" aria-label="Na tej stronie"><div class="wrap">'+''.join(f'<a href="{u}">{E(l)}</a>' for u,l in jumps)+'</div></nav>'
   if p.get('sectionGrid'):
-   body+='<section class="wrap brief-intro brief-topic-intro">'+copy(p['intro'][:1])
-   if p['intro'][1:]:
-    body+='<details><summary>Więcej o naszym podejściu</summary>'+copy(p['intro'][1:])+'</details>'
-   body+='</section>'
+   body+='<section class="wrap brief-intro brief-topic-intro">'+copy(p['intro'])+'</section>'
   else:
    intro_id='opis' if p.get('faq') else {'wyjazdy/jastarnia':'feels-like-home','wyjazdy/lazy':'camp-lazy'}.get(r)
    anchor=f' id="{intro_id}"' if intro_id else ''
