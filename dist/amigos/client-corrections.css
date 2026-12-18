@@ -748,3 +748,15 @@ body.content-page:has(.stay-reservation) > .interior-head { position:relative; b
 @media(max-width:420px) {
   main:has(#faq .faq-topic) #pierwszy-longwave .wrap h2 {font-size:8vw;max-width:100%}
 }
+
+/* FAQ: center the title within the visible photograph below the navigation. */
+body.brief-page > .interior-head:has(+ main > .brief-hero--short:first-child) {
+  position: relative;
+}
+.brief-hero.brief-hero--short { height: auto; min-height: 0; }
+.brief-hero--short .brief-hero-copy {
+  height: auto;
+  min-height: clamp(350px, 48svh, 520px);
+  padding-block: clamp(48px, 6svh, 80px);
+}
+.brief-hero--short .brief-hero-veil { background: linear-gradient(0deg, #0009, #0007 65%, #0003); }
