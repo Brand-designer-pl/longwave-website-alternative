@@ -447,8 +447,9 @@ def build():
   if p.get('heroSubtitle'):
    heading+=f'<p class="festival-subtitle">{E(p["heroSubtitle"])}<br><strong>{E(p["heroClaim"])}</strong></p>'
   if p.get('heroHeading'):
-   heading=('<div class="camp-headline"><span>'+E(p['title'].upper())+'</span>'
-            '<h1>'+E(p['heroHeading'])+'</h1><p>'+E(p['heroLead'])+'</p></div>')
+   lead='<p>'+E(p['heroLead'])+'</p>' if p.get('heroLead') else ''
+   heading=('<div class="camp-headline'+(' sailing-headline' if p.get('sailingLayout') else '')+'"><span>'+E(p['title'].upper())+'</span>'
+            '<h1>'+E(p['heroHeading'])+'</h1>'+lead+'</div>')
   body=f'<section class="brief-hero'+(' brief-hero--short' if p.get('faq') else '')+'">'+image(r,p['hero'],True)+'<div class="brief-hero-veil"></div><div class="wrap brief-hero-copy"><p class="kicker">'+E(p['kicker'])+'</p>'+heading+herocta+'</div></section>'
   if p.get('heroYouTube'):
    body=body.replace('"><',f'" data-hero-youtube="{E(p["heroYouTube"])}"><',1)
@@ -515,7 +516,7 @@ def build():
   if p.get('destinationLayout'):body+=booking_markup(r,p,terms,phone)
   if p.get('destinationFaq'):
    questions=p.get('sailingFaq') or (faq[0]['questions'] if p.get('camp') else [q for g in faq for q in g['questions'] if any(x in q['title'].casefold() for x in ['zapisa','rezerw','ubezpie','płatno'])][:4])
-   group={'title':'FAQ — WARTO WIEDZIEĆ','questions':questions}
+   group={'title':p.get('faqTitle','FAQ — WARTO WIEDZIEĆ'),'questions':questions}
    if r=='wyjazdy/lazy':
     group=json.loads((ROOT/'sources/lazy-faq.json').read_text())
    elif r=='wyjazdy/jastarnia':

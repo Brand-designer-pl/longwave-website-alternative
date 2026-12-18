@@ -20,6 +20,8 @@ def columns(intro, questions, tag='div', attrs=''):
 
 
 def camp_heading(heading):
+    if heading == '<h2>FAQ – WRZEŚNIOWE REJSY ŻEGLARSKIE</h2>':
+        return '<h2 class="camp-faq-title">FAQ</h2><p>Wrześniowe rejsy żeglarskie</p>'
     if heading == '<h2>FAQ – WSZYSTKO, CO CHCESZ WIEDZIEĆ O FESTIWALU LONGWAVE</h2>':
         return '<h2 class="camp-faq-title">FAQ</h2><p>Wszystko, co chcesz wiedzieć o Festiwalu LONGWAVE</p>'
     if heading == '<h2>FAQ — WARTO WIEDZIEĆ</h2>':

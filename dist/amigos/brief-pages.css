@@ -483,3 +483,6 @@ body.brief-page .brief-intro > h2:first-child {
 @media(max-width:365px) {
   body.brief-page main:has(.festival-subtitle) #zakwaterowanie .brief-copy h2 { font-size:6vw }
 }
+
+.sailing-headline { max-width: 100%; grid-template-columns: minmax(0, 1fr); }
+.sailing-headline > span { font-size: min(7.7vw, 76px); }

@@ -3223,7 +3223,7 @@
     },
     {
       "route": "wyjazdy/rejsy-chorwacja/wrzesien",
-      "title": "PRZEDŁUŻAMY LATO",
+      "title": "PRZEDŁUŻAMY LATO!",
       "kicker": "LONGWAVE SAILING 2027 | CHORWACJA | JACHT ŻAGLOWY",
       "intro": [
         {
@@ -3303,12 +3303,32 @@
           "title": "NASZĄ BAZĄ NA WODZIE JEST JACHT ŻAGLOWY",
           "blocks": [
             {
-              "type": "p",
-              "text": "Dla tych, którzy chcą poczuć prawdziwy żeglarski klimat. Kabiny do spania, wspólna przestrzeń, wyposażona kuchnia i pokład, na którym spędzamy czas razem."
+              "type": "strong",
+              "text": "Dla tych, którzy chcą poczuć prawdziwy żeglarski klimat!"
             },
             {
               "type": "p",
-              "text": "Przykładowa jednostka: Jeanneau Sun Odyssey 490. Dokładny model i wyposażenie potwierdzimy przed rezerwacją."
+              "text": "Przez tydzień naszym domem będzie jacht żaglowy, na którym wspólnie podróżujemy, odpoczywamy, przygotowujemy posiłki i odkrywamy kolejne zakątki Chorwacji."
+            },
+            {
+              "type": "p",
+              "text": "Na pokładzie znajdziemy kabiny do spania, wspólną przestrzeń wypoczynkową, wyposażoną kuchnię oraz miejsce do spędzania czasu na świeżym powietrzu."
+            },
+            {
+              "type": "p",
+              "text": "Poranna kawa z widokiem na morze, wspólne śniadania i wieczory w klimatycznych portach."
+            },
+            {
+              "type": "p",
+              "text": "Przykładowa jednostka: Jeanneau Sun Odyssey 490."
+            },
+            {
+              "type": "p",
+              "text": "Dokładny model jachtu oraz jego wyposażenie potwierdzimy przed rezerwacją."
+            },
+            {
+              "type": "strong",
+              "text": "PORT BAZOWY: Sukošan, Chorwacja."
             }
           ],
           "image": "sailing-wrzesien-nasza-baza",
@@ -3318,7 +3338,44 @@
         },
         {
           "title": "DOKĄD POPŁYNIEMY?",
-          "blocks": [],
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Chorwacki Adriatyk daje nam mnóstwo możliwości!"
+            },
+            {
+              "type": "strong",
+              "text": "KIERUNEK DUBROWNIK – POŁUDNIOWA DALMACJA"
+            },
+            {
+              "type": "p",
+              "text": "Hvar, Korčula, Mljet i Dubrownik."
+            },
+            {
+              "type": "p",
+              "text": "Malownicze wyspy, historyczne porty, kamienne uliczki, turkusowe zatoki i lokalne dalmatyńskie smaki."
+            },
+            {
+              "type": "strong",
+              "text": "KIERUNEK KRKA – WYSPY I NATURA"
+            },
+            {
+              "type": "p",
+              "text": "Šolta, Primošten, Skradin, Šibenik, Zlarin i Rogoznica."
+            },
+            {
+              "type": "p",
+              "text": "Kameralne wyspy, klimatyczne miasteczka, piękne krajobrazy oraz możliwość odwiedzenia Parku Narodowego Krka."
+            },
+            {
+              "type": "p",
+              "text": "To nasze inspiracje, a nie sztywny harmonogram. Ostateczną trasę rejsu dopasujemy do pogody, warunków na morzu i decyzji skippera."
+            },
+            {
+              "type": "p",
+              "text": "Nie gwarantujemy odwiedzenia wszystkich wymienionych miejsc."
+            }
+          ],
           "image": "wrzesien-trasa",
           "portraitPhoto": true,
           "kind": "split"
@@ -3396,7 +3453,7 @@
           "kind": "split"
         },
         {
-          "title": "DLA KOGO?",
+          "title": "DLA KOGO SĄ WRZEŚNIOWE REJSY LONGWAVE?",
           "blocks": [
             {
               "type": "p",
@@ -3423,39 +3480,39 @@
           "blocks": [
             {
               "type": "li",
-              "text": "Kameralną atmosferę — wspólna ekipa i dużo czasu razem."
+              "text": "Kameralną ekipę – maksymalnie 8 uczestników."
             },
             {
               "type": "li",
-              "text": "7 noclegów na jachcie żaglowym."
+              "text": "Siedem noclegów na jachcie żaglowym."
             },
             {
               "type": "li",
-              "text": "Skippera — prowadzenie jednostki i organizację bezpiecznej żeglugi."
+              "text": "Skippera odpowiedzialnego za prowadzenie jachtu i organizację żeglugi."
             },
             {
               "type": "li",
-              "text": "Paliwo — wliczone w cenę wyjazdu."
+              "text": "Paliwo podczas rejsu wliczone w cenę."
             },
             {
               "type": "li",
-              "text": "Opłaty portowe — bez dodatkowego rozliczania przez uczestników."
+              "text": "Opłaty portowe i postojowe wliczone w cenę."
             },
             {
               "type": "li",
-              "text": "Wyżywienie skippera — wliczone w cenę."
+              "text": "Wyżywienie skippera wliczone w cenę."
             },
             {
               "type": "li",
-              "text": "Ubezpieczenie — w ramach oferty."
+              "text": "Ubezpieczenie w ramach oferty."
             },
             {
               "type": "li",
-              "text": "Wyposażoną jednostkę — przestrzeń do wypoczynku i przygotowywania posiłków."
+              "text": "Wyposażony jacht z przestrzenią do wypoczynku i przygotowywania posiłków."
             },
             {
               "type": "li",
-              "text": "Klimat LONGWAVE — ludzie, natura i wspólna przygoda."
+              "text": "Wspólne przygody, nowe doświadczenia i wyjątkowy klimat LONGWAVE."
             }
           ],
           "image": null,
@@ -3678,7 +3735,7 @@
             },
             {
               "type": "p",
-              "text": "Wskakujcie na pokład — ruszamy po kolejne przygody LONGWAVE!"
+              "text": "Ruszamy po kolejne przygody LONGWAVE!"
             }
           ],
           "image": null,
@@ -3703,56 +3760,137 @@
       "galleryAfter": "zakwaterowanie",
       "sailingFaq": [
         {
-          "title": "Czy muszę umieć żeglować?",
+          "title": "Kiedy odbywają się wrześniowe rejsy LONGWAVE w Chorwacji?",
           "blocks": [
             {
               "type": "p",
-              "text": "Nie! Na pokładzie jest skipper, który prowadzi jacht. Możesz pojechać z nami nawet na swój pierwszy rejs."
+              "text": "W 2027 roku organizujemy dwa wrześniowe rejsy żeglarskie: 11–18 września oraz 18–25 września. Każdy obejmuje siedem noclegów na jachcie."
             }
           ]
         },
         {
-          "title": "Ile osób jedzie?",
+          "title": "Czy wrzesień to dobry czas na rejs żeglarski w Chorwacji?",
           "blocks": [
             {
               "type": "p",
-              "text": "Przewidujemy maksymalnie 8 uczestników + 2 osoby z załogi."
+              "text": "Tak! Wrzesień to świetna okazja do przedłużenia wakacji i odkrywania Adriatyku poza szczytem sezonu letniego. Pogoda i warunki żeglarskie mogą się zmieniać, dlatego trasę dopasowujemy do aktualnej sytuacji na morzu."
             }
           ]
         },
         {
-          "title": "Czy wszystkie wymienione miejsca odwiedzimy?",
+          "title": "Czy muszę umieć żeglować lub mieć patent?",
           "blocks": [
             {
               "type": "p",
-              "text": "Nie możemy tego zagwarantować. Dwie trasy to inspiracje, a faktyczny kierunek rejsu zależy od warunków na morzu i decyzji skippera."
+              "text": "Nie! Rejs prowadzi skipper. Możesz dołączyć do nas nawet wtedy, gdy będzie to Twoja pierwsza przygoda pod żaglami."
             }
           ]
         },
         {
-          "title": "Czy wyżywienie jest wliczone w cenę?",
+          "title": "Czy mogę pojechać samodzielnie, bez znajomych?",
           "blocks": [
             {
               "type": "p",
-              "text": "Nie. Każdy uczestnik opłaca swoje posiłki i napoje. Wyżywienie skippera jest już w cenie."
+              "text": "Oczywiście! Zapraszamy również osoby podróżujące samodzielnie. Wspólne żeglowanie, odkrywanie nowych miejsc i życie na pokładzie sprzyjają poznawaniu nowych ludzi."
             }
           ]
         },
         {
-          "title": "Czy muszę samodzielnie dotrzeć do Chorwacji?",
+          "title": "Ile osób uczestniczy w rejsie?",
           "blocks": [
             {
               "type": "p",
-              "text": "Tak. Dojazd do Sukošanu i powrót organizujesz we własnym zakresie. Szczegóły zaokrętowania przekażemy przed rejsem."
+              "text": "Przewidujemy maksymalnie 8 uczestników oraz 2 osoby z załogi. Stawiamy na kameralny klimat i wspólne spędzanie czasu."
             }
           ]
         },
         {
-          "title": "Czy mogę pojechać samodzielnie?",
+          "title": "Na jakim jachcie odbędzie się rejs?",
           "blocks": [
             {
               "type": "p",
-              "text": "Jasne! Rejs to świetna okazja do poznania nowych ludzi i wspólnego odkrywania Chorwacji."
+              "text": "Rejs odbędzie się na jachcie żaglowym. Przykładową jednostką jest Jeanneau Sun Odyssey 490. Dokładny model oraz wyposażenie potwierdzimy przed rezerwacją."
+            }
+          ]
+        },
+        {
+          "title": "Czy mogę pojechać na rejs z dziećmi?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Możliwość udziału rodzin z dziećmi ustalamy indywidualnie, uwzględniając wiek dzieci, warunki na pokładzie oraz charakter wyjazdu."
+            }
+          ]
+        },
+        {
+          "title": "Ile kosztuje wrześniowy rejs żeglarski w Chorwacji?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Cena każdego z dwóch wrześniowych rejsów LONGWAVE w 2027 roku wynosi 5490 zł za osobę."
+            }
+          ]
+        },
+        {
+          "title": "Czy paliwo i opłaty portowe są wliczone w cenę?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tak! Cena obejmuje paliwo podczas rejsu oraz opłaty portowe i postojowe."
+            }
+          ]
+        },
+        {
+          "title": "Czy trzeba dodatkowo opłacać wyżywienie skippera?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Nie. Wyżywienie skippera jest już uwzględnione w cenie wyjazdu."
+            }
+          ]
+        },
+        {
+          "title": "Jak wygląda wyżywienie podczas rejsu?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Na jachcie mamy wyposażoną kuchnię, w której możemy przygotowywać wspólne posiłki. Podczas postojów możemy również odwiedzać lokalne restauracje. Wyżywienie i napoje uczestnicy opłacają we własnym zakresie."
+            }
+          ]
+        },
+        {
+          "title": "Skąd rozpoczyna się rejs i jak dotrzeć do Chorwacji?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Rejs rozpoczyna się w Sukošanie, niedaleko Zadaru. Dojazd do miejsca zaokrętowania oraz powrót uczestnicy organizują we własnym zakresie. Szczegóły przekażemy przed wyjazdem."
+            }
+          ]
+        },
+        {
+          "title": "Jakie miejsca odwiedzimy podczas rejsu?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Podczas rejsu odkrywamy chorwackie wyspy, malownicze zatoki i portowe miasteczka. Ostateczna trasa zależy od pogody, warunków na morzu i decyzji skippera."
+            }
+          ]
+        },
+        {
+          "title": "Co się dzieje, jeśli pogoda nie pozwala na żeglowanie?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Program jest elastyczny. Skipper dostosowuje trasę, postoje i plan dnia do aktualnych warunków, uwzględniając bezpieczeństwo osób na pokładzie."
+            }
+          ]
+        },
+        {
+          "title": "Jak zarezerwować wrześniowy rejs LONGWAVE?",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Wybierz interesujący Cię termin i przejdź do aplikacji LONGWAVE. Jeżeli potrzebujesz pomocy lub masz pytania dotyczące rejsu, skontaktuj się z nami. Chętnie pomożemy Ci przygotować się do wspólnej przygody!"
             }
           ]
         }
@@ -3760,7 +3898,17 @@
       "plannedDates": [
         "11–18 września 2027 · 7 nocy",
         "18–25 września 2027 · 7 nocy"
-      ]
+      ],
+      "heroHeading": "Wrześniowe rejsy żeglarskie w Chorwacji",
+      "contactCopy": [
+        "MASZ PYTANIE?",
+        "Chcesz przedłużyć lato pod żaglami, ale masz pytania dotyczące życia na jachcie, dojazdu do Chorwacji lub wyboru terminu?",
+        "A może będzie to Twój pierwszy rejs żeglarski?",
+        "Odezwij się do nas!",
+        "Chętnie odpowiemy na wszystkie pytania i pomożemy Ci przygotować się do wspólnej przygody.",
+        "Zuzia i Tomek - LONGWAVE"
+      ],
+      "faqTitle": "FAQ – WRZEŚNIOWE REJSY ŻEGLARSKIE"
     },
     {
       "route": "wyjazdy/rejsy-chorwacja/majowka",
