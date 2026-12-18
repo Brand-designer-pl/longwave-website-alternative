@@ -731,3 +731,10 @@ body main .brief-topic-card[data-disclosure] .brief-topic-body {
     }
   }
 }
+
+/* Dedicated HOME SPOT reservation page. The embedded form supplies the visible title. */
+.stay-reservation { background:#fffdf1; text-align:center; color:#111 }
+.stay-reservation > h1 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; margin:0 }
+.stay-reservation iframe { display:block; margin-inline:auto; width:100%; max-width:1100px; height:calc(100vh - 100px); height:calc(100dvh - 100px); min-height:480px; border:0 }
+.stay-reservation > a { display:inline-block; padding:16px; font-size:.875rem; text-decoration:underline; text-underline-offset:3px }
+body.content-page:has(.stay-reservation) > .interior-head { position:relative; background:#000 }

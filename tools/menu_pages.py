@@ -25,7 +25,7 @@ MENU = [
   ('Oferta dla grup', 'eventy/dla-firm/'), ('Zielone szkoły', 'eventy/zielone-szkoly/'),
  ]),
  ('Noclegi Jastarnia', [
-  ('Zarezerwuj', 'kontakt/'),
+  ('Zarezerwuj', 'noclegi/rezerwuj/'),
   ('Poznaj noclegi', 'noclegi/'),
  ]),
  ('O LONGWAVE', [
@@ -512,10 +512,23 @@ def booking_markup(route,p,terms,phone):
  return '<section class="wrap brief-booking" id="dostepnosc"><div class="brief-booking-main">'+intro+'<div class="brief-terms">'+markup+'</div></div><aside class="brief-booking-app">'+phone.replace('src="../assets/', 'src="'+prefix(route)+'../assets/')+'<p>Wybierz termin i dokończ zapis w aplikacji.</p>'+button(route,'Przejdź do aplikacji',booking_url)+'</aside></section>'
 def faq_markup(groups):
  return ''.join('<section class="wrap brief-faq-group"><h2>'+E(g['title'])+'</h2>'+''.join('<details><summary>'+E(q['title'])+'</summary><div class="brief-details-body">'+copy(q['blocks'])+'</div></details>' for q in g['questions'])+'</section>' for g in groups)
+def booking_page(mod):
+ route='noclegi/rezerwuj'
+ url='https://app.longwaveboards.com/lodging/index.html?oferta=home-spot'
+ body=(
+  '<div class="stay-reservation">'
+  '<h1>Rezerwacja noclegu w HOME SPOT Jastarnia</h1>'
+  f'<iframe title="Rezerwacja noclegu w HOME SPOT Jastarnia" src="{url}&amp;widok=popup"></iframe>'
+  f'<a href="{url}">Otwórz formularz bezpośrednio w aplikacji</a></div>'
+ )
+ mod.shell(route,'Zarezerwuj pobyt w HOME SPOT Jastarnia',
+           'Wybierz termin i sprawdź dostępność domków LONGWAVE HOME SPOT na kempingu Molo Surf w Jastarni.',body)
+
 def build():
  pages=PAGES
  source=ROOT/'sources/homepage.html';source.write_text(patch_menu(source.read_text(),''))
  spec=importlib.util.spec_from_file_location('content_builder',ROOT/'tools/build-content-pages.py');mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+ booking_page(mod)
  catalog=json.loads((SITE/'location-offers.json').read_text())['items']
  live=json.loads((ROOT/'dist/offers.json').read_text())['items']
  faq=next(p for p in pages if p['route']=='faq')['faq']
