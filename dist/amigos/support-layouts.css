@@ -43,3 +43,19 @@ main :focus-visible{outline:3px solid var(--accent-sand-ink);outline-offset:5px}
  .answer-aside .support-photo{display:none}.answer-aside h2{margin-bottom:16px}.answer-aside nav{margin-top:16px}.answer-guide{gap:32px}.answer-group{margin-top:32px}.content-page .answer-group h2{font-size:1.7rem}.answer-group summary{font-size:.96rem;gap:14px}.answer-group details>p{margin-right:0;font-size:.95rem}
 }
 @media(max-width:360px){.story-spread,.crew-frames{grid-template-columns:1fr}.story-spread .support-photo:last-child{max-width:none;padding-top:0}.story-spread .support-photo:first-child img,.story-spread .support-photo:last-child img,.crew-frames>.support-photo:first-child img,.crew-frames>.support-photo:last-child img{aspect-ratio:4/3;border-radius:22px}.crew-frames>.support-photo:last-child{margin-top:12px}.contact-email .icon{display:none}}
+
+/* Kontakt */
+.contact-channels{display:grid;grid-template-columns:1fr 1.15fr 1.35fr;padding-block:clamp(48px,7vw,110px);scroll-margin-top:100px}
+.contact-channels a{display:flex;flex-direction:column;gap:14px;padding:20px clamp(18px,2vw,40px);min-width:0}
+.contact-channels a+a{border-left:1px solid #0003}
+.contact-channels strong{font-size:clamp(21px,1.9vw,32px);font-weight:800;letter-spacing:-.04em}
+.contact-channels span{display:flex;align-items:center;gap:10px;font-size:clamp(16px,1.2vw,21px);line-height:1.45;overflow-wrap:anywhere;text-wrap:balance}
+.contact-channels .icon{flex:none;width:18px;height:18px}
+.contact-channels a:hover span,.contact-channels a:focus-visible span{text-decoration:underline;text-underline-offset:4px}
+.content-layout-contact .content-hero-copy p{text-wrap:balance}
+@media(max-width:1000px){
+ .contact-channels{grid-template-columns:1fr;padding-block:24px}
+ .contact-channels a{padding:22px 0;gap:6px}
+ .contact-channels a+a{border-left:0;border-top:1px solid #0003}
+ .contact-channels span{justify-content:space-between}
+}

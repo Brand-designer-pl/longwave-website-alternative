@@ -728,72 +728,20 @@
     "route": "kontakt",
     "title": "Porozmawiajmy o Twojej przygodzie.",
     "kicker": "Kontakt LONGWAVE",
-    "lead": "Obóz, wyjazd rodzinny, nocleg czy wspólny projekt? Jesteśmy tutaj.",
+    "lead": "Obóz dla dziecka, aktywny wyjazd, rodzinne wakacje, nocleg czy wspólny projekt? JESTEŚMY TUTAJ!",
     "image": "transfer-20261207/kontakt-kamper.webp",
-    "heading": "Napisz albo zadzwoń.",
-    "paragraphs": [
-      "Masz pytanie o program, termin lub organizację wyjazdu? Napisz do nas — pomożemy znaleźć odpowiednią ofertę i wyjaśnimy kolejne kroki.",
-      "W sprawie zaplanowanego wyjazdu podaj jego nazwę i termin. Przy pytaniu o nocleg napisz, jaki obiekt Cię interesuje, w jakich datach i dla ilu osób."
-    ],
+    "heading": "Kontakt LONGWAVE",
+    "paragraphs": [],
     "facts": [],
     "gallery": [],
     "related": [],
     "cta": null,
     "offers": null,
     "extra": "",
-    "sections": [
-      {
-        "id": "wybierz-temat",
-        "title": "W czym możemy pomóc?",
-        "text": "Wybierz temat i skontaktuj się z zespołem. Dane dzieci i dokumenty uczestników przekazuj przez aplikację, nie w ogólnym zapytaniu.",
-        "items": [
-          {
-            "title": "Wyjazdy i obozy",
-            "text": "Terminy, program, dojazd i warunki udziału.",
-            "href": "mailto:info@longwaveboards.com?subject=Wyjazdy%20LONGWAVE",
-            "label": "Zapytaj o wyjazd"
-          },
-          {
-            "title": "Noclegi",
-            "text": "Home Spot Jastarnia, apartament La Mata i pobyty grupowe.",
-            "href": "mailto:info@longwaveboards.com?subject=Noclegi%20LONGWAVE",
-            "label": "Zapytaj o nocleg"
-          },
-          {
-            "title": "Szkoły i grupy",
-            "text": "Termin, liczba uczestników i pomysł na wspólny wyjazd.",
-            "href": "mailto:info@longwaveboards.com?subject=Szko%C5%82y%20i%20grupy",
-            "label": "Porozmawiaj o grupie"
-          },
-          {
-            "title": "Eventy i współpraca",
-            "text": "Wyjazd firmowy, Surf Party lub wspólny projekt.",
-            "href": "mailto:info@longwaveboards.com?subject=Eventy%20i%20wsp%C3%B3%C5%82praca",
-            "label": "Zapytaj o współpracę"
-          },
-          {
-            "title": "Sklep i Boards",
-            "text": "Produkty, dostępność i pytania dotyczące zakupu.",
-            "href": "https://sklep.longwaveboards.com/",
-            "label": "Przejdź do sklepu"
-          },
-          {
-            "title": "Pozostałe pytania",
-            "text": "Jeśli nie wiesz, od czego zacząć, po prostu napisz.",
-            "href": "mailto:info@longwaveboards.com",
-            "label": "Napisz do LONGWAVE"
-          }
-        ]
-      }
-    ],
+    "sections": [],
     "source": "Brief LONGWAVE 2.0, s. 11–15 i 19–20; materiały marki i publiczna aplikacja. Bez niepotwierdzonych świadczeń, kwalifikacji lub przeliczników Falków.",
     "design": {
       "eyebrow": "Porozmawiajmy",
-      "wide": {
-        "src": "transfer-20261207/kontakt-do-zobaczenia.jpg",
-        "alt": "Ekipa LONGWAVE przed kamperem",
-        "caption": "Do zobaczenia na wyjeździe."
-      },
       "next": [
         [
           "Pytania i odpowiedzi",
@@ -806,7 +754,25 @@
       ]
     },
     "heroPosition": "50% 52%",
-    "heroPositionMobile": "30% 50%"
+    "heroPositionMobile": "30% 50%",
+    "heroAction": "Skontaktuj się z nami",
+    "channels": [
+      [
+        "Zadzwoń do nas",
+        "+48 882 334 889",
+        "tel:+48882334889"
+      ],
+      [
+        "Napisz do nas",
+        "info@longwaveboards.com",
+        "mailto:info@longwaveboards.com"
+      ],
+      [
+        "Masz już rezerwację?",
+        "Panel uczestnika – aplikacja LONGWAVE",
+        "https://app.longwaveboards.com/"
+      ]
+    ]
   },
   {
     "route": "faq",

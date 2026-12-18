@@ -109,6 +109,7 @@ def hero(route,title,kicker,lead,img):
  page=next((p for p in PAGES if p['route']==route),{})
  post=next((p for p in POSTS if 'blog/'+p['slug']==route),{})
  action=('Sprawdź terminy',APP+'#oferty' if route in HIDDEN_UPCOMING else '#terminy') if page.get('offers') else page.get('cta') or ('Poznaj miejsce' if route.startswith('noclegi/') else 'Czytaj historię' if route.startswith('blog/') else 'Odkryj więcej','#szczegoly')
+ if route=='kontakt':action=(page['heroAction'],'#szczegoly')
  focal=page.get('heroPosition','50% 50%'); mobile=page.get('heroPositionMobile','72% 50%' if route=='blog/szkolenia-surfingowe-nad-baltykiem' else focal)
  buttons=pill(route,action[0],action[1]) if not action[1].startswith('#') else f'<a class="pill" href="{action[1]}">{E(action[0])}{ARROW}</a>'
  if action[1]!='#szczegoly':buttons+='<a class="hero-detail" href="#szczegoly">Poznaj szczegóły<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>'
@@ -117,6 +118,7 @@ def hero(route,title,kicker,lead,img):
  wide=' content-hero--wide' if page.get('heroMobileWide') else ''
  if route=='o-longwave/opinie':wide+=' reviews-hero'
  markup=f'<section class="content-hero{wide}" style="--hero-position:{E(focal)};--hero-position-mobile:{E(mobile)}"><div class="content-hero-photo">{photo(route,img,"",False)}</div><div class="wrap content-hero-inner"><div class="content-hero-copy"><a class="content-back" href="{rel(route,"")}">LONGWAVE / {E(kicker)}</a><h1>{E(title)}</h1><p>{E(lead)}</p><div class="content-hero-actions">{buttons}</div></div></div></section>'
+ if route=='kontakt':return markup
  jumps=[('#szczegoly','Historia' if route.startswith('blog/') else 'Poznaj nas' if route.startswith('o-longwave') else 'Artykuły' if route=='blog' else 'W skrócie')]
  if page.get('gallery') or page.get('design',{}).get('galleryAnchor') or len(post.get('images',[]))>1:jumps.append(('#galeria','Galeria'))
  if page.get('sections') and route!='kontakt':jumps.append(('#'+page['sections'][0]['id'],'Informacje'))
