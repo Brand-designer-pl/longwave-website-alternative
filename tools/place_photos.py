@@ -24,13 +24,19 @@ def gallery(route):
  title,kicker,keys=GALLERIES[route];prefix='../'*(len(route.split('/'))+1)+'assets/'
  croatia=route.endswith('zagraniczne')
  note='Przygotowujemy nowy kierunek. O szczegóły i planowane terminy zapytaj nas bezpośrednio.' if croatia else 'Szczegóły zakwaterowania i dostępne warianty pobytu sprawdź w opisie wybranego terminu.'
- figures=''.join('<figure>'+image(key,prefix,'(max-width: 700px) 92vw, 60vw' if i==0 and route!='noclegi/home-spot-jastarnia' else '(max-width: 700px) 92vw, 30vw')+'<figcaption aria-hidden="true">'+E(LIB[key]['alt'])+'</figcaption></figure>' for i,key in enumerate(keys))
  if route=='noclegi/home-spot-jastarnia':
-  return ('<!-- PLACE_PHOTOS_START --><section class="place-photo-section home-spot-gallery" id="zdjecia">'
-          '<div class="wrap section"><h2>'+E(title)+'</h2><div class="hs-photos">'+figures+'</div></div></section><!-- PLACE_PHOTOS_END -->')
+  arrow='<svg class="icon action-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20C8 18 13 11 20 4M9 4C13 5 17 4 20 4C19 8 20 12 19 15"/></svg>'
+  slides=''.join('<figure>'+image(key,prefix,'(max-width: 700px) 75vw, clamp(250px, 30vw, 440px)')+'</figure>' for key in keys)
+  return ('<!-- PLACE_PHOTOS_START --><section class="brief-gallery home-spot-gallery" id="zdjecia">'
+          '<div class="wrap brief-gallery-head"><div><h2>'+E(title)+'</h2></div>'
+          '<div class="brief-gallery-controls" hidden>'
+          '<button type="button" data-gallery-prev aria-label="Poprzednie zdjęcia" aria-controls="zdjecia-track">'+arrow+'</button>'
+          '<button type="button" data-gallery-next aria-label="Następne zdjęcia" aria-controls="zdjecia-track">'+arrow+'</button>'
+          '</div></div><div class="brief-photo-track" id="zdjecia-track" tabindex="0" role="region" aria-label="Zdjęcia LONGWAVE Home Spot">'
+          +slides+'</div></section><!-- PLACE_PHOTOS_END -->')
+ figures=''.join('<figure>'+image(key,prefix,'(max-width: 700px) 92vw, 60vw' if i==0 else '(max-width: 700px) 92vw, 30vw')+'<figcaption aria-hidden="true">'+E(LIB[key]['alt'])+'</figcaption></figure>' for i,key in enumerate(keys))
  extra='<a class="pill" href="mailto:info@longwaveboards.com?subject=Wyjazd%20do%20Chorwacji">Zapytaj o Chorwację</a>' if croatia else ''
- style=' home-spot-gallery' if route=='noclegi/home-spot-jastarnia' else ''
- return '<!-- PLACE_PHOTOS_START --><section class="place-photo-section'+style+'" id="zdjecia"><div class="wrap section"><div class="place-photo-heading"><div><p class="kicker">'+E(kicker)+'</p><h2>'+E(title)+'</h2></div><p>'+note+'</p></div><div class="place-photo-grid">'+figures+'</div>'+extra+'</div></section><!-- PLACE_PHOTOS_END -->'
+ return '<!-- PLACE_PHOTOS_START --><section class="place-photo-section" id="zdjecia"><div class="wrap section"><div class="place-photo-heading"><div><p class="kicker">'+E(kicker)+'</p><h2>'+E(title)+'</h2></div><p>'+note+'</p></div><div class="place-photo-grid">'+figures+'</div>'+extra+'</div></section><!-- PLACE_PHOTOS_END -->'
 
 def moments_gallery(route):
  data=MOMENTS[route];prefix='../'*(len(route.split('/'))+1)+'assets/'

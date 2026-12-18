@@ -273,11 +273,9 @@ body main .stay-booking h2 {
 .hs-cards,.hs-camp>.wrap,.hs-icons { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(20px,3vw,52px) }
 .hs-cards img,.hs-camp img { width:100%; display:block; object-fit:cover; aspect-ratio:4/3; height:auto; border-radius:20px; margin-bottom:28px }
 .hs-original #zdjecia { margin:0 }
+.hs-original #zdjecia .brief-gallery-head h2 { margin:0 }
+.hs-original #zdjecia .brief-photo-track img { display:block; height:auto; aspect-ratio:3/4 }
 .hs-original #zdjecia h2 { font-size:clamp(1.1rem,4vw,4.2rem) }
-.hs-photos { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(14px,1.6vw,32px) }
-.hs-photos figure { margin:0 }
-.hs-photos img { width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; border-radius:16px }
-.hs-photos figcaption { font-size:.875rem; margin-top:10px }
 .hs-icons { margin:28px auto; padding:0; list-style:none; gap:24px; text-align:left; max-width:920px }
 .hs-icons li { display:flex; gap:16px; align-items:center; font-weight:650; line-height:1.45; font-size:clamp(1rem,1.35vw,1.2rem) }
 .hs-icons svg { flex:none; width:34px; height:34px; stroke:currentColor; stroke-width:1.65; stroke-linecap:round; stroke-linejoin:round; fill:none }
@@ -297,7 +295,6 @@ body main .stay-booking h2 {
   .hs-camp>.wrap,.hs-cards { grid-template-columns:1fr; gap:32px }
   .hs-camp-photos { position:static }
   .hs-camp-photos img { border-radius:14px }
-  .hs-photos { grid-template-columns:repeat(2,minmax(0,1fr)) }
   .hs-original .location-hero h1 { font-size:10vw }
   .hs-original .location-tabs { gap:0 3vw; padding:4px 6px }
   .hs-original .location-tabs a { font-size:clamp(.69rem,3.1vw,.94rem) }
