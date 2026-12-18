@@ -277,6 +277,9 @@ def copy(blocks, activity_icons=None, route=None):
   if b.get('linkHomeSpot') and route:
    target=href(route,'noclegi/home-spot-jastarnia/')
    text=text.replace('LONGWAVE HOME SPOT',f'<a href="{E(target)}"><strong><u>LONGWAVE HOME SPOT</u></strong></a>',1)
+  if b.get('linkReviews') and route:
+   target=href(route,'o-longwave/opinie/')
+   text=f'<a href="{E(target)}"><strong><u>{text}</u></strong></a>'
   if b.get('linkOffers'):
    text+=' <a href="https://app.longwaveboards.com/#oferty"><strong><u>Sprawdź w aplikacji</u></strong></a>'
   if b.get('linkAcademy'):
@@ -551,7 +554,8 @@ def build():
   herocta='<a class="pill" href="'+(hero_target if p.get('destinationLayout') or p.get('sailingLayout') else cta)+'">'+label+ARROW+'</a>'
   heading='<h1>'+E(p['title'])+'</h1>'
   if p.get('heroSubtitle'):
-   heading+=f'<p class="festival-subtitle">{E(p["heroSubtitle"])}<br><strong>{E(p["heroClaim"])}</strong></p>'
+   claim=f'<br><strong>{E(p["heroClaim"])}</strong>' if p.get('heroClaim') else ''
+   heading+=f'<p class="festival-subtitle">{E(p["heroSubtitle"])}{claim}</p>'
   if p.get('heroHeading'):
    lead='<p>'+E(p['heroLead'])+'</p>' if p.get('heroLead') else ''
    heading=('<div class="camp-headline'+(' sailing-headline' if p.get('sailingLayout') else '')+'"><span>'+E(p['title'].upper())+'</span>'

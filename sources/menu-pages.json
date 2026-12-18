@@ -5639,7 +5639,7 @@
             },
             {
               "type": "p",
-              "text": "Na co dzień tworzymy treści, projektujemy kolekcje, ustalamy programy obozów, organizujemy eventy i dopracowujemy kolejne pomysły."
+              "text": "Na co dzień tworzymy kolekcje, przygotowujemy autorskie programy obozów dla dzieci i młodzieży, organizujemy wydarzenia, dobieramy kadrę i dopracowujemy kolejne pomysły."
             },
             {
               "type": "p",
@@ -5670,7 +5670,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "Oboje mamy ogromne doświadczenie w pracy z dziećmi i młodzieżą, ale jest jeszcze malutki detal, ale chyba dosyć istotny."
+              "text": "Oboje mamy wieloletnie doświadczenie w pracy z dziećmi i młodzieżą, ale jest jeszcze jeden mały, choć bardzo istotny detal."
             },
             {
               "type": "p",
@@ -5678,7 +5678,7 @@
             },
             {
               "type": "p",
-              "text": "Pamiętamy wszystko, emocje, nowe znajomości, pierwsze samodzielne wyjazdy i ekscytację, kiedy zaczynało się coś nowego."
+              "text": "Pamiętamy te emocje, nowe znajomości, pierwsze samodzielne wyjazdy i ekscytację, kiedy zaczynało się coś nowego."
             },
             {
               "type": "p",
@@ -5686,15 +5686,27 @@
             },
             {
               "type": "p",
-              "text": "Tak rozwijamy nasz autorski program LONGWAVE CAMP - łączący sport, naukę, kreatywność, rozwój i zabawę."
+              "text": "Tak rozwijamy nasz autorski program LONGWAVE CAMP – obozy i kolonie dla dzieci i młodzieży, które łączą sport, naukę, kreatywność, rozwój i dobrą zabawę."
             },
             {
               "type": "p",
-              "text": "Stawiamy na kameralne grupy, indywidualne podejście i różnorodne aktywności. Chcemy inspirować, pokazywać nowe możliwości, rozwijać zainteresowania i zachęcać do próbowania rzeczy, których wcześniej może brakowało odwagi spróbować."
+              "text": "Organizujemy aktywne wakacje nad morzem w Jastarni, Łazach i Dąbkach oraz wyjazdy zagraniczne."
             },
             {
               "type": "p",
-              "text": "Najbardziej zależy nam jednak na tym, żeby każdy uczestnik czuł się komfortowo, swobodnie i mógł wynieść z wyjazdu jak najwięcej."
+              "text": "Stawiamy na kameralne grupy, indywidualne podejście, wykwalifikowaną kadrę i różnorodne aktywności."
+            },
+            {
+              "type": "p",
+              "text": "Chcemy inspirować, pokazywać nowe możliwości, rozwijać zainteresowania i zachęcać do próbowania nowych rzeczy."
+            },
+            {
+              "type": "p",
+              "text": "Najbardziej zależy nam jednak na tym, żeby każdy uczestnik czuł się komfortowo, bezpiecznie i mógł wynieść z wyjazdu jak najwięcej."
+            },
+            {
+              "type": "strong",
+              "text": "WIĘCEJ NIŻ WAKACJE. WIĘCEJ NIŻ OBÓZ."
             }
           ],
           "image": "historia-oboz",
@@ -5734,6 +5746,11 @@
             {
               "type": "p",
               "text": "Chcemy pokazywać, ile radości może dawać aktywny styl życia, wspierać rozwój i tworzyć przestrzeń, w której ludzie dobrze się ze sobą czują."
+            },
+            {
+              "type": "p",
+              "text": "Poznaj opinie rodziców i uczestników LONGWAVE.",
+              "linkReviews": true
             }
           ],
           "image": "o-nas-praca",
@@ -5797,7 +5814,12 @@
         "o-nas-galeria-19",
         "o-nas-galeria-20"
       ],
-      "story": true
+      "story": true,
+      "heroSubtitle": "ZUZIA I TOMEK - TWÓRCY LONGWAVE",
+      "contactCopy": [
+        "Masz pytanie?",
+        "Zuzia i Tomek - LONGWAVE"
+      ]
     },
     {
       "route": "o-longwave/club",
