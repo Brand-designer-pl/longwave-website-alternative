@@ -5826,7 +5826,7 @@
       "kicker": "Ludzie, których łączy LONGWAVE",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "To Wy tworzycie LONGWAVE!"
         },
         {
@@ -5843,11 +5843,19 @@
         },
         {
           "type": "p",
-          "text": "Jedni poznali nas na obozie wiele lat temu, inni podczas eventu, rodzinnego wyjazdu, warsztatów czy spotkania na wodzie."
+          "text": "Spotykamy się na obozach dla dzieci i młodzieży, aktywnych wyjazdach zagranicznych, rodzinnych festiwalach, warsztatach i podczas wspólnych przygód na wodzie."
         },
         {
           "type": "p",
-          "text": "I właśnie Wy sprawiacie, że LONGWAVE jest tym, czym jest!"
+          "text": "Niektórzy są z nami od pierwszych campów, inni dopiero rozpoczynają swoją historię z LONGWAVE."
+        },
+        {
+          "type": "p",
+          "text": "Każdy wnosi do naszej społeczności coś swojego."
+        },
+        {
+          "type": "p",
+          "text": "I to jest w tym wszystkim najpiękniejsze!"
         },
         {
           "type": "p",
@@ -5935,10 +5943,6 @@
             },
             {
               "type": "p",
-              "text": "Stawiamy na kameralne grupy, wzajemne wsparcie i dobrą integrację — bez niepotrzebnych podziałów."
-            },
-            {
-              "type": "p",
               "text": "Uwielbiamy obserwować, jak uczestnicy nawzajem się motywują. Ktoś przełamuje strach, ktoś robi pierwszy ślizg, ktoś odkrywa zupełnie nową zajawkę, a cała ekipa cieszy się razem z nim."
             },
             {
@@ -5982,7 +5986,17 @@
             }
           ],
           "image": "community-pokolenia",
-          "kind": "split"
+          "kind": "split",
+          "endLinks": [
+            {
+              "label": "Poznaj Festiwal LONGWAVE.",
+              "target": "wyjazdy/festiwal-longwave/"
+            },
+            {
+              "label": "Poznaj wyjazdy dla dorosłych i rodzin.",
+              "target": "wyjazdy/"
+            }
+          ]
         },
         {
           "title": "ROZWIJAMY SIĘ RAZEM",
@@ -5993,35 +6007,39 @@
             },
             {
               "type": "p",
-              "text": "Na naszych wyjazdach uczymy się nowych sportów, rozwijamy umiejętności, odkrywamy zainteresowania i zdobywamy doświadczenia, które zostają z nami znacznie dłużej niż sam wyjazd."
+              "text": "Podczas naszych obozów i wyjazdów uczymy się sportów wodnych, rozwijamy kreatywność, zdobywamy praktyczną wiedzę i uczymy się współpracy."
             },
             {
               "type": "p",
-              "text": "W programach pojawiają się nie tylko sporty wodne, ale też warsztaty kreatywne, zajęcia z pierwszej pomocy, joga, rozmowy, wykłady i aktywności, które uczą współpracy."
+              "text": "Windsurfing, warsztaty kreatywne, pierwsza pomoc, joga, rozmowy i wspólne projekty."
             },
             {
               "type": "p",
-              "text": "Z roku na rok rozwijamy nasze projekty o nowe pomysły i praktyki."
+              "text": "Ale rozwój to dla nas coś znacznie większego niż zdobywanie kolejnych umiejętności."
             },
             {
               "type": "p",
-              "text": "Bo sami wiemy, jak ważna jest świadomość, uważność, ruch i dbanie o siebie - zarówno fizycznie, jak i mentalnie."
+              "text": "To również samodzielność, pewność siebie, odpowiedzialność, uważność i budowanie relacji z innymi ludźmi."
             },
             {
               "type": "p",
-              "text": "Chcemy przekazywać tę zajawkę dalej. Szczególnie młodemu pokoleniu."
+              "text": "Szczególnie ważne jest dla nas przekazywanie tych wartości młodemu pokoleniu."
             },
             {
               "type": "p",
-              "text": "Nie chodzi tylko o to, żeby nauczyć się pływać na desce."
+              "text": "Dlatego tworzymy również autorski Program Liderski LONGWAVE."
             },
             {
-              "type": "p",
-              "text": "Chodzi o odwagę, samodzielność, przyjaźnie, rozwój i odkrywanie własnych możliwości."
+              "type": "strong",
+              "text": "Z OBOZOWICZA DO KADRY LONGWAVE!"
             }
           ],
           "image": "community-sport",
-          "kind": "split"
+          "kind": "split",
+          "endAction": {
+            "label": "Poznaj Program Liderski",
+            "target": "o-longwave/program-liderski/"
+          }
         },
         {
           "title": "TO, CO ZOSTAJE PO WYJEŹDZIE",
@@ -6060,7 +6078,11 @@
             }
           ],
           "image": "community-po-wyjezdzie",
-          "kind": "split"
+          "kind": "split",
+          "endAction": {
+            "label": "Poznaj opinie naszej społeczności",
+            "target": "o-longwave/opinie/"
+          }
         },
         {
           "title": "DZIĘKUJEMY, ŻE JESTEŚCIE!",

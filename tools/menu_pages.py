@@ -337,6 +337,8 @@ def section(route,s,i):
   content=f'<div class="brief-day"{attrs}>'+content+'</div>'
  if ident=='nie-zapomnij' and route=='wyjazdy/dabki':
   content+=button(route,'Zobacz pełną listę rzeczy do zabrania na obóz.','blog/oboz-sportowy-co-zabrac-nad-morze-lista-rzeczy/')
+ for link in s.get('endLinks', []):
+  content+=f'<p><a href="{E(href(route,link["target"]))}"><strong><u>{E(link["label"])}</u></strong></a></p>'
  if s.get('endAction'):
   action=s['endAction']
   content+=button(route,action['label'],action['target'],'style="max-width:100%;white-space:normal;height:auto;text-align:center;padding-block:14px"')
