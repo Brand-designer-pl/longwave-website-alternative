@@ -59,3 +59,7 @@ main :focus-visible{outline:3px solid var(--accent-sand-ink);outline-offset:5px}
  .contact-channels a+a{border-left:0;border-top:1px solid #0003}
  .contact-channels span{justify-content:space-between}
 }
+@media (scripting: none) and (min-width: 1001px){
+ .content-layout-contact .nav-shell > .nav-toggle{min-width:0;flex:1}
+ .content-layout-contact .nav-shell .nav-toggle > nav{flex-wrap:wrap;justify-content:center;gap:0 16px}
+}
