@@ -276,6 +276,8 @@ def copy(blocks, activity_icons=None):
   tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
   if b.get('linkOffers'):
    text+=' <a href="https://app.longwaveboards.com/#oferty"><strong><u>Sprawdź w aplikacji</u></strong></a>'
+  if b.get('linkHomeSpot'):
+   text=text.replace('LONGWAVE HOME SPOT','<a href="../../noclegi/home-spot-jastarnia/"><strong><u>LONGWAVE HOME SPOT</u></strong></a>',1)
   if b.get('linkAcademy'):
    academy='Akademia Windsurfingu Pana Nikodema'
    text=text.replace(academy, f'<a href="https://awpn.pl/"><strong><u>{academy}</u></strong></a>')
@@ -302,7 +304,15 @@ def section(route,s,i):
    if b['type']=='li':
     label=b['text'].partition(' – ')[0]
     if label not in icons:icons[label]=activity_icon(label)
- content=copy(s['blocks'],icons)
+ if s.get('collapsibleOptions'):
+  blocks=s['blocks']
+  starts=[j for j,b in enumerate(blocks) if b['type']=='h3']
+  content=copy(blocks[:starts[0]])
+  for start,end in zip(starts,starts[1:]+[len(blocks)]):
+   content+=(f'<details><summary><span>{E(blocks[start]["text"])}</span></summary>'
+             f'<div class="brief-details-body">{copy(blocks[start+1:end])}</div></details>')
+ else:
+  content=copy(s['blocks'],icons)
  heading=f'<h2>{E(s["title"])}</h2>'
  if not s["blocks"] and not s.get("image"):return f'<section class="brief-statement wrap" id="{ident}">{heading}</section>'
  if kind=='accordion':return f'<section class="wrap brief-accordion" id="{ident}"><details><summary>{E(s["title"])}</summary><div class="brief-details-body">{content}</div></details></section>'

@@ -4761,7 +4761,8 @@
           ],
           "image": "oferta-grupy-pomysl",
           "kind": "split",
-          "id": "opis"
+          "id": "opis",
+          "collapsibleOptions": true
         },
         {
           "title": "LONGWAVE HOME SPOT – TWOJA BAZA NA PÓŁWYSPIE",
@@ -4772,7 +4773,8 @@
             },
             {
               "type": "p",
-              "text": "Baza znajduje się na terenie kempingu Molo Surf w Jastarni. To miejsce, w którym można połączyć sport, odpoczynek, pracę i wspólne spędzanie czasu."
+              "text": "LONGWAVE HOME SPOT znajduje się na terenie kempingu Molo Surf w Jastarni. To miejsce, w którym można połączyć sport, odpoczynek, pracę i wspólne spędzanie czasu.",
+              "linkHomeSpot": true
             },
             {
               "type": "p",
@@ -4958,6 +4960,10 @@
             {
               "type": "p",
               "text": "Napiszcie do nas, opowiedzcie o swojej ekipie, a zobaczymy, co możemy razem stworzyć!"
+            },
+            {
+              "type": "p",
+              "text": "Wyjazd firmowy, camp sportowy, warsztaty, retreat, spotkanie społeczności czy weekend nad morzem?"
             }
           ],
           "image": null,
@@ -4980,7 +4986,14 @@
       ],
       "contact": true,
       "galleryLabel": "#wyjazdydlagrup",
-      "galleryAfter": "zakwaterowanie"
+      "galleryAfter": "zakwaterowanie",
+      "contactCopy": [
+        "MASZ PYTANIE?",
+        "Planujecie wyjazd dla swojej firmy, grupy lub społeczności?",
+        "Chcecie wynająć naszą bazę w Jastarni albo stworzyć z nami zupełnie nowe wydarzenie?",
+        "Odezwijcie się do nas!",
+        "Zuzia i Tomek - LONGWAVE"
+      ]
     },
     {
       "route": "eventy/zielone-szkoly",
