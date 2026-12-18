@@ -46,11 +46,25 @@ def refresh(output, base):
     noun = 'opinia' if count == 1 else 'opinie' if count % 10 in (2, 3, 4) and count % 100 not in (12, 13, 14) else 'opinii'
     score = f"{summary['rating']:.1f}".replace('.', ',')
     label = f'{checked.day} {MONTHS[checked.month - 1]} {checked.year}'
-    markup = (f'<p data-google-summary><strong><a href="{html.escape(MAP)}">{score}/5 w Google · {count} {noun}</a>'
-              f'</strong><br><small>Stan na <time datetime="{checked.date()}">{label}</time></small></p>')
+    star = 'M12 1.5 15.3 8.3 23 9.4 17.5 14.8 18.8 22.4 12 18.8 5.2 22.4 6.5 14.8 1 9.4 8.7 8.3Z'
+    stars = ''.join(f'<path transform="translate({28*i} 0)" d="{star}"/>' for i in range(5))
+    fill = 100 * summary['rating'] / 5
+    markup = (
+        f'<p data-google-summary><a href="{html.escape(MAP)}">'
+        f'<strong>{score}<span>/5</span></strong>'
+        f'<span class="rating-details"><svg aria-hidden="true" viewBox="0 0 136 24">'
+        f'<defs><linearGradient id="rating-gold"><stop offset="{fill}%" stop-color="#eb9c09"/>'
+        f'<stop offset="{fill}%" stop-color="#d5cdba"/></linearGradient></defs>'
+        f'<g fill="url(#rating-gold)">{stars}</g></svg>'
+        f'<b>{count} {noun} w Google</b>'
+        f'<small>Stan na <time datetime="{checked.date()}">{label}</time></small></span></a></p>'
+    )
     page = output / 'o-longwave/opinie/index.html'
     content = page.read_text()
     if content.count('<p data-google-summary>') != 1:
         raise ValueError('Missing unique Google summary on reviews page')
+    if '<div class="rating-panel">' not in content:
+        content = re.sub(r'<p data-google-summary>.*?</p>\s*<div class="review-actions">.*?</div>',
+                         r'<div class="rating-panel">\g<0></div>', content, count=1, flags=re.S)
     page.write_text(re.sub(r'<p data-google-summary>.*?</p>', lambda _: markup, content, count=1, flags=re.S))
     (output / SNAPSHOT).write_text(json.dumps(summary, ensure_ascii=False) + '\n')
