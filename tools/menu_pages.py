@@ -277,9 +277,6 @@ def copy(blocks, activity_icons=None, route=None):
   if b.get('linkHomeSpot') and route:
    target=href(route,'noclegi/home-spot-jastarnia/')
    text=text.replace('LONGWAVE HOME SPOT',f'<a href="{E(target)}"><strong><u>LONGWAVE HOME SPOT</u></strong></a>',1)
-  if b.get('linkReviews') and route:
-   target=href(route,'o-longwave/opinie/')
-   text=f'<a href="{E(target)}"><strong><u>{text}</u></strong></a>'
   if b.get('linkOffers'):
    text+=' <a href="https://app.longwaveboards.com/#oferty"><strong><u>Sprawdź w aplikacji</u></strong></a>'
   if b.get('linkAcademy'):
@@ -340,6 +337,9 @@ def section(route,s,i):
   content=f'<div class="brief-day"{attrs}>'+content+'</div>'
  if ident=='nie-zapomnij' and route=='wyjazdy/dabki':
   content+=button(route,'Zobacz pełną listę rzeczy do zabrania na obóz.','blog/oboz-sportowy-co-zabrac-nad-morze-lista-rzeczy/')
+ if s.get('endAction'):
+  action=s['endAction']
+  content+=button(route,action['label'],action['target'],'style="max-width:100%;white-space:normal;height:auto;text-align:center;padding-block:14px"')
  photo_class=" brief-section-photo--portrait" if s.get("portraitPhoto") else ""
  pic=f'<figure class="brief-section-photo{photo_class}">{image(route,s["image"])}</figure>' if s.get('image') else ''
  if kind=='note':heading='<span class="brief-tape">OFFLINE IS THE NEW LUXURY</span>'+heading

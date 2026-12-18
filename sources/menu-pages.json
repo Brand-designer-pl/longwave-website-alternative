@@ -5746,15 +5746,14 @@
             {
               "type": "p",
               "text": "Chcemy pokazywać, ile radości może dawać aktywny styl życia, wspierać rozwój i tworzyć przestrzeń, w której ludzie dobrze się ze sobą czują."
-            },
-            {
-              "type": "p",
-              "text": "Poznaj opinie rodziców i uczestników LONGWAVE.",
-              "linkReviews": true
             }
           ],
           "image": "o-nas-praca",
-          "kind": "split"
+          "kind": "split",
+          "endAction": {
+            "label": "Poznaj opinie rodziców i uczestników LONGWAVE.",
+            "target": "o-longwave/opinie/"
+          }
         },
         {
           "title": "TA HISTORIA CAŁY CZAS TRWA",
