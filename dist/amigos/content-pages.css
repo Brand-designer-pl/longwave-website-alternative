@@ -185,7 +185,7 @@ body.content-article main .content-hero h1 {
   .blog-actions .pill {width:100%;justify-content:center}
 }
 @media(min-width:701px) {
-  body:is(.content-article,:has(.blog-cover)):not(.has-fullscreen-menu) .nav-shell > .nav-toggle {min-width:0;flex:1}
+  html:not(.has-fullscreen-menu) body:is(.content-article,:has(.blog-cover)) .nav-shell > .nav-toggle {min-width:0;flex:1}
 }
 .content-article .archive-note .pill {background:#111;color:#fff}
 .content-article .archive-note .pill:hover {background:#34322b;color:#fff}
