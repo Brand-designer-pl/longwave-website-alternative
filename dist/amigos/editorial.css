@@ -779,3 +779,9 @@ body dialog.mobile-menu-dialog[open] nav > a {
   line-height: 1.2 !important;
   text-wrap: balance;
 }
+
+@media (scripting: none) and (min-width:901px){
+  .nav-shell > .nav-toggle{flex:1;min-width:0}
+  .nav-shell .nav-toggle[open] > nav{flex-wrap:wrap;justify-content:center;gap:0 16px}
+  .nav-shell nav > details[open]{z-index:2}
+}

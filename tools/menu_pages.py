@@ -15,11 +15,11 @@ MENU = [
  ('Obozy dla dzieci i młodzieży', [
   ('Wszystkie obozy dla dzieci i młodzieży', 'wyjazdy/obozy-dla-dzieci/'),
   ('Jastarnia', 'wyjazdy/jastarnia/'), ('Łazy', 'wyjazdy/lazy/'),
-  ('Dąbki', 'wyjazdy/dabki/'), ('Grecja', GREECE), ('Kalendarz 2027', '#wyjazdy'),
+  ('Dąbki', 'wyjazdy/dabki/'), ('Grecja', GREECE), ('Kalendarz 2027', '#kalendarz'),
  ]),
- ('Wyjazdy dla każdego', [
+ ('Wyjazdy dla dorosłych i rodzin', [
   ('Wszystkie wyjazdy', 'wyjazdy/'), ('Festiwal LONGWAVE', 'wyjazdy/festiwal-longwave/'),
-  ('Grecja Rodos', GREECE), ('Rejsy w Chorwacji', 'wyjazdy/rejsy-chorwacja/'),
+  ('Grecja', GREECE), ('Rejsy w Chorwacji', 'wyjazdy/rejsy-chorwacja/'),
  ]),
  ('Dla grup i organizatorów', [
   ('Oferta dla grup', 'eventy/dla-firm/'), ('Zielone szkoły', 'eventy/zielone-szkoly/'),
