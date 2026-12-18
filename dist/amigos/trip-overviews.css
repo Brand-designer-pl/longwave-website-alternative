@@ -234,3 +234,19 @@ body.content-page main > .overview-hero.camp-hero h1 {
 @media (max-width: 900px) {
   #bezpieczenstwo .overview-team { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
 }
+
+/* Adult and family trip overview only. */
+.adult-trips .content-hero-copy > p { max-width:64ch; margin-block: .8em; text-wrap:pretty }
+.adult-trips .overview-lead { max-width:72ch; text-wrap:pretty }
+.adult-trips .overview-lead + .overview-lead { margin-top:.65em }
+.adult-trips #opinie .overview-reviews { margin-top:2rem }
+.adult-trips #wiecej li { padding:clamp(1rem,2vw,2rem) 0; border-top:1px solid rgb(0 0 0 / .24) }
+.adult-trips #wiecej li svg { width:3rem; height:3rem; stroke-width:1.9; margin-bottom:1.1rem }
+.adult-trips #wiecej h3 { font-size:clamp(1.2rem,1.55vw,1.55rem); line-height:1.2; font-weight:800 }
+.adult-trips #wiecej li p { line-height:1.55; text-wrap:pretty }
+@media(max-width:700px) {
+  .adult-trips #wiecej ul { grid-template-columns:1fr; gap:0 }
+  .adult-trips #wiecej li { display:grid; grid-template-columns:2.5rem 1fr; gap:.4rem 1rem }
+  .adult-trips #wiecej li svg { grid-row:span 2; width:2.5rem; height:2.5rem }
+  .adult-trips #wiecej li p { margin:0 }
+}
