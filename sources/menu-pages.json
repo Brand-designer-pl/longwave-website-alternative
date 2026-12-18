@@ -6670,32 +6670,24 @@
       "kicker": "PROGRAM LIDERSKI LONGWAVE | 14+",
       "intro": [
         {
-          "type": "p",
+          "type": "h2",
           "text": "Od uczestnika do kadry LONGWAVE"
         },
         {
           "type": "p",
-          "text": "Jeździsz z nami na obozy, znasz już klimat LONGWAVE i czujesz, że chcesz czegoś więcej?"
+          "text": "Jeździsz z nami na obozy, znasz już nasz klimat i czujesz, że czas na coś więcej?"
         },
         {
           "type": "p",
-          "text": "To może być początek zupełnie nowej przygody!"
+          "text": "Stworzyliśmy autorski Program Liderski LONGWAVE dla naszych obozowiczów od 14. roku życia, którzy chcą rozwijać swoje umiejętności, zdobywać pierwsze doświadczenia i poznawać organizację wyjazdów od drugiej strony."
         },
         {
           "type": "p",
-          "text": "Program Liderski stworzyliśmy dla naszych obozowiczów, którzy chcą spróbować swoich sił po drugiej stronie organizacji wyjazdów, zdobywać doświadczenie, rozwijać nowe umiejętności i dalej być częścią naszej ekipy."
+          "text": "To przestrzeń do działania, odkrywania własnych możliwości, rozwijania kreatywności i nauki odpowiedzialności."
         },
         {
           "type": "p",
-          "text": "Tutaj możesz wykazać się kreatywnością, sprawdzić w organizacji, nauczyć się odpowiedzialności i przede wszystkim przekonać się, jak odnajdujesz się w nowej roli."
-        },
-        {
-          "type": "p",
-          "text": "A to wszystko w miejscu, które już dobrze znasz, wśród ludzi z tą samą zajawką!"
-        },
-        {
-          "type": "p",
-          "text": "Nowe wyzwania, ekstra ludzie i pierwsze kroki w stronę własnej zawodowej przygody!"
+          "text": "A to wszystko w miejscu, które już dobrze znasz, wśród ludzi z tą samą zajawką! Nowe wyzwania, ekstra ludzie i pierwsze kroki w stronę własnej zawodowej przygody!"
         }
       ],
       "hero": "program-liderski-hero-grupa",
@@ -6767,23 +6759,23 @@
             },
             {
               "type": "p",
-              "text": "Zaczynamy przygodę!"
+              "text": "ZACZYNAMY PRZYGODĘ!"
             },
             {
               "type": "p",
-              "text": "Przyjeżdżasz na wybrany LONGWAVE CAMP i bierzesz udział w programie wyjazdu, jednocześnie poznając wybrane zadania organizacyjne."
+              "text": "Przyjeżdżasz na wybrany LONGWAVE CAMP i poznajesz organizację obozu z zupełnie nowej perspektywy."
             },
             {
               "type": "p",
-              "text": "Pod okiem naszej kadry możesz pomagać w przygotowaniu materiałów, współtworzyć pomysły na integracje, wspierać organizację wydarzeń i realizować własne zadania liderskie."
+              "text": "Pod okiem naszej kadry możesz współtworzyć pomysły na zajęcia, pomagać w przygotowaniu warsztatów, realizować zadania liderskie i rozwijać swoje umiejętności organizacyjne."
             },
             {
               "type": "p",
-              "text": "To moment, w którym możesz sprawdzić swoje możliwości, nauczyć się czegoś nowego i przekonać się, czy taka rola sprawia Ci przyjemność."
+              "text": "To czas na odkrywanie własnych mocnych stron i sprawdzenie się w nowej roli."
             },
             {
               "type": "p",
-              "text": "Staż można realizować również podczas wybranych campów młodzieżowych, jeśli przewiduje to program danego turnusu."
+              "text": "Wciąż jesteś uczestnikiem obozu, a wszystkie zadania realizujesz pod nadzorem kadry, w zakresie dostosowanym do Twojego wieku i możliwości."
             },
             {
               "type": "h3",
@@ -6976,52 +6968,33 @@
               "text": "To, czego nauczysz się podczas stażu, może przydać Ci się nie tylko na obozach."
             },
             {
-              "type": "h3",
-              "text": "KOMUNIKACJA"
-            },
-            {
-              "type": "p",
-              "text": "Łatwiejsze nawiązywanie kontaktów i współpraca z ludźmi w różnym wieku."
-            },
-            {
-              "type": "h3",
-              "text": "SAMODZIELNOŚĆ"
-            },
-            {
-              "type": "p",
-              "text": "Więcej pewności siebie i odwagi w podejmowaniu nowych wyzwań."
-            },
-            {
-              "type": "h3",
-              "text": "ODPOWIEDZIALNOŚĆ"
-            },
-            {
-              "type": "p",
-              "text": "Realizacja powierzonych zadań i dotrzymywanie ustaleń."
-            },
-            {
-              "type": "h3",
-              "text": "KREATYWNOŚĆ"
-            },
-            {
-              "type": "p",
-              "text": "Tworzenie nowych pomysłów i szukanie ciekawych rozwiązań."
-            },
-            {
-              "type": "h3",
-              "text": "ORGANIZACJA CZASU"
-            },
-            {
-              "type": "p",
-              "text": "Planowanie, ustalanie priorytetów i dobra współpraca."
-            },
-            {
-              "type": "h3",
-              "text": "EMPATIA I PRACA W ZESPOLE"
-            },
-            {
-              "type": "p",
-              "text": "Zrozumienie potrzeb innych, wzajemne wsparcie i działanie razem."
+              "type": "skills",
+              "items": [
+                {
+                  "label": "KOMUNIKACJA",
+                  "icon": "chat"
+                },
+                {
+                  "label": "SAMODZIELNOŚĆ",
+                  "icon": "compass"
+                },
+                {
+                  "label": "ODPOWIEDZIALNOŚĆ",
+                  "icon": "shield"
+                },
+                {
+                  "label": "KREATYWNOŚĆ",
+                  "icon": "bulb"
+                },
+                {
+                  "label": "ORGANIZACJA CZASU",
+                  "icon": "schedule"
+                },
+                {
+                  "label": "EMPATIA I PRACA W ZESPOLE",
+                  "icon": "care"
+                }
+              ]
             },
             {
               "type": "p",
@@ -7091,7 +7064,11 @@
             }
           ],
           "image": "liderzy-dlaczego",
-          "kind": "split"
+          "kind": "split",
+          "endAction": {
+            "label": "Poznaj LONGWAVE Community",
+            "target": "o-longwave/community/"
+          }
         },
         {
           "title": "JAK DOŁĄCZYĆ?",
@@ -7179,7 +7156,9 @@
         "liderzy-historia",
         "liderzy-galeria-13"
       ],
-      "contact": true
+      "contact": true,
+      "heroSubtitle": "NOWE WYZWANIA. NOWE MOŻLIWOŚCI. TA SAMA ZAJAWKA!",
+      "technicalHeading": "Program Liderski LONGWAVE – od uczestnika do kadry"
     },
     {
       "route": "faq",

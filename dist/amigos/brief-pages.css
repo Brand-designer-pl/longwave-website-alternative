@@ -534,3 +534,21 @@ body.brief-page .sailing-intro > .kicker {
 @media print {
   .brief-day[role="region"] { max-height: none; overflow: visible; }
 }
+
+/* Program liderski */
+.brief-hero-copy .leader-h1 {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.leader-title {font:700 clamp(38px,6.6vw,104px)/1.04 "Druk Wide",sans-serif;letter-spacing:-.05em;max-width:100%;text-wrap:balance}
+.brief-hero-copy:has(.leader-title) .festival-subtitle {font-weight:800}
+body.brief-page main:has(.leader-title) .brief-program-steps details > p {margin-block:0;padding-block:0}
+body.brief-page main:has(.leader-title) .brief-program-steps details > p:first-of-type {margin-top:12px}
+body.brief-page main:has(.leader-title) .brief-program-steps details > p:last-child {margin-bottom:16px}
+.brief-copy .leader-skills {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:24px 0}
+.brief-copy .leader-skills li {display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:12px;border:1px solid #1113;border-radius:12px;padding:18px 4px;margin:0;font:700 clamp(11px,.88vw,15px)/1.35 Manrope,sans-serif;text-wrap:balance}
+.leader-skills svg {width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1100px){
+  .brief-copy .leader-skills {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+  .leader-title {font-size:8.7vw}
+  .brief-hero:has(.leader-title) {min-height:540px}
+}

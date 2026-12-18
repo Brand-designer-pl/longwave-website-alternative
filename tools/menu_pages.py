@@ -39,6 +39,8 @@ MENU = [
 ]
 
 FEATURE_ICONS = {
+ 'bulb': 'M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9ZM9 20h6m-5 2h4M12 17v-6l-2-2m2 2 2-2',
+ 'schedule': 'M10 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v3M7 2v4m9-4v4M3 9h12m2 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Zm0 3v3l2 1',
  'house': 'M3 11l9-8 9 8v10H3Zm6 10v-8h6v8',
  'pin': 'M19 9c0 5-7 12-7 12S5 14 5 9a7 7 0 1 1 14 0ZM12 7a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z',
  'surf': 'M3 17c3 0 4-2 7-2s4 2 7 2 4-2 5-2M3 21c3 0 4-2 7-2s4 2 7 2 4-2 5-2M5 13c4-5 8-8 15-9-1 5-4 8-7 10',
@@ -273,6 +275,11 @@ def copy(blocks, activity_icons=None, route=None):
  for b in blocks:
   if b['type']=='li' and not inlist:out+='<ul class="packing-list" role="list">' if b.get('packingIcon') else '<ul class="activity-grid" role="list">' if activity_icons else '<ul>';inlist=True
   if b['type']!='li' and inlist:out+='</ul>';inlist=False
+  if b['type']=='skills':
+   out+='<ul class="leader-skills" role="list">'+''.join(
+    f'<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{FEATURE_ICONS[item["icon"]]}"/></svg>{E(item["label"])}</li>'
+    for item in b['items'])+'</ul>'
+   continue
   tag=b['type'];text=re.sub(r'(?<!\w)([aiouwzAIOUWZ]) +', r'\1&nbsp;', E(b['text'])).replace('\n','<br>')
   if b.get('linkHomeSpot') and route:
    target=href(route,'noclegi/home-spot-jastarnia/')
@@ -561,6 +568,9 @@ def build():
   heading='<h1>'+E(p['title'])+'</h1>'
   if p.get('titleSuffix'):
    heading=f'<h1 style="text-transform:uppercase;font-size:min(6.25vw,96px) !important;max-width:100%">{E(p["title"].removesuffix(p["titleSuffix"]))}<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">{E(p["titleSuffix"])}</span></h1>'
+  if p.get('technicalHeading'):
+   heading=(f'<h1 class="leader-h1">{E(p["technicalHeading"])}</h1>'
+            f'<span class="leader-title" aria-hidden="true">{E(p["title"].upper())}</span>')
   if p.get('heroSubtitle'):
    claim=f'<br><strong>{E(p["heroClaim"])}</strong>' if p.get('heroClaim') else ''
    heading+=f'<p class="festival-subtitle">{E(p["heroSubtitle"])}{claim}</p>'
