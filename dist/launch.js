@@ -11,3 +11,8 @@ if (campaignEnabled && (preview || Date.now() >= startsAt)) {
     element.hidden = false;
   });
 }
+
+const campPromo = document.querySelector('[data-camp-promo]');
+if (campPromo && Date.now() < Date.parse('2027-04-01T00:00:00+02:00')) {
+  campPromo.hidden = false;
+}
