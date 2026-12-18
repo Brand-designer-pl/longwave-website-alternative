@@ -31,17 +31,7 @@ a.stay-choice:hover .pill { background: #fff; color: #000; }
 .stay-description>.pill{margin-top:24px}
 .brief-page .brief-faq-group details[open]{background:#f0ebdc}
 .brief-page #faq .brief-faq-group+.brief-faq-group{margin-top:28px}
-.blog-index fieldset{border:0;padding:0;margin:0;min-inline-size:0}
-.blog-index legend{margin-bottom:12px;font-weight:700}
-.blog-index input[type=radio]{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
-.blog-index label{display:inline-block;cursor:pointer;margin:0 7px 8px 0;padding:8px 15px;border:1px solid;border-radius:100px}
-.blog-index input:checked+label{background:#141414;color:#fff}
-.blog-index input:focus-visible+label{outline:2px solid var(--accent-sand-ink);outline-offset:3px}
-.blog-index .blog-cards{margin-top:20px}
-#blog-camps:checked~.blog-cards [data-category]:not([data-category=camps]),
-#blog-sport:checked~.blog-cards [data-category]:not([data-category=sport]),
-#blog-reports:checked~.blog-cards [data-category]:not([data-category=reports]),
-#blog-boards:checked~.blog-cards [data-category]:not([data-category=boards]){display:none}
+
 .reviews-index .content-quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
 .reviews-index figure{min-width:0;margin:0}
 .review-actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
@@ -61,18 +51,6 @@ body.content-page:has(main > .stay-picker) > .interior-head {
   margin-block:clamp(1.5rem,3.5vw,4rem);
 }
 .stay-description>.pill+.pill{margin-inline-start:12px}
-
-.content-page .content-hero-copy > .blog-hero-claim {
-  max-width: 13ch;
-  margin-block: 0 .45em;
-  font: 800 clamp(1.7rem, 5.5vw, 5.6rem)/1.07 var(--font-display, sans-serif);
-  text-wrap: balance;
-}
-.content-page .content-hero-copy > .blog-hero-claim + h1 {
-  max-width: 36ch;
-  font: 700 clamp(1rem, 2vw, 1.65rem)/1.25 var(--font-body, sans-serif);
-  letter-spacing: 0;
-}
 
 /* Lodging stories and practical information share the page's full content width. */
 .stay-stories, .stay-topics, .stay-faq, .stay-booking, .stay-other {
@@ -410,4 +388,25 @@ body main .stay-booking h2 {
   .rating-details {border:0;padding:0;justify-items:center}
   .rating-panel .review-actions {width:100%;display:grid;gap:10px;grid-template-columns:1fr}
   .rating-panel .review-actions .pill {width:100%;padding:12px 8px;white-space:normal;text-align:center;font-size:14px}
+}
+
+.blog-cover .blog-heading {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.blog-cover .content-hero-copy {max-width:1180px}
+.blog-cover .content-hero-copy .kicker {font-size:clamp(12px,1vw,16px);margin:0 0 18px}
+body.content-page main .blog-cover .content-hero-copy h1 {
+  font:700 clamp(38px,7vw,108px)/1.04 "Druk Wide",Manrope,sans-serif;
+  font-family:"Druk Wide",Manrope,sans-serif!important;text-transform:uppercase;
+  letter-spacing:-.045em;max-width:100%;margin-bottom:24px;
+}
+.blog-cover .content-hero-copy p {margin:0;max-width:56ch;text-wrap:pretty}
+.blog-cover .content-hero-copy .blog-themes {font-size:clamp(18px,2vw,32px);line-height:1.2;font-weight:800;margin-bottom:12px}
+.blog-cover .content-hero-copy .blog-invite {font-weight:800;margin-top:12px}
+.blog-cover::after {background:linear-gradient(90deg,#0009,transparent),linear-gradient(0deg,#0009,#0002)}
+.blog-index {scroll-margin-top:70px}
+.blog-index h2 {font-size:clamp(26px,4vw,62px);line-height:1.12;text-wrap:balance;margin-bottom:24px}
+.blog-index > p {max-width:72ch;line-height:1.6;margin:0 0 10px}
+.blog-index .blog-cards {margin-top:36px}
+@media(max-width:700px){
+  body.content-page main .blog-cover .content-hero-copy h1 {font-size:8.6vw}
+  .blog-index h2 {font-size:8vw}
 }

@@ -145,13 +145,6 @@ def offer_markup(route,group):
  return ''.join(mod.card(t,'../'*(len([x for x in route.split('/') if x])+1)) for t in terms) or '<p>Przygotowujemy kolejne terminy. <a href="mailto:info@longwaveboards.com">Zapytaj nas o planowany wyjazd.</a></p>'
 BOOKING = 'https://booking.hotres.pl/v4_step1?oid=5121&lang=pl'
 GOOGLE_REVIEWS = 'https://www.google.com/maps?cid=13122478712975241795&hl=pl'
-BLOG_CATEGORIES = {
- 'camps': 'Obozy i poradniki',
- 'sport': 'Sporty wodne',
- 'reports': 'Relacje z wyjazdów',
- 'boards': 'LONGWAVE od kuchni',
-}
-
 def first_longwave(route):
  if route=='o-longwave/opinie':
   return (
@@ -244,17 +237,36 @@ def refresh_stay_details(data=None):
   early,end=render_base(route,base,data,photo,pill,rel,BOOKING)
   file.write_text(install_sections(htmltext,early,end,base['id']=='home-spot'))
 
-def build_completion_pages():
- r='blog';body=hero(r,'Blog LONGWAVE – obozy, podróże i sporty wodne','Blog','Relacje, ludzie i praktyczne wskazówki. Poznaj świat LONGWAVE z bliska.','transfer-20261207/blog-hero.jpg')
- body=body.replace('<h1>', '<p class="blog-hero-claim">OFFLINE IS THE LUXURY</p><h1>', 1)
- body+='<section class="wrap section blog-index" id="szczegoly"><h2>Archiwum LONGWAVE</h2><fieldset><legend>Kategorie wpisów</legend>'
- for category,label in {'all':'Wszystkie wpisy',**BLOG_CATEGORIES}.items():
-  body+=f'<input type="radio" name="blog-category" id="blog-{category}"'+(' checked' if category=='all' else '')+f'><label for="blog-{category}">{E(label)}</label>'
- body+='<div class="content-cards blog-cards">'
+def build_blog():
+ r='blog'
+ suffix=' - obozy dla dzieci, podróże i sporty wodne'
+ title='Blog LONGWAVE'+suffix
+ lead='Praktyczne porady dla rodziców, wiedza o sportach wodnych, inspiracje na aktywne wakacje i prawdziwe historie ze świata LONGWAVE.'
+ body=(f'<section class="content-hero blog-cover"><div class="content-hero-photo">{photo(r,"transfer-20261207/blog-hero.jpg","",False)}</div>'
+       '<div class="wrap content-hero-inner"><div class="content-hero-copy">'
+       '<p class="kicker">OFFLINE IS THE LUXURY</p>'
+       f'<h1>Blog LONGWAVE<span class="blog-heading">{E(suffix)}</span></h1>'
+       '<p class="blog-themes">OBOZY. SPORT. PODRÓŻE. LUDZIE.</p>'
+       f'<p>{E(lead)}</p><p class="blog-invite">POZNAJ NASZ KLIMAT!</p>'
+       f'<div class="content-hero-actions"><a class="pill" href="#szczegoly">Odkryj artykuły{ARROW}</a></div></div></div></section>'
+       '<section class="wrap section blog-index" id="szczegoly"><h2>POZNAJ ŚWIAT LONGWAVE</h2>'
+       '<p>Szukasz informacji przed pierwszym obozem dziecka? Chcesz rozpocząć przygodę z windsurfingiem, zaplanować aktywne wakacje lub poznać nasze historie?</p>'
+       '<p>Dzielimy się doświadczeniem, wiedzą i tym, co nas inspiruje.</p><div class="content-cards blog-cards">')
  for p in POSTS:
-  body+=f'<a class="content-card" data-category="{E(p["category"])}" href="{p["slug"]}/">{photo(r,p["images"][0],p["title"])}<div><time datetime="{p["date"]}">{p["date"]}</time><h3>{E(p["title"])}</h3>{ARROW}</div></a>'
- body+='</div></fieldset></section>'
- shell(r,'Blog i poradnik','Relacje z wyjazdów, historie LONGWAVE i poradniki dla uczestników oraz rodziców.',body)
+  body+=f'<a class="content-card" href="{p["slug"]}/">{photo(r,p["images"][0],p["title"])}<div><time datetime="{p["date"]}">{p["date"]}</time><h3>{E(p["title"])}</h3>{ARROW}</div></a>'
+ shell(r,title,lead,body+'</div></section>')
+ for p in POSTS:
+  r='blog/'+p['slug'];desc=re.sub('<[^>]+>',' ',p['body']);desc=' '.join(html.unescape(desc).split())[:155]
+  body=hero(r,p['title'],'Z archiwum LONGWAVE',p['date'],p['images'][0])
+  body+='<div class="wrap archive-note">Artykuł archiwalny. Opisane terminy, ceny i warunki mogą być nieaktualne. '+pill(r,'Aktualne wyjazdy',APP+'#oferty')+'</div>'
+  body+='<article class="content-prose" id="szczegoly">'+p['body']+('<h2>Filmy z relacji</h2><ul>'+''.join('<li><a href="'+E(url)+'">Zobacz film z relacji '+str(i+1)+' w YouTube</a></li>' for i,url in enumerate(p.get('videos',[])))+'</ul>' if p.get('videos') else '')+'</article>'+gallery(r,p['images'][1:],'Zobacz także kadry z relacji.')
+  body+=('<aside class="blog-authors" aria-label="Autorzy artykułu"><div class="wrap section">'
+         '<p class="kicker">Autorzy artykułu</p><h2>Zuzia i Tomek</h2>'
+         '<p>Twórcy LONGWAVE, organizatorzy obozów dla dzieci i młodzieży, aktywnych wyjazdów oraz wydarzeń sportowych. Dzielimy się wiedzą i doświadczeniem zdobywanym podczas organizacji wyjazdów, pracy z uczestnikami i rozwijania społeczności LONGWAVE.</p>'
+         '<div class="blog-actions">'+pill(r,'Poznaj naszą historię.','o-longwave')+pill(r,'Wróć do bloga','blog')+'</div></div></aside>')
+  shell(r,p['title'],desc,body)
+
+def build_completion_pages():
  r='o-longwave/opinie';reviews=json.loads((ROOT/'sources/reviews.json').read_text())['reviews']
  body=hero(r,'Opinie o LONGWAVE - obozy, wyjazdy i noclegi','Wracacie. Polecacie. Tworzycie LONGWAVE.','Prawdziwe historie, emocje i doświadczenia naszej społeczności. Poznaj opinie rodziców i uczestników LONGWAVE.','transfer-20261207/opinie-hero.jpg')
  body+='<section class="wrap section reviews-index" id="szczegoly"><h2>Wracacie. Polecacie. Tworzycie LONGWAVE.</h2>'
@@ -297,12 +309,7 @@ def build():
   if p['offers']:body+='<section class="wrap section content-offers" id="terminy"'+(' hidden' if r in HIDDEN_UPCOMING else '')+'><p class="kicker">Wybierz swój termin</p><h2>Najbliższe wyjazdy.</h2><div class="offers-grid" id="content-offers-track" data-offers-track role="region" aria-label="Terminy wyjazdów" data-offer-group="'+p['offers']+'"><!-- CONTENT_OFFERS_START -->'+offer_markup(r,p['offers'])+'<!-- CONTENT_OFFERS_END --></div>'+CONTROLS+'</section>'
   if p['cta']:body+='<section class="content-callout" id="kontakt-strony"><div class="wrap section"><p class="kicker">Zróbmy kolejny krok</p><h2>'+E(p['cta'][0])+'.</h2>'+pill(r,p['cta'][0],p['cta'][1])+'</div></section>'
   body+=related(r,p['related']);shell(r,p['kicker'],p['lead'],body)
- for p in POSTS:
-  r='blog/'+p['slug'];desc=re.sub('<[^>]+>',' ',p['body']);desc=' '.join(html.unescape(desc).split())[:155]
-  body=hero(r,p['title'],'Z archiwum LONGWAVE',p['date'],p['images'][0])
-  body+='<div class="wrap archive-note">Artykuł archiwalny. Opisane terminy, ceny i warunki mogą być nieaktualne. '+pill(r,'Aktualne wyjazdy',APP+'#oferty')+'</div>'
-  body+='<article class="content-prose" id="szczegoly">'+p['body']+('<h2>Filmy z relacji</h2><ul>'+''.join('<li><a href="'+E(url)+'">Zobacz film z relacji '+str(i+1)+' w YouTube</a></li>' for i,url in enumerate(p.get('videos',[])))+'</ul>' if p.get('videos') else '')+'</article>'+gallery(r,p['images'][1:],'Zobacz także kadry z relacji.')+'<div class="wrap section">'+pill(r,'Wróć do bloga','blog')+'</div>'
-  shell(r,p['title'],desc,body)
+ build_blog()
  build_completion_pages()
  # Preserve the published documents; do not invent new legal terms.
  legal_pages=json.loads((ROOT/'sources/legal-pages.json').read_text())
