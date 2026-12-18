@@ -497,3 +497,23 @@ body.brief-page .brief-intro > h2:first-child {
   .may-facts > div { padding-left:0; }
   .may-facts svg { display:block; position:static; margin-bottom:10px; width:28px; height:28px; }
 }
+
+body.brief-page main .sailing-intro h1 {
+  font: 800 clamp(18px,2vw,26px)/1.35 Manrope,sans-serif;
+  letter-spacing: -.025em;
+}
+.sailing-intro .camp-headline { margin-top: 20px; }
+.sailing-intro .camp-headline > span { font-size: min(8vw,68px); }
+.brief-sailing-grid > a { display:flex; flex-direction:column; min-width:0; container-type:inline-size; }
+.brief-sailing-grid > a > div { display:flex; flex:1; flex-direction:column; align-items:start; gap:18px; padding:clamp(20px,7cqi,42px); }
+body.brief-page .brief-sailing-grid h2 {
+  font-family:"Druk Wide",Manrope,sans-serif !important;
+  font-size:min(6.15cqi,32px); line-height:1.2; text-wrap:balance; margin:0;
+}
+.brief-sailing-grid p { margin:0; }
+.brief-sailing-grid span.pill { margin-top:auto; gap:10px; white-space:normal; max-width:100%; text-align:left; }
+.brief-sailing-grid .pill svg { flex:none; }
+body.brief-page .sailing-intro > .kicker {
+  font:700 clamp(11px,1vw,14px)/1.5 monospace;
+  letter-spacing:.08em; text-wrap:balance;
+}

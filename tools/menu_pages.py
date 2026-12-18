@@ -631,11 +631,25 @@ def build():
   file.write_text(htmltext)
  # Sailing overview links the two distinct offers rather than mixing dates and prices.
  r='wyjazdy/rejsy-chorwacja'
- body='<section class="wrap brief-intro" id="opis"><p class="kicker">Wyjazdy dla każdego</p><h1>Chorwacja pod żaglami.</h1><p>Wybierz majówkę na katamaranie albo wrześniowy rejs.</p><p>Poznaj bazę, plan i warunki każdego wyjazdu.</p></section><section class="wrap brief-sailing-grid">'
- for route,title,date,img in [('majowka','Majówka na katamaranie','1–8 maja 2027','sailing-maj-zatoka'),('wrzesien','Wrześniowe rejsy','11–18 lub 18–25 września 2027','sailing-wrzesien-jacht')]:
-  body+='<a href="'+route+'/">'+image(r,img)+'<div><p class="kicker">'+date+'</p><h2>'+title+'</h2><span>Poznaj rejs '+ARROW+'</span></div></a>'
- body+='</section>'+contact(r)
- mod.shell(r,'Rejsy Chorwacja','Rejsy LONGWAVE w Chorwacji: majówka na katamaranie i wrześniowe wyjazdy pod żaglami w 2027 roku.',body)
+ body=('<section class="wrap brief-intro sailing-intro" id="opis">'
+       '<p class="kicker">Wyjazdy dla dorosłych i rodzin</p>'
+       '<div class="camp-headline sailing-headline"><span>CHORWACJA POD ŻAGLAMI.</span>'
+       '<h1>Rejsy żeglarskie w Chorwacji</h1></div></section><section class="wrap brief-sailing-grid">')
+ trips=[
+  ('majowka','sailing-maj-zatoka','1–8 maja 2027','MAJÓWKA NA KATAMARANIE W CHORWACJI',
+   'Rozpocznij sezon pod żaglami!','Tydzień na Adriatyku, odkrywanie nowych miejsc, wspólne przygody.',
+   'Poznaj majówkę na katamaranie'),
+  ('wrzesien','sailing-wrzesien-jacht','11–18 lub 18–25 września 2027','WRZEŚNIOWE REJSY ŻEGLARSKIE W CHORWACJI',
+   'Przedłuż lato z LONGWAVE!','Odkrywaj Adriatyk, ciesz się czasem na wodzie, poznawaj nowych ludzi.',
+   'Poznaj wrześniowe rejsy')]
+ for route,img,date,title,lead,description,cta in trips:
+  body+=(f'<a href="{route}/">{image(r,img)}<div><p class="kicker">{date}</p><h2>{title}</h2>'
+         f'<p><strong>{lead}</strong><br>{description}</p><span class="pill">{cta} {ARROW}</span></div></a>')
+ body+='</section>'+contact(r,[
+  'MASZ PYTANIE?', 'Marzysz o wakacjach pod żaglami, ale nie wiesz, który rejs wybrać?',
+  'Chętnie pomożemy Ci zaplanować morską przygodę i wybrać odpowiedni termin wyjazdu.',
+  'Do zobaczenia na Adriatyku!', 'Zuzia i Tomek - LONGWAVE'])
+ mod.shell(r,'Rejsy żeglarskie w Chorwacji','Rejsy LONGWAVE w Chorwacji: majówka na katamaranie i wrześniowe wyjazdy pod żaglami w 2027 roku.',body)
  file=SITE/r/'index.html';file.write_text(file.read_text().replace('class="content-page ','class="brief-page content-page ').replace('</head>',f'<link rel="stylesheet" href="{prefix(r)}brief-pages.css?v={VERSION}"></head>'))
  overview=file.read_text()
  overview=re.sub(r'<script defer src="[^"]*content-motion.js[^"]*"></script>','',overview)
