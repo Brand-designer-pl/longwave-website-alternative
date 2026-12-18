@@ -112,7 +112,10 @@ def hero(route,title,kicker,lead,img):
  focal=page.get('heroPosition','50% 50%'); mobile=page.get('heroPositionMobile','72% 50%' if route=='blog/szkolenia-surfingowe-nad-baltykiem' else focal)
  buttons=pill(route,action[0],action[1]) if not action[1].startswith('#') else f'<a class="pill" href="{action[1]}">{E(action[0])}{ARROW}</a>'
  if action[1]!='#szczegoly':buttons+='<a class="hero-detail" href="#szczegoly">Poznaj szczegóły<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>'
+ if route=='o-longwave/opinie':
+  buttons='<a class="pill" href="#opinie">Przeczytaj opinie'+ARROW+'</a>'+pill(route,'Zobacz opinie w Google',GOOGLE_REVIEWS)
  wide=' content-hero--wide' if page.get('heroMobileWide') else ''
+ if route=='o-longwave/opinie':wide+=' reviews-hero'
  markup=f'<section class="content-hero{wide}" style="--hero-position:{E(focal)};--hero-position-mobile:{E(mobile)}"><div class="content-hero-photo">{photo(route,img,"",False)}</div><div class="wrap content-hero-inner"><div class="content-hero-copy"><a class="content-back" href="{rel(route,"")}">LONGWAVE / {E(kicker)}</a><h1>{E(title)}</h1><p>{E(lead)}</p><div class="content-hero-actions">{buttons}</div></div></div></section>'
  jumps=[('#szczegoly','Historia' if route.startswith('blog/') else 'Poznaj nas' if route.startswith('o-longwave') else 'Artykuły' if route=='blog' else 'W skrócie')]
  if page.get('gallery') or page.get('design',{}).get('galleryAnchor') or len(post.get('images',[]))>1:jumps.append(('#galeria','Galeria'))
@@ -150,6 +153,13 @@ BLOG_CATEGORIES = {
 }
 
 def first_longwave(route):
+ if route=='o-longwave/opinie':
+  return (
+   '<section class="content-callout first-longwave" id="pierwszy-longwave"><div class="wrap section">'
+   '<p class="kicker">Każdy kiedyś jechał z nami pierwszy raz</p><h2>Twój pierwszy LONGWAVE.</h2>'
+   '<p>Nowe przyjaźnie, sportowe przygody i wspomnienia, które zostają na długo.<br>Dołącz do naszej społeczności i poczuj klimat LONGWAVE!</p>'
+   +pill(route,'Poznaj nasze obozy 2027','wyjazdy/obozy-dla-dzieci')+'</div></section>'
+  )
  return (
   '<section class="content-callout first-longwave" id="pierwszy-longwave"><div class="wrap section">'
   '<p class="kicker">Każdy kiedyś jechał z nami pierwszy raz</p><h2>Twój pierwszy LONGWAVE.</h2>'
@@ -246,15 +256,23 @@ def build_completion_pages():
  body+='</div></fieldset></section>'
  shell(r,'Blog i poradnik','Relacje z wyjazdów, historie LONGWAVE i poradniki dla uczestników oraz rodziców.',body)
  r='o-longwave/opinie';reviews=json.loads((ROOT/'sources/reviews.json').read_text())['reviews']
- body=hero(r,'Opinie o LONGWAVE – obozy, wyjazdy i noclegi','Wracacie. Polecacie. Tworzycie LONGWAVE.','Prawdziwe historie, emocje i doświadczenia naszej społeczności. Poznaj opinie rodziców i uczestników LONGWAVE.','transfer-20261207/opinie-hero.jpg')
+ body=hero(r,'Opinie o LONGWAVE - obozy, wyjazdy i noclegi','Wracacie. Polecacie. Tworzycie LONGWAVE.','Prawdziwe historie, emocje i doświadczenia naszej społeczności. Poznaj opinie rodziców i uczestników LONGWAVE.','transfer-20261207/opinie-hero.jpg')
  body+='<section class="wrap section reviews-index" id="szczegoly"><h2>Wracacie. Polecacie. Tworzycie LONGWAVE.</h2>'
+ body+='<div class="reviews-lead"><p>Pierwsze samodzielne obozy, nowe przyjaźnie, sportowe zajawki i kolejne wspólne wakacje.</p><p>Przeczytaj, jak rodzice i uczestnicy wspominają nasze obozy dla dzieci i młodzieży nad morzem oraz przygody z LONGWAVE.</p><p>Dziękujemy za każde dobre słowo, Wasze zaufanie i wszystkie wspólne historie!</p></div>'
  body+=f'<p data-google-summary><strong><a href="{E(GOOGLE_REVIEWS)}">5,0/5 w Google · 132 opinie</a></strong><br><small>Stan na <time datetime="2026-12-11">11 grudnia 2026</time></small></p>'
- body+='<div class="review-actions">'+pill(r,'Przeczytaj opinie','#opinie')+pill(r,'Dodaj swoją opinię w Google',GOOGLE_REVIEWS)+'</div>'
+ body+='<div class="review-actions">'+ '<a class="pill" href="#opinie">Przeczytaj opinie'+ARROW+'</a>'+pill(r,'Dodaj swoją opinię w Google',GOOGLE_REVIEWS)+'</div>'
  body+='<p>Wybór opinii rodziców i uczestników z archiwum LONGWAVE.</p><div class="content-quotes" id="opinie">'+''.join(
   '<figure><blockquote>'+E(x['text'])+'</blockquote><figcaption>'+E(x['author'])+' · '+str(x['rating'])+'/5</figcaption></figure>'
   for x in reviews
- )+'</div></section>'+related(r,['wyjazdy/obozy-dla-dzieci','wyjazdy/rodzinne'])+first_longwave(r)
- shell(r,'Opinie o LONGWAVE – obozy, wyjazdy i noclegi','Przeczytaj autentyczne opinie rodziców i uczestników LONGWAVE.',body)
+ )+'</div></section>'
+ body+=(
+  '<section class="reviews-thanks"><div class="wrap section">'
+  '<h2>WASZE ZAUFANIE TO DLA NAS COŚ DUŻEGO!</h2>'
+  '<p>Byliście z nami na obozie, wyjeździe lub Festiwalu LONGWAVE?<br>Podzielcie się swoimi wrażeniami! Każda opinia pomaga nam się rozwijać, a innym osobom podjąć decyzję o wspólnej przygodzie.</p>'
+  '<p>Dziękujemy, że jesteście częścią LONGWAVE!<br><strong>Zuzia i Tomek</strong></p>'
+  '</div></section>'
+ )+first_longwave(r)
+ shell(r,'Opinie o LONGWAVE - obozy, wyjazdy i noclegi','Przeczytaj autentyczne opinie rodziców i uczestników LONGWAVE.',body)
  lodging_page()
  contact_page=next(page for page in PAGES if page['route']=='kontakt')
  body=render_support(contact_page,hero,photo,pill,ARROW)+first_longwave('kontakt')

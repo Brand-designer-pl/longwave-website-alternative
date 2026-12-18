@@ -334,3 +334,26 @@ body main .stay-booking h2 {
 }
 .hs-two .location-tabs { display:flex; align-items:center; flex-wrap:wrap; border-bottom:1px solid #0002 }
 .hs-two .location-tabs a { display:inline-flex; align-items:center; min-height:44px; padding-inline:10px; font-weight:800 }
+
+.content-page main .reviews-hero h1.long-heading {
+  font-family: "Druk Wide", Manrope, sans-serif !important;
+  font-size: clamp(1.5rem, 4.2vw, 4.5rem) !important;
+  line-height: 1.07;
+  max-width: 100%;
+}
+.reviews-hero .content-hero-actions {gap:12px}
+.reviews-lead,.reviews-thanks p {max-width:68ch;line-height:1.6}
+.reviews-lead {margin:24px 0}
+.reviews-lead p + p,.reviews-thanks p {margin-top:16px}
+.reviews-index #opinie {scroll-margin-top:128px}
+.reviews-thanks {background:#f0ebdc}
+.reviews-thanks .wrap {display:grid;justify-items:center;text-align:center}
+.content-page .reviews-thanks h2 {max-width:24ch;text-wrap:balance;font-size:clamp(1.4rem,3.5vw,3.75rem);margin:0}
+.reviews-thanks .pill {margin-top:24px;background:#111;color:white;max-width:100%;white-space:normal}
+@media(max-width:700px){
+  .content-page main .reviews-hero h1.long-heading {font-size:7vw !important}
+  .reviews-hero .content-hero-actions {gap:10px}
+}
+@media (scripting: none) and (min-width: 701px) {
+  body:has(.reviews-hero) .nav-shell > .nav-toggle {min-width:0;flex:1}
+}
