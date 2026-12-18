@@ -1,4 +1,31 @@
 {
+  "hs-strefa-lezaki": {
+    "src": "places/hs-strefa-lezaki.webp",
+    "small": "places/hs-strefa-lezaki-small.webp",
+    "width": 960,
+    "height": 1280,
+    "smallWidth": 540,
+    "alt": "Leżaki pod zadaszeniem w strefie wspólnej",
+    "bytes": 241730
+  },
+  "hs-strefa-detal": {
+    "src": "places/hs-strefa-detal.webp",
+    "small": "places/hs-strefa-detal-small.webp",
+    "width": 960,
+    "height": 1280,
+    "smallWidth": 540,
+    "alt": "Półka z pamiątkami LONGWAVE w strefie wspólnej",
+    "bytes": 185726
+  },
+  "hs-tiny-house": {
+    "src": "places/hs-tiny-house.webp",
+    "small": "places/hs-tiny-house-small.webp",
+    "width": 960,
+    "height": 1280,
+    "smallWidth": 540,
+    "alt": "Tiny House przy drewnianym podeście w Home Spot",
+    "bytes": 261424
+  },
   "home-spot-2-front": {
     "src": "places/home-spot-2-front.webp",
     "small": "places/home-spot-2-front-small.webp",

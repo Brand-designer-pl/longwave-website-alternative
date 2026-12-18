@@ -25,8 +25,12 @@ def gallery(route):
  croatia=route.endswith('zagraniczne')
  note='Przygotowujemy nowy kierunek. O szczegóły i planowane terminy zapytaj nas bezpośrednio.' if croatia else 'Szczegóły zakwaterowania i dostępne warianty pobytu sprawdź w opisie wybranego terminu.'
  figures=''.join('<figure>'+image(key,prefix,'(max-width: 700px) 92vw, 60vw' if i==0 else '(max-width: 700px) 92vw, 30vw')+'<figcaption aria-hidden="true">'+E(LIB[key]['alt'])+'</figcaption></figure>' for i,key in enumerate(keys))
+ if route=='noclegi/home-spot-jastarnia':
+  portraits=('hs-strefa-lezaki','hs-strefa-detal','hs-tiny-house')
+  figures+=''.join('<figure>'+image(key,prefix,'(max-width: 700px) 92vw, 30vw')+'<figcaption aria-hidden="true">'+E(LIB[key]['alt'])+'</figcaption></figure>' for key in portraits)
  extra='<a class="pill" href="mailto:info@longwaveboards.com?subject=Wyjazd%20do%20Chorwacji">Zapytaj o Chorwację</a>' if croatia else ''
- return '<!-- PLACE_PHOTOS_START --><section class="place-photo-section" id="zdjecia"><div class="wrap section"><div class="place-photo-heading"><div><p class="kicker">'+E(kicker)+'</p><h2>'+E(title)+'</h2></div><p>'+note+'</p></div><div class="place-photo-grid">'+figures+'</div>'+extra+'</div></section><!-- PLACE_PHOTOS_END -->'
+ style=' home-spot-gallery' if route=='noclegi/home-spot-jastarnia' else ''
+ return '<!-- PLACE_PHOTOS_START --><section class="place-photo-section'+style+'" id="zdjecia"><div class="wrap section"><div class="place-photo-heading"><div><p class="kicker">'+E(kicker)+'</p><h2>'+E(title)+'</h2></div><p>'+note+'</p></div><div class="place-photo-grid">'+figures+'</div>'+extra+'</div></section><!-- PLACE_PHOTOS_END -->'
 
 def moments_gallery(route):
  data=MOMENTS[route];prefix='../'*(len(route.split('/'))+1)+'assets/'

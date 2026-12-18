@@ -22,3 +22,12 @@
 @media(max-width:700px){.place-moments-grid{grid-template-columns:1fr;gap:26px}.place-moments-grid img{aspect-ratio:4/3;border-radius:18px;max-height:460px}.place-moments-grid figcaption{margin-top:9px}}
 
 @media(max-width:650px){.place-hero-photo img{object-position:var(--place-position-mobile,50% 50%)}}
+
+/* Home Spot Jastarnia — original photos followed by the vertical set. */
+#zdjecia.home-spot-gallery { background:#000; color:#fff }
+#zdjecia.home-spot-gallery :is(h2,p,figcaption) { color:#fff }
+.home-spot-gallery .place-photo-grid img { max-height:none; background:transparent }
+@media (min-width:701px) {
+  .home-spot-gallery .place-photo-grid { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .home-spot-gallery .place-photo-grid figure:first-child { grid-column:span 2 }
+}
