@@ -183,9 +183,12 @@ def lodging_picker(data):
    f'<span class="pill light">{E(action)}{ARROW}</span></div></a>'
   )
  return (
-  '<section class="wrap section stay-picker" aria-labelledby="stay-picker-heading">'
-  '<h1 id="stay-picker-heading">Noclegi</h1>'
-  '<div class="stay-choices" id="szczegoly">'+''.join(cards)+'</div></section>'
+  '<section class="stay-picker" aria-labelledby="stay-picker-heading">'
+  '<div class="stay-aerial">'
+  '<img src="../../assets/places/noclegi-dron-2048.webp" width="2048" height="1152" alt="" fetchpriority="high" '
+  'srcset="../../assets/places/noclegi-dron-960.webp 960w, ../../assets/places/noclegi-dron-2048.webp 2048w" sizes="100vw">'
+  '<h1 class="wrap" id="stay-picker-heading">Noclegi</h1></div>'
+  '<div class="wrap stay-choices" id="szczegoly">'+''.join(cards)+'</div></section>'
  )
 
 def lodging_page():
