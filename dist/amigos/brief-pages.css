@@ -518,3 +518,5 @@ body.brief-page .sailing-intro > .kicker {
   font:700 clamp(11px,1vw,14px)/1.5 monospace;
   letter-spacing:.08em; text-wrap:balance;
 }
+
+.brief-copy > .brief-heading-action { margin-block: 24px 32px; }

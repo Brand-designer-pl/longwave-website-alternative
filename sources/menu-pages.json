@@ -4773,8 +4773,7 @@
             },
             {
               "type": "p",
-              "text": "LONGWAVE HOME SPOT znajduje się na terenie kempingu Molo Surf w Jastarni. To miejsce, w którym można połączyć sport, odpoczynek, pracę i wspólne spędzanie czasu.",
-              "linkHomeSpot": true
+              "text": "Baza znajduje się na terenie kempingu Molo Surf w Jastarni. To miejsce, w którym można połączyć sport, odpoczynek, pracę i wspólne spędzanie czasu."
             },
             {
               "type": "p",
@@ -4823,7 +4822,11 @@
           ],
           "image": "oferta-grupy-baza",
           "kind": "split",
-          "id": "zakwaterowanie"
+          "id": "zakwaterowanie",
+          "headingAction": {
+            "label": "Poznaj noclegi",
+            "target": "noclegi/"
+          }
         },
         {
           "title": "CO MOŻEMY ZORGANIZOWAĆ?",
