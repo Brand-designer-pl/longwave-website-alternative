@@ -283,3 +283,40 @@ html:has(#instagram dialog[open]){overflow:hidden}
   #instagram .ig-body img{position:static;max-height:40svh;object-fit:contain;background:#000}
   #instagram .ig-body div{padding:22px}
 }
+
+/* Brand cards reveal their descriptions on pointer or keyboard interaction. */
+.brand-grid .brand-bottom > p {
+  display: none;
+}
+
+@media (min-width: 701px) and (hover: hover) and (pointer: fine) {
+  .brand-grid .brand-bottom {
+    grid-template-rows: auto minmax(0, 0fr);
+    row-gap: 0;
+    transition: grid-template-rows .35s ease, row-gap .35s ease;
+  }
+
+  .brand-grid .brand-bottom > p {
+    display: block;
+    min-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity .25s ease;
+  }
+
+  .brand-grid .brand-card:is(:hover, :focus-visible) .brand-bottom {
+    grid-template-rows: auto minmax(0, 1fr);
+    row-gap: 12px;
+  }
+
+  .brand-grid .brand-card:is(:hover, :focus-visible) .brand-bottom > p {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-grid .brand-bottom,
+  .brand-grid .brand-bottom > p {
+    transition: none;
+  }
+}
